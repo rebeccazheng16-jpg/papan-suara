@@ -7,13 +7,13 @@
  },
  "hook": {
   "zh": "含粉底一步到位、只用这一个就够",
-  "id": "Foundation dan skincare dalam satu langkah, cukup pakai ini saja"
+  "id": "Cukup pakai selembar ini, udah mantul banget."
  },
  "src": "TikTok @siskaismaya",
  "cam": "user",
  "prep": {
-  "zh": "素颜，准备好面膜，盒子",
-  "id": "Wajah bersih tanpa makeup, siapkan masker dan kotak produknya"
+  "zh": "SICENARI 超光子胶原炮面膜（盒装），素颜，脸部干净无妆。",
+  "id": "Masker SICENARI Hydraglow Collagen Anti-Wrinkle Repair Moisturizing Facial Mask (kemasan kotak), wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -22,8 +22,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "下半张面膜已敷好",
-    "id": "Setengah masker sudah terpasang"
+    "zh": "下半张面膜已贴平，上半张正要贴上。",
+    "id": "Setengah masker sudah terpasang di wajah bagian bawah, setengah bagian atas sedang dipasang."
    },
    "do": {
     "zh": "",
@@ -37,12 +37,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "面膜已敷好",
-    "id": "Masker sudah terpasang penuh"
+    "zh": "面膜已完全敷好。",
+    "id": "Masker sudah terpasang sempurna di wajah."
    },
    "do": {
-    "zh": "展示产品，标志正面朝向相机。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "说话时轻按脸颊。",
+    "id": "Tekan lembut pipi saat bicara. Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini beneran bagus banget. Habis pakai, aku ngerasa mukaku lebih lembap dan sedikit lebih cerah, sampai besok paginya masih lembap. Cocok banget buat yang suka skincare simple, nggak usah banyak produk, cukup pakai selembar ini, udah mantul banget."
   }
