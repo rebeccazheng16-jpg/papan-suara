@@ -1,0 +1,97 @@
+{
+ "id": "V0268",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "兰花蛋白膜 Pink Orchid Mask",
+  "id": "VEIRFOO Pink Orchid Mask"
+ },
+ "hook": {
+  "zh": "撕膜解压＋猜猜是什么＋成分✅三连",
+  "id": "Masker peel-off yang bikin nagih + tebak ini apa + kandungan bagus ✅"
+ },
+ "src": "TikTok @angelaaudreyyy",
+ "cam": "user",
+ "prep": {
+  "zh": "产品：VEIRFOO兰花蛋白膜（粉色镭射管，盖子拧紧）；刮勺（白色，无字）；素颜，无妆。",
+  "id": "Produk: VEIRFOO Pink Orchid Mask (tube pink hologram, tutup terpasang); spatula (putih, polos); wajah bersih, tanpa makeup."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "脸上敷着兰花蛋白膜，已成膜。",
+    "id": "Wajah sudah dilapisi Pink Orchid Mask yang sudah mengering."
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Kalau boleh jujur, ini tuh satisfying banget. Kalian tahu nggak sih aku lagi pakai apa? Yang lagi aku pakai ini, Pink Orchid Mask dari VEIRFOO."
+  },
+  {
+   "n": 2,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜，无妆。",
+    "id": "Wajah bersih, tanpa makeup."
+   },
+   "do": {
+    "zh": "展示产品，正面标志面向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Kenapa baru muncul sih? Seharusnya produk sebagus ini tuh udah ada dari dulu. Yang aku pakai ini varian pink orchid."
+  },
+  {
+   "n": 3,
+   "sec": 11,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "脸上敷着兰花蛋白膜，已成膜。",
+    "id": "Wajah sudah dilapisi Pink Orchid Mask yang sudah mengering."
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Isinya ada PDRN, kolagen, dan minyak cempaka putih, bunga khas Indonesia itu. Setelah aku pakai, aku ngerasa wajahku nggak terlalu berminyak, komedonya kelihatan berkurang, dan kulitku berasa lebih kencang."
+  },
+  {
+   "n": 4,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜，无妆。",
+    "id": "Wajah bersih, tanpa makeup."
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Kalau rutin dipakai, wajahku sampai sore nggak gampang mengilap loh. Kalian yang kulitnya berminyak, kombinasi, atau banyak komedo, langsung pilih yang ini aja."
+  },
+  {
+   "n": 5,
+   "sec": 6,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜，无妆。",
+    "id": "Wajah bersih, tanpa makeup."
+   },
+   "do": {
+    "zh": "展示产品，正面标志面向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Sekarang klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu! Yuk buruan cobain juga!"
+  }
+ ],
+ "na": false,
+ "source": "h3"
+}

@@ -1,6 +1,40 @@
 {
  "scripts": [
   {
+   "id": "V0269",
+   "brand": "VEIRFOO",
+   "product": {
+    "zh": "兰花蛋白膜 Pink Orchid Oil Collagen Hydraglow Mask",
+    "id": "VEIRFOO Pink Orchid Masker Protein"
+   },
+   "hook": {
+    "zh": "撕膜解压＋找了好久＋成分＋三条体感＋前后对比＋韩国价小黄车",
+    "id": "Masker peel off yang bikin nagih, udah lama kucari, ada PDRN, 3 manfaat, dan harga Korea!"
+   },
+   "src": "TikTok @angelaaudreyyy",
+   "shots": 6,
+   "sec": 53,
+   "na": false,
+   "source": "h3"
+  },
+  {
+   "id": "V0268",
+   "brand": "VEIRFOO",
+   "product": {
+    "zh": "兰花蛋白膜 Pink Orchid Mask",
+    "id": "VEIRFOO Pink Orchid Mask"
+   },
+   "hook": {
+    "zh": "撕膜解压＋猜猜是什么＋成分✅三连",
+    "id": "Masker peel-off yang bikin nagih + tebak ini apa + kandungan bagus ✅"
+   },
+   "src": "TikTok @angelaaudreyyy",
+   "shots": 5,
+   "sec": 39,
+   "na": false,
+   "source": "h3"
+  },
+  {
    "id": "V0263",
    "brand": "VEIRFOO",
    "product": {
