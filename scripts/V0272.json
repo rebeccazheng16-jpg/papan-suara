@@ -1,0 +1,208 @@
+{
+ "id": "V0272",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "鎏金蛋白膜 Golden Mask #9",
+  "id": "VEIRFOO Golden Mask #9"
+ },
+ "hook": {
+  "zh": "叠精华误区＋看三点",
+  "id": "Kesalahan pakai serum berlapis + lihat 3 hal ini"
+ },
+ "src": "AI-video production prompt",
+ "cam": "user",
+ "prep": {
+  "zh": "产品：VEIRFOO鎏金蛋白膜（盖子盖好，标志朝向镜头）；面膜刷。素颜，脸上无妆。",
+  "id": "Produk: VEIRFOO Golden Mask (tutup terpasang, logo menghadap kamera); kuas masker. Wajah bersih tanpa makeup."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Lapis keempat? Serum lapis pertamamu udah nguap dari tadi."
+  },
+  {
+   "n": 2,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Eh, pelan-pelan! Ini serum mahal semua!"
+  },
+  {
+   "n": 3,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Mahal juga percuma, yang minum cuma udara."
+  },
+  {
+   "n": 4,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Jadi selama ini aku bayar mahal-mahal, cuma buat ngasih minum udara?"
+  },
+  {
+   "n": 5,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Aku udah ngamatin manusia ribuan tahun. Soal rawat kulit, yang paling ngerti itu orang Korea. Mau skincare-mu beneran kerasa, lihat tiga hal kayak mereka."
+  },
+  {
+   "n": 6,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Lihat tuh. Pertama, lihat bisa nahan atau nggak. Skincare nggak kerasa, seringnya karena kandungannya nggak pernah betah tinggal di kulit."
+  },
+  {
+   "n": 7,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 标志 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Yang ini dioles kayak krim, tunggu sampai kering jadi lapisan tipis. Kayak selimut tipis yang nahan kandungannya tetap di kulit."
+  },
+  {
+   "n": 8,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Wih, kayak kasur!"
+  },
+  {
+   "n": 9,
+   "sec": 11,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Jangan lompat. Kedua, lihat isinya. Kalian selalu kira makin banyak lapisan makin bagus, padahal yang penting apa yang tinggal di kulit. Di dalamnya ada PDRN dari ekstrak salmon, bahan mahal favorit cewek-cewek Korea."
+  },
+  {
+   "n": 10,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "PDRN dari salmon?!"
+  },
+  {
+   "n": 11,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "脸上涂了VEIRFOO鎏金蛋白膜，有光泽。",
+    "id": "Wajah sudah dilapisi VEIRFOO Golden Mask, terlihat berkilau."
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Ketiga, lihat pas dikelupas sakit atau nggak. Dulu yang paling ditakutin dari masker kelupas itu perih dan muka jadi merah."
+  },
+  {
+   "n": 12,
+   "sec": 13,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "脸上涂了VEIRFOO鎏金蛋白膜，已成膜。",
+    "id": "Wajah sudah dilapisi VEIRFOO Golden Mask, sudah mengering jadi lapisan tipis."
+   },
+   "do": {
+    "zh": "撕下面膜。",
+    "id": "Kelupas maskernya. Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Wah, kelupas satu lembar utuh, tipis kayak plastik wrap, nggak sakit sama sekali! Aku ngerasa kulitku nggak ketarik, nggak kering, halus banget pas dipegang, kerasa lebih kenyal juga. Hah, yang kayak gini pasti mahal banget, ya?"
+  },
+  {
+   "n": 13,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Di Korea memang mahal, harganya segini loh. Klik keranjang kuning di kiri bawah yang udah aku cariin, cek ada harga diskon spesial buat kamu!"
+  },
+  {
+   "n": 14,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 标志 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Pantesan kulit orang Korea bagus-bagus semua. Aku langsung checkout satu!"
+  },
+  {
+   "n": 15,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 标志 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Manusia… akhirnya pinter juga."
+  }
+ ],
+ "na": false,
+ "source": "h3"
+}

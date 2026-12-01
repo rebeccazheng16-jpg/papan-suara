@@ -1,6 +1,23 @@
 {
  "scripts": [
   {
+   "id": "V0272",
+   "brand": "VEIRFOO",
+   "product": {
+    "zh": "鎏金蛋白膜 Golden Mask #9",
+    "id": "VEIRFOO Golden Mask #9"
+   },
+   "hook": {
+    "zh": "叠精华误区＋看三点",
+    "id": "Kesalahan pakai serum berlapis + lihat 3 hal ini"
+   },
+   "src": "AI-video production prompt",
+   "shots": 15,
+   "sec": 93,
+   "na": false,
+   "source": "h3"
+  },
+  {
    "id": "V0269",
    "brand": "VEIRFOO",
    "product": {
