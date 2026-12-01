@@ -7,13 +7,13 @@
  },
  "hook": {
   "zh": "叠精华误区＋看三点",
-  "id": "Kesalahan pakai serum berlapis + lihat 3 hal ini"
+  "id": "Kesalahan pakai serum berlapis-lapis + lihat tiga hal ini"
  },
- "src": "AI-video production prompt",
+ "src": "外星人 AI 科普短剧",
  "cam": "user",
  "prep": {
-  "zh": "产品：VEIRFOO鎏金蛋白膜（盖子盖好，标志朝向镜头）；面膜刷。素颜，脸上无妆。",
-  "id": "Produk: VEIRFOO Golden Mask (tutup terpasang, logo menghadap kamera); kuas masker. Wajah bersih tanpa makeup."
+  "zh": "产品：VEIRFOO 鎏金蛋白膜。道具：面膜刷。素颜出镜。",
+  "id": "Produk: VEIRFOO Golden Mask #9. Alat: kuas masker. Wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -95,7 +95,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Yang ini dioles kayak krim, tunggu sampai kering jadi lapisan tipis. Kayak selimut tipis yang nahan kandungannya tetap di kulit."
@@ -141,10 +141,7 @@
    "sec": 7,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "脸上涂了VEIRFOO鎏金蛋白膜，有光泽。",
-    "id": "Wajah sudah dilapisi VEIRFOO Golden Mask, terlihat berkilau."
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -157,8 +154,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上涂了VEIRFOO鎏金蛋白膜，已成膜。",
-    "id": "Wajah sudah dilapisi VEIRFOO Golden Mask, sudah mengering jadi lapisan tipis."
+    "zh": "脸上已经涂好面膜，已成膜。",
+    "id": "Wajah sudah pakai masker, sudah jadi lapisan film."
    },
    "do": {
     "zh": "撕下面膜。",
@@ -185,7 +182,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Pantesan kulit orang Korea bagus-bagus semua. Aku langsung checkout satu!"
@@ -197,7 +194,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Manusia… akhirnya pinter juga."

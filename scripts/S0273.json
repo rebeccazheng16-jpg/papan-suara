@@ -1,0 +1,232 @@
+{
+ "id": "S0273",
+ "brand": "SICENARI",
+ "product": {
+  "zh": "SICENARI 微塑修护胶原炮 水光灌注抗皱修护保湿面膜（敏感肌）袋装 21 片",
+  "id": "SICENARI sheet mask pouch 21 lembar"
+ },
+ "hook": {
+  "zh": "这样的面膜你也敢上脸？",
+  "id": "Masker kayak gini, kamu berani tempel di muka?"
+ },
+ "src": "V0272",
+ "cam": "user",
+ "prep": {
+  "zh": "素颜，准备好 SICENARI 袋装面膜（未开封），用过的一次性面膜空袋，小圆镜，一杯清水。",
+  "id": "Wajah tanpa makeup. Siapkan masker SICENARI pouch (masih tersegel), satu sachet masker lembaran kosong bekas pakai, cermin kecil bulat, dan segelas air putih."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "敷着白色面膜",
+    "id": "Pakai masker lembaran putih polos"
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Masker kayak gini, kamu berani tempel di muka?"
+  },
+  {
+   "n": 2,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "敷着白色面膜",
+    "id": "Pakai masker lembaran putih polos"
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Emang kenapa? Aku pakai enak-enak aja."
+  },
+  {
+   "n": 3,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "敷着白色面膜",
+    "id": "Pakai masker lembaran putih polos"
+   },
+   "do": {
+    "zh": "撕下面膜，照镜子检查脸。",
+    "id": "Kelupas maskernya, lalu cek wajah di cermin."
+   },
+   "lines": "Lho, kok nggak ada bedanya sama sekali! Ini kan masker mahal!"
+  },
+  {
+   "n": 4,
+   "sec": 5,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah tanpa makeup"
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Lihat komposisinya, nomor satu air. Kamu bayar mahal, kebanyakan cuma buat ngasih minum muka."
+  },
+  {
+   "n": 5,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah tanpa makeup"
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Tapi ini kan masker dari Korea…"
+  },
+  {
+   "n": 6,
+   "sec": 10,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah tanpa makeup"
+   },
+   "do": {
+    "zh": "挤空袋里的精华抹脖子。",
+    "id": "Peras sachet kosongnya, lalu oleskan esensinya ke leher."
+   },
+   "lines": "Kamu beli masker Korea sekali cuma kuat satu lembar, terus disimpan nunggu weekend. Habis dipakai pun nggak rela dibuang, sisa esensinya diperas buat leher. Seminggu sekali, kulitmu mana bisa kejaga?"
+  },
+  {
+   "n": 7,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah tanpa makeup"
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Abis mahal, sayang kalau dipakai tiap hari."
+  },
+  {
+   "n": 8,
+   "sec": 9,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah tanpa makeup"
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Aku udah ngamatin manusia ribuan tahun. Orang Korea maskeran tiap hari, bukan seminggu sekali. Kulit bagus itu dirawat tiap hari, kayak minum air, nggak bisa seminggu sekali."
+  },
+  {
+   "n": 9,
+   "sec": 10,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah tanpa makeup"
+   },
+   "do": {
+    "zh": "展示产品，logo正面对着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Ini SICENARI, satu kantong isi dua puluh satu lembar. Komposisi nomor satunya Bifida, bahan andalan merek-merek besar ini, ada PDRN sama kolagen juga. Dengerin, kantongnya goyang aja bunyinya esensi semua."
+  },
+  {
+   "n": 10,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah tanpa makeup"
+   },
+   "do": {
+    "zh": "从袋子里拿出一片面膜，挤精华抹脖子和手背，然后展示产品。",
+    "id": "Ambil satu lembar masker dari pouch, oleskan sisa esensi ke leher dan punggung tangan, lalu tunjukkan produknya."
+   },
+   "lines": "Wah, tiap lembarnya basah banget! Sisa esensinya masih cukup buat leher sama tangan. Sehari pakai selembar nggak sampai tujuh ribu, tiap hari nggak sayang!"
+  },
+  {
+   "n": 11,
+   "sec": 6,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah tanpa makeup"
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Seminggu pakai tiap hari, aku ngerasa kulitku lembap terus, makeup juga lebih nempel, nggak cuma pas weekend."
+  },
+  {
+   "n": 12,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah tanpa makeup"
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Kulit bagus orang Korea ya dirawat kayak gini tiap hari. Klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu!"
+  },
+  {
+   "n": 13,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah tanpa makeup"
+   },
+   "do": {
+    "zh": "展示产品，logo正面对着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Mulai sekarang aku maskeran tiap hari!"
+  },
+  {
+   "n": 14,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah tanpa makeup"
+   },
+   "do": {
+    "zh": "展示产品，logo正面对着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Manusia… akhirnya pinter juga."
+  }
+ ],
+ "na": false,
+ "source": "h3"
+}

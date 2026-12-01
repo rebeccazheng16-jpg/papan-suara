@@ -9,9 +9,9 @@
    },
    "hook": {
     "zh": "叠精华误区＋看三点",
-    "id": "Kesalahan pakai serum berlapis + lihat 3 hal ini"
+    "id": "Kesalahan pakai serum berlapis-lapis + lihat tiga hal ini"
    },
-   "src": "AI-video production prompt",
+   "src": "外星人 AI 科普短剧",
    "shots": 15,
    "sec": 93,
    "na": false,
@@ -1544,6 +1544,23 @@
    "src": "",
    "shots": 4,
    "sec": 31,
+   "na": false,
+   "source": "h3"
+  },
+  {
+   "id": "S0273",
+   "brand": "SICENARI",
+   "product": {
+    "zh": "SICENARI 微塑修护胶原炮 水光灌注抗皱修护保湿面膜（敏感肌）袋装 21 片",
+    "id": "SICENARI sheet mask pouch 21 lembar"
+   },
+   "hook": {
+    "zh": "这样的面膜你也敢上脸？",
+    "id": "Masker kayak gini, kamu berani tempel di muka?"
+   },
+   "src": "V0272",
+   "shots": 14,
+   "sec": 84,
    "na": false,
    "source": "h3"
   },
