@@ -3,17 +3,17 @@
  "brand": "SICENARI",
  "product": {
   "zh": "SICENARI 微塑修护胶原炮 水光灌注抗皱修护保湿面膜（敏感肌）袋装 21 片",
-  "id": "SICENARI sheet mask pouch 21 lembar"
+  "id": "SICENARI PDRN Golden Mask (isi 21)"
  },
  "hook": {
-  "zh": "这样的面膜你也敢上脸？",
+  "zh": "这样的面膜你也敢上脸",
   "id": "Masker kayak gini, kamu berani tempel di muka?"
  },
- "src": "V0272",
+ "src": "V0272: 复刻抖音 交个朋友甄选爆品榜「你买的羽绒服绒子含量是多少？」外星人 AI 科普短剧",
  "cam": "user",
  "prep": {
-  "zh": "素颜，准备好 SICENARI 袋装面膜（未开封），用过的一次性面膜空袋，小圆镜，一杯清水。",
-  "id": "Wajah tanpa makeup. Siapkan masker SICENARI pouch (masih tersegel), satu sachet masker lembaran kosong bekas pakai, cermin kecil bulat, dan segelas air putih."
+  "zh": "SICENARI 面膜袋装（21 片装），面膜袋子不翻面，开袋内部挂实拍图，裸粉美甲。素颜，无妆。",
+  "id": "Produk SICENARI PDRN Golden Mask (isi 21 lembar), kuku pakai kuteks nude pink. Wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -22,8 +22,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "敷着白色面膜",
-    "id": "Pakai masker lembaran putih polos"
+    "zh": "素颜，敷着面膜",
+    "id": "Wajah tanpa makeup, sudah pakai sheet mask putih polos"
    },
    "do": {
     "zh": "",
@@ -37,8 +37,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "敷着白色面膜",
-    "id": "Pakai masker lembaran putih polos"
+    "zh": "素颜，敷着面膜",
+    "id": "Wajah tanpa makeup, masih pakai sheet mask putih polos"
    },
    "do": {
     "zh": "",
@@ -52,12 +52,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "敷着白色面膜",
-    "id": "Pakai masker lembaran putih polos"
+    "zh": "素颜，敷着面膜",
+    "id": "Wajah tanpa makeup, sudah pakai sheet mask putih polos"
    },
    "do": {
-    "zh": "撕下面膜，照镜子检查脸。",
-    "id": "Kelupas maskernya, lalu cek wajah di cermin."
+    "zh": "撕下面膜。用小镜子检查脸。",
+    "id": "Kelupas maskernya. Cek wajah di cermin kecil."
    },
    "lines": "Lho, kok nggak ada bedanya sama sekali! Ini kan masker mahal!"
   },
@@ -66,10 +66,7 @@
    "sec": 5,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -81,10 +78,7 @@
    "sec": 4,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -96,13 +90,10 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "挤空袋里的精华抹脖子。",
-    "id": "Peras sachet kosongnya, lalu oleskan esensinya ke leher."
+    "zh": "挤出小袋中剩余的精华液到脖子和手。",
+    "id": "Peras sachet kosong, oleskan sisa esensi ke leher dan tangan."
    },
    "lines": "Kamu beli masker Korea sekali cuma kuat satu lembar, terus disimpan nunggu weekend. Habis dipakai pun nggak rela dibuang, sisa esensinya diperas buat leher. Seminggu sekali, kulitmu mana bisa kejaga?"
   },
@@ -111,10 +102,7 @@
    "sec": 4,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -123,46 +111,37 @@
   },
   {
    "n": 8,
-   "sec": 9,
+   "sec": 12,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
-   "lines": "Aku udah ngamatin manusia ribuan tahun. Orang Korea maskeran tiap hari, bukan seminggu sekali. Kulit bagus itu dirawat tiap hari, kayak minum air, nggak bisa seminggu sekali."
+   "lines": "Aku udah ngamatin manusia ribuan tahun. Orang Korea maskeran tiap hari, bukan seminggu sekali. Kulit bagus itu dirawat tiap hari, kayak minum air, nggak bisa seminggu sekali. Ini SICENARI, satu kantong isi dua puluh satu lembar."
   },
   {
    "n": 9,
-   "sec": 10,
+   "sec": 7,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，logo正面对着镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
-   "lines": "Ini SICENARI, satu kantong isi dua puluh satu lembar. Komposisi nomor satunya Bifida, bahan andalan merek-merek besar ini, ada PDRN sama kolagen juga. Dengerin, kantongnya goyang aja bunyinya esensi semua."
+   "lines": "Komposisi nomor satunya Bifida, bahan andalan merek-merek besar ini, ada PDRN sama kolagen juga. Dengerin, kantongnya goyang aja bunyinya esensi semua."
   },
   {
    "n": 10,
    "sec": 8,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "从袋子里拿出一片面膜，挤精华抹脖子和手背，然后展示产品。",
-    "id": "Ambil satu lembar masker dari pouch, oleskan sisa esensi ke leher dan punggung tangan, lalu tunjukkan produknya."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Wah, tiap lembarnya basah banget! Sisa esensinya masih cukup buat leher sama tangan. Sehari pakai selembar nggak sampai tujuh ribu, tiap hari nggak sayang!"
   },
@@ -171,10 +150,7 @@
    "sec": 6,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -186,10 +162,7 @@
    "sec": 8,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -201,12 +174,9 @@
    "sec": 4,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，logo正面对着镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Mulai sekarang aku maskeran tiap hari!"
@@ -216,12 +186,9 @@
    "sec": 4,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，logo正面对着镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Manusia… akhirnya pinter juga."

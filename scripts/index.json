@@ -4,14 +4,14 @@
    "id": "V0272",
    "brand": "VEIRFOO",
    "product": {
-    "zh": "鎏金蛋白膜 Golden Mask #9",
-    "id": "VEIRFOO Golden Mask #9"
+    "zh": "VEIRFOO 鎏金蛋白膜 Golden Mask #9",
+    "id": "VEIRFOO Golden Mask"
    },
    "hook": {
     "zh": "叠精华误区＋看三点",
     "id": "Kesalahan pakai serum berlapis-lapis + lihat tiga hal ini"
    },
-   "src": "外星人 AI 科普短剧",
+   "src": "",
    "shots": 15,
    "sec": 93,
    "na": false,
@@ -1552,13 +1552,13 @@
    "brand": "SICENARI",
    "product": {
     "zh": "SICENARI 微塑修护胶原炮 水光灌注抗皱修护保湿面膜（敏感肌）袋装 21 片",
-    "id": "SICENARI sheet mask pouch 21 lembar"
+    "id": "SICENARI PDRN Golden Mask (isi 21)"
    },
    "hook": {
-    "zh": "这样的面膜你也敢上脸？",
+    "zh": "这样的面膜你也敢上脸",
     "id": "Masker kayak gini, kamu berani tempel di muka?"
    },
-   "src": "V0272",
+   "src": "V0272: 复刻抖音 交个朋友甄选爆品榜「你买的羽绒服绒子含量是多少？」外星人 AI 科普短剧",
    "shots": 14,
    "sec": 84,
    "na": false,

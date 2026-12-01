@@ -2,18 +2,18 @@
  "id": "V0272",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "鎏金蛋白膜 Golden Mask #9",
-  "id": "VEIRFOO Golden Mask #9"
+  "zh": "VEIRFOO 鎏金蛋白膜 Golden Mask #9",
+  "id": "VEIRFOO Golden Mask"
  },
  "hook": {
   "zh": "叠精华误区＋看三点",
   "id": "Kesalahan pakai serum berlapis-lapis + lihat tiga hal ini"
  },
- "src": "外星人 AI 科普短剧",
+ "src": "",
  "cam": "user",
  "prep": {
-  "zh": "产品：VEIRFOO 鎏金蛋白膜。道具：面膜刷。素颜出镜。",
-  "id": "Produk: VEIRFOO Golden Mask #9. Alat: kuas masker. Wajah bersih tanpa makeup."
+  "zh": "产品：VEIRFOO 鎏金蛋白膜（金色软管），面膜刷。素颜出镜。",
+  "id": "Produk: VEIRFOO Golden Mask (tube emas), kuas masker. Wajah harus bersih tanpa makeup."
  },
  "shots": [
   {
@@ -141,7 +141,10 @@
    "sec": 7,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "全脸有光泽感，像涂了一层透明釉。",
+    "id": "Wajah sudah dilapisi masker, terlihat glowing."
+   },
    "do": {
     "zh": "",
     "id": ""
@@ -154,12 +157,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上已经涂好面膜，已成膜。",
-    "id": "Wajah sudah pakai masker, sudah jadi lapisan film."
+    "zh": "全脸已涂抹 VEIRFOO 鎏金蛋白膜，已成膜。",
+    "id": "Wajah sudah dilapisi VEIRFOO Golden Mask yang sudah mengering."
    },
    "do": {
-    "zh": "撕下面膜。",
-    "id": "Kelupas maskernya. Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "剥掉面膜。",
+    "id": "Kelupas maskernya. Tekan pipi pas bilang kenyal. Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Wah, kelupas satu lembar utuh, tipis kayak plastik wrap, nggak sakit sama sekali! Aku ngerasa kulitku nggak ketarik, nggak kering, halus banget pas dipegang, kerasa lebih kenyal juga. Hah, yang kayak gini pasti mahal banget, ya?"
   },
@@ -194,8 +197,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Manusia… akhirnya pinter juga."
   }
