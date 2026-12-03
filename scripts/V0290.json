@@ -1,0 +1,82 @@
+{
+ "id": "V0290",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "VEIRFOO鎏金蛋白膜",
+  "id": "VEIRFOO Golden Mask"
+ },
+ "hook": {
+  "zh": "小黄车崩价怕回原价快下单",
+  "id": "Keranjang kuning ambyar, buruan checkout sebelum balik ke harga normal"
+ },
+ "src": "TikTok @vviww_ 7714003369689451783",
+ "cam": "user",
+ "prep": {
+  "zh": "VEIRFOO鎏金蛋白膜产品，双手及手臂洁净。",
+  "id": "Produk VEIRFOO Golden Mask, tangan dan lengan bersih."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Parah sih, kalau aku nggak cek keranjang kuning aku, aku nggak bakal tahu Golden Mask dari VEIRFOO hari ini lagi ambyar banget, Guys!"
+  },
+  {
+   "n": 2,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Ini masker oles Korea yang lagi viral, ada PDRN dari ekstrak salmon. Habis maskeran, aku nggak perlu numpuk serum dan krim lagi."
+  },
+  {
+   "n": 3,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Teksturnya creamy, ada kilau keemasan tipis. Aku oles tipis ke lengan, tunggu kering terus kelupas satu lembar utuh, aku ngerasa lenganku halus dan glowing."
+  },
+  {
+   "n": 4,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Harga normalnya lumayan, aku biasanya sayang belinya. Tapi hari ini promonya beneran seambyar itu, aku takut besok udah balik ke harga normal."
+  },
+  {
+   "n": 5,
+   "sec": 5,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Jadi sebelum balik ke harga normal, buruan cek keranjang kuning bawah dan langsung checkout aja!"
+  }
+ ],
+ "na": true,
+ "source": "h3"
+}

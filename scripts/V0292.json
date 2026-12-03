@@ -1,0 +1,82 @@
+{
+ "id": "V0292",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "VEIRFOO 鎏金蛋白膜",
+  "id": "VEIRFOO Golden Mask"
+ },
+ "hook": {
+  "zh": "小黄车崩价怕回原价快下单",
+  "id": "Golden Mask lagi ambyar banget"
+ },
+ "src": "TikTok @vviww_",
+ "cam": "user",
+ "prep": {
+  "zh": "VEIRFOO 鎏金蛋白膜两支，棕色毛毯背景，保持手部干净。",
+  "id": "Dua buah produk Golden Mask VEIRFOO, alas karpet cokelat, tangan bersih."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Parah sih, kalau aku nggak cek keranjang kuning aku hari ini, aku nggak bakal tahu Golden Mask dari VEIRFOO ini lagi ambyar banget, Guys. Asli."
+  },
+  {
+   "n": 2,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Awalnya aku lihat beauty influencer yang rekomen, asli dari Korea, buat ngelembapin sekaligus ngerawat kulit. Harga normalnya lumayan, aku sayang belinya."
+  },
+  {
+   "n": 3,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Masker oles, teksturnya creamy dengan kilau keemasan tipis, ada PDRN dari ekstrak salmon. Kering jadi lapisan bening, terus kelupas. Aku ngerasa kulitku lebih halus dan kenyal."
+  },
+  {
+   "n": 4,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Aku takutnya promo ini cuma hari ini, besok udah balik ke harga normal. Jadi mending kalian checkout sekarang aja, Guys."
+  },
+  {
+   "n": 5,
+   "sec": 5,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Buruan cek keranjang kuning aku sekarang juga, sebelum balik ke harga normal, langsung checkout aja!"
+  }
+ ],
+ "na": true,
+ "source": "h3"
+}

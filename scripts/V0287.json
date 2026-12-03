@@ -1,0 +1,70 @@
+{
+ "id": "V0287",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "VEIRFOO水光油霜",
+  "id": "VEIRFOO Pink Bling Bling Cream"
+ },
+ "hook": {
+  "zh": "产品大促价格太优惠快去抢购",
+  "id": "Pink Bling Bling Cream VEIRFOO promonya ambyar banget sampai borong satu kotak"
+ },
+ "src": "TikTok @vviww_ 7714003369689451783",
+ "cam": "user",
+ "prep": {
+  "zh": "准备VEIRFOO水光油霜产品，盖子盖好，正面朝向镜头。",
+  "id": "Produk VEIRFOO Pink Bling Bling Cream dalam kondisi tertutup rapi."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Guys, aku kaget banget! Pink Bling Bling Cream VEIRFOO di keranjang kuning aku hari ini promonya ambyar banget, sampai aku borong satu kotak penuh."
+  },
+  {
+   "n": 2,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Ini oil cream PDRN asli Korea, ada kolagen sama niacinamide juga. Gentle banget, aku pakai nggak ngerasa perih sama sekali."
+  },
+  {
+   "n": 3,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Lotion pink, sekali usap langsung meresap, nggak lengket. Aku pakai pagi buat base makeup, malam buat skincare, aku ngerasa kulitku lebih lembap dan glowing."
+  },
+  {
+   "n": 4,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Harga normalnya lumayan, tapi hari ini beneran seambyar itu. Takutnya besok udah balik normal, jadi buruan cek keranjang kuning aku dan langsung checkout aja!"
+  }
+ ],
+ "na": true,
+ "source": "h3"
+}

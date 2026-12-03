@@ -1,0 +1,70 @@
+{
+ "id": "V0285",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "粉紫镭射管水光油霜",
+  "id": "VEIRFOO Pink Bling Bling Cream"
+ },
+ "hook": {
+  "zh": "囤货崩价好物分享",
+  "id": "Beb, parah sih! Kalau aku nggak cek keranjang kuning aku hari ini..."
+ },
+ "src": "TikTok @nainem13",
+ "cam": "user",
+ "prep": {
+  "zh": "准备好四支 VEIRFOO 粉紫镭射管水光油霜产品，保持瓶盖完整。",
+  "id": "Empat tube VEIRFOO Pink Bling Bling Cream."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 9,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Beb, parah sih! Kalau aku nggak cek keranjang kuning aku hari ini, aku nggak bakal tahu Pink Bling Bling Cream dari VEIRFOO ini lagi ambyar banget. Asli!"
+  },
+  {
+   "n": 2,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Makanya aku langsung stok beberapa tube sekaligus. Ini oil cream PDRN asli Korea, harga normalnya lumayan, biasanya aku sayang belinya."
+  },
+  {
+   "n": 3,
+   "sec": 10,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Lihat, lotion pink yang ringan banget, sekali usap langsung meresap. Walaupun oil cream, nggak lengket sama sekali. Sisanya aku oles ke leher dan tangan, aku ngerasa kulitku lembap dan glowing."
+  },
+  {
+   "n": 4,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Tapi harga tiap akun beda-beda ya Beb, aku takut besok udah balik ke harga normal. Buruan klik keranjang kuning di bawah, langsung checkout aja!"
+  }
+ ],
+ "na": true,
+ "source": "h3"
+}

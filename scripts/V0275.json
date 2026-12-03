@@ -1,0 +1,70 @@
+{
+ "id": "V0275",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "VEIRFOO 水光霜",
+  "id": "VEIRFOO Hydraglow Cream"
+ },
+ "hook": {
+  "zh": "限时大降价，快去抢购",
+  "id": "Buruan check out sebelum harga normal!"
+ },
+ "src": "TikTok @vviww_",
+ "cam": "user",
+ "prep": {
+  "zh": "四支 VEIRFOO 水光霜新版（透明盖），卧室深灰地毯。尽量用暖色台灯背光。",
+  "id": "Empat tube krim VEIRFOO tutup transparan di atas karpet abu-abu. Kalau bisa di bawah lampu tidur."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Beb, parah sih! Kalau aku nggak cek keranjang kuning aku hari ini, aku nggak bakal tahu Bling Bling Cream dari VEIRFOO ini lagi ambyar banget. Asli!"
+  },
+  {
+   "n": 2,
+   "sec": 6,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Makanya aku langsung stok beberapa tube sekaligus. Ini krim PDRN asli Korea, harga normalnya lumayan, biasanya aku sayang belinya."
+  },
+  {
+   "n": 3,
+   "sec": 9,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "挤出乳液并推开。",
+    "id": "Tekan tube keluarkan krim lalu ratakan di tangan."
+   },
+   "lines": "Lihat, krim putih, digosok langsung jadi air dan meresap. Primer, krim, toner, lotion jadi satu. Sisanya aku oles ke leher dan tangan, aku ngerasa kulitku lembap dan glowing."
+  },
+  {
+   "n": 4,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Tapi harga tiap akun beda-beda ya Beb, aku takut besok udah balik ke harga normal. Buruan klik keranjang kuning di bawah, langsung checkout aja!"
+  }
+ ],
+ "na": true,
+ "source": "h3"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "V0295",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "VEIRFOO 水光胶原蛋白膜",
+  "id": "VEIRFOO Masker PDRN"
+ },
+ "hook": {
+  "zh": "小黄车崩价快抢",
+  "id": "Keranjang kuning harganya ambyar"
+ },
+ "src": "TikTok @vviww_",
+ "cam": "user",
+ "prep": {
+  "zh": "产品带盖，正面朝向镜头。",
+  "id": "Produk dengan tutup, logo bagian depan menghadap kamera."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正对着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Parah sih, gara-gara Cece Celo aku iseng cek keranjang kuning, eh ternyata masker peel off PDRN dari VEIRFOO ini hari ini harganya lagi ambyar banget, guys!"
+  },
+  {
+   "n": 2,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正对着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Asli nih, harga normalnya tuh nggak segini. Tapi kalau kalian checkout sekarang, dapetnya jauh di bawah harga normal. Asli, jauh banget di bawahnya!"
+  },
+  {
+   "n": 3,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Maskernya tinggal dioles, tunggu kering, terus dikelupas satu lembar. Habis dikelupas, kulitku kerasa kenyal, plumpy, glowing banget, guys."
+  },
+  {
+   "n": 4,
+   "sec": 10,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正对着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Makanya guys, mending checkout hari ini aja, promonya bener-bener seambyar itu. Aku takutnya besok udah balik ke harga normal. Jadi sebelum balik, buruan klik keranjang kuning di kiri bawah, langsung checkout aja!"
+  }
+ ],
+ "na": false,
+ "source": "h3"
+}

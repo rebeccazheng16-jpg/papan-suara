@@ -1,0 +1,70 @@
+{
+ "id": "V0286",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "VEIRFOO 鎏金蛋白膜",
+  "id": "VEIRFOO Golden Mask"
+ },
+ "hook": {
+  "zh": "限时大降价，快囤货",
+  "id": "Golden Mask VEIRFOO lagi ambyar banget"
+ },
+ "src": "TikTok @nainem13",
+ "cam": "user",
+ "prep": {
+  "zh": "产品带盖，标志正面朝着镜头。尽量在暖光下拍摄。",
+  "id": "Produk dengan tutup, logo bagian depan menghadap kamera. Kalau bisa di ruangan dengan cahaya hangat."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时标志正面朝着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Beb, parah sih! Kalau aku nggak cek keranjang kuning aku hari ini, aku nggak bakal tahu Golden Mask dari VEIRFOO ini lagi ambyar banget. Asli!"
+  },
+  {
+   "n": 2,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时标志正面朝着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Makanya aku langsung stok beberapa tube sekaligus. Ini masker oles PDRN asli Korea, harga normalnya lumayan, biasanya aku sayang belinya."
+  },
+  {
+   "n": 3,
+   "sec": 9,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时标志正面朝着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Lihat, teksturnya creamy, ada kilau keemasan tipis. Aku oles juga ke leher dan tangan, tunggu kering terus kelupas satu lembar utuh. Aku ngerasa kulitku lebih halus dan kenyal."
+  },
+  {
+   "n": 4,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时标志正面朝着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Tapi harga tiap akun beda-beda ya Beb, aku takut besok udah balik ke harga normal. Buruan klik keranjang kuning di bawah, langsung checkout aja!"
+  }
+ ],
+ "na": true,
+ "source": "h3"
+}

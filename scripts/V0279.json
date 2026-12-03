@@ -1,0 +1,82 @@
+{
+ "id": "V0279",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "VEIRFOO 水光霜",
+  "id": "VEIRFOO Bling Bling Cream"
+ },
+ "hook": {
+  "zh": "水光霜价格跳水快抢",
+  "id": "Bling Bling Cream VEIRFOO lagi ambyar banget"
+ },
+ "src": "TikTok @vviww_",
+ "cam": "user",
+ "prep": {
+  "zh": "准备好 VEIRFOO 水光霜带透明盖产品，保持正面朝向镜头。",
+  "id": "Siapkan VEIRFOO Bling Bling Cream dengan tutup transparan, logo menghadap ke depan."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Parah sih, kalau aku nggak cek keranjang kuning aku, aku nggak bakal tahu Bling Bling Cream dari VEIRFOO hari ini lagi ambyar banget, Guys!"
+  },
+  {
+   "n": 2,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Ini krim PDRN Korea yang lagi viral. Primer, krim, toner, lotion jadi satu, habis cuci muka aku nggak perlu numpuk skincare lagi."
+  },
+  {
+   "n": 3,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Lihat, krim putih, digosok langsung jadi air dan meresap. Aku oles ke lengan, aku ngerasa lenganku langsung lembap dan glowing."
+  },
+  {
+   "n": 4,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Harga normalnya lumayan, aku biasanya sayang belinya. Tapi hari ini promonya beneran seambyar itu, aku takut besok udah balik ke harga normal."
+  },
+  {
+   "n": 5,
+   "sec": 5,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Jadi sebelum balik ke harga normal, buruan cek keranjang kuning bawah dan langsung checkout aja!"
+  }
+ ],
+ "na": true,
+ "source": "h3"
+}

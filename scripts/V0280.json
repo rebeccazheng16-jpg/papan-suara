@@ -1,0 +1,82 @@
+{
+ "id": "V0280",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "VEIRFOO水光胶原蛋白膜",
+  "id": "VEIRFOO Collagen Mask"
+ },
+ "hook": {
+  "zh": "限时大降价快抢",
+  "id": "Keranjang kuning VEIRFOO lagi ambyar banget"
+ },
+ "src": "TikTok @vviww_",
+ "cam": "user",
+ "prep": {
+  "zh": "VEIRFOO水光胶原蛋白膜带盖产品，干净白色桌面。如果可以，保持桌面整洁明亮。",
+  "id": "Produk VEIRFOO Collagen Mask dengan tutup, meja putih bersih. Kalau bisa, cahaya ruangan terang."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Parah sih, kalau aku nggak cek keranjang kuning aku, aku nggak bakal tahu Collagen Mask dari VEIRFOO hari ini lagi ambyar banget, Guys!"
+  },
+  {
+   "n": 2,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Ini masker oles Korea yang lagi viral, ada PDRN dari ekstrak salmon. Habis maskeran, aku nggak perlu numpuk serum dan krim lagi."
+  },
+  {
+   "n": 3,
+   "sec": 6,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Teksturnya lembut banget kayak yogurt. Aku oles ke lengan, gampang banget ratanya, aku ngerasa lenganku langsung lembap dan glowing."
+  },
+  {
+   "n": 4,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Harga normalnya lumayan, aku biasanya sayang belinya. Tapi hari ini promonya beneran seambyar itu, aku takut besok udah balik ke harga normal."
+  },
+  {
+   "n": 5,
+   "sec": 5,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Jadi sebelum balik ke harga normal, buruan cek keranjang kuning bawah dan langsung checkout aja!"
+  }
+ ],
+ "na": true,
+ "source": "h3"
+}

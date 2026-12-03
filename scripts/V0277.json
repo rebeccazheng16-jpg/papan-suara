@@ -1,0 +1,70 @@
+{
+ "id": "V0277",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "VEIRFOO 水光霜",
+  "id": "VEIRFOO Bling Bling Cream"
+ },
+ "hook": {
+  "zh": "小黄车崩价快抢",
+  "id": "Promo ambyar di keranjang kuning"
+ },
+ "src": "TikTok @vviww_",
+ "cam": "user",
+ "prep": {
+  "zh": "产品带盖，标志朝向镜头，不露脸，只拍手和白袖口。",
+  "id": "Produk dengan tutup, logo menghadap kamera, tidak perlu wajah, hanya tangan dan manset putih."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时标志朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Guys, aku kaget banget! Bling Bling Cream VEIRFOO di keranjang kuning aku hari ini promonya ambyar banget, sampai aku borong satu kotak penuh."
+  },
+  {
+   "n": 2,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Ini krim PDRN asli Korea, ada alpha arbutin sama kolagen juga. Gentle banget, aku pakai nggak ngerasa perih sama sekali."
+  },
+  {
+   "n": 3,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Krim putih, digosok langsung jadi air. Aku pakai tiap pagi sebelum makeup, aku ngerasa kulitku lebih lembap, lebih cerah dan glowing."
+  },
+  {
+   "n": 4,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时标志朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Harga normalnya lumayan, tapi hari ini beneran seambyar itu. Takutnya besok udah balik normal, jadi buruan cek keranjang kuning aku dan langsung checkout aja!"
+  }
+ ],
+ "na": true,
+ "source": "h3"
+}

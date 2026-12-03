@@ -1,0 +1,70 @@
+{
+ "id": "V0276",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "水光胶原蛋白膜 VEIRFOO PDRN Hydraglow Collagen Mask",
+  "id": "VEIRFOO PDRN Collagen Mask"
+ },
+ "hook": {
+  "zh": "水光面膜崩价抢购",
+  "id": "Collagen Mask VEIRFOO lagi ambyar"
+ },
+ "src": "TikTok @vviww_",
+ "cam": "user",
+ "prep": {
+  "zh": "带包装盖的VEIRFOO PDRN胶原蛋白膜管，无须化妆。",
+  "id": "Tube VEIRFOO PDRN Collagen Mask tertutup, bare face."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标朝向镜头",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Beb, parah sih! Kalau aku nggak cek keranjang kuning aku hari ini, aku nggak bakal tahu Collagen Mask dari VEIRFOO ini lagi ambyar banget. Asli!"
+  },
+  {
+   "n": 2,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标朝向镜头",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Makanya aku langsung stok beberapa tube sekaligus. Ini masker oles PDRN asli Korea, harga normalnya lumayan, biasanya aku sayang belinya."
+  },
+  {
+   "n": 3,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Lihat, teksturnya lembut kayak yogurt, gampang banget diratain. Aku oles juga ke leher dan tangan, habis dilepas aku ngerasa kulitku lebih halus dan kenyal."
+  },
+  {
+   "n": 4,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标朝向镜头",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Tapi harga tiap akun beda-beda ya Beb, aku takut besok udah balik ke harga normal. Buruan klik keranjang kuning di bawah, langsung checkout aja!"
+  }
+ ],
+ "na": true,
+ "source": "h3"
+}

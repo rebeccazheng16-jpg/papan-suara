@@ -1,0 +1,73 @@
+{
+ "id": "V0296",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "VEIRFOO 水光胶原蛋白膜",
+  "id": "VEIRFOO Collagen Mask"
+ },
+ "hook": {
+  "zh": "跟风闺蜜同款面膜",
+  "id": "Selalu percaya sama selera Celo"
+ },
+ "src": "",
+ "cam": "user",
+ "prep": {
+  "zh": "VEIRFOO 胶原蛋白膜，保持素颜。",
+  "id": "VEIRFOO Collagen Mask, pastikan wajah bersih tanpa makeup."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 10,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正对着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Selalu percaya sama selera Celo soal pilih masker, dan ternyata dia memang nggak bohong! Pas aku ganti ke masker yang sama kayak dia, wajahku yang kusam, pipiku yang mulai turun, kulitku yang kering..."
+  },
+  {
+   "n": 2,
+   "sec": 11,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正对着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Ini dia VEIRFOO Collagen Mask yang lagi viral banget, masker peel off dari Korea yang tinggal dioles, terus pas kering bisa dikelupas satu lembar utuh. Isinya ada PDRN, bahan ala klinik Korea dari ekstrak DNA salmon."
+  },
+  {
+   "n": 3,
+   "sec": 10,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "半脸涂抹状态，随后撕开。",
+    "id": "Setengah wajah sudah diolesi masker, lalu dikelupas."
+   },
+   "do": {
+    "zh": "从边缘撕开面膜。",
+    "id": "Kelupas maskernya dari pinggir."
+   },
+   "lines": "Teksturnya kayak yogurt, cukup oles selapis, tunggu sampai bening, terus kelupas dari pinggir wajah. Kulitku kerasa lebih kenyal, kelihatan lebih cerah dan glowing, wajahku berasa penuh kolagen."
+  },
+  {
+   "n": 4,
+   "sec": 10,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正对着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Di Korea harganya segini loh. Tapi sekarang di keranjang kuning harganya lagi ambyar, jauh di bawah harga normal. Sis, buruan klik keranjang kuning di kiri bawah sebelum balik ke harga normal!"
+  }
+ ],
+ "na": false,
+ "source": "h3"
+}

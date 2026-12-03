@@ -1,0 +1,82 @@
+{
+ "id": "V0283",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "VEIRFOO 水光霜",
+  "id": "VEIRFOO Bling Bling Cream"
+ },
+ "hook": {
+  "zh": "空调房干皮毛孔多",
+  "id": "Kulit kering karena AC dan kusam"
+ },
+ "src": "SICENARI S0260",
+ "cam": "user",
+ "prep": {
+  "zh": "VEIRFOO 水光霜产品（带透明盖，正面朝向镜头）。尽量在光线明亮、背景干净的室内拍摄。",
+  "id": "Produk krim VEIRFOO dengan tutup transparan, bagian depan menghadap kamera. Kalau bisa, rekam di ruangan yang terang dan latar belakang rapi."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 9,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Guys, kalau tiap hari kena AC, kulit kering, kusam, garis halus banyak, dengerin ini. Bling Bling Cream VEIRFOO di keranjang kuning aku hari ini lagi ambyar banget!"
+  },
+  {
+   "n": 2,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Ini krim PDRN Korea yang lagi viral. Primer, krim, toner, lotion jadi satu. Cuci muka, oles ini, beres! Aku nggak perlu numpuk skincare lagi."
+  },
+  {
+   "n": 3,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "挤出乳液时动作在这一段发生。",
+    "id": "Tekan keluar sedikit krimnya."
+   },
+   "lines": "Selain PDRN, ada alpha arbutin sama kolagen. Krim putih, digosok langsung jadi air. Sisanya aku oles ke lengan, aku ngerasa langsung meresap dan glowing."
+  },
+  {
+   "n": 4,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Harga normalnya lumayan, jarang banget dapet promo kayak gini. Aku takutnya kalau nggak checkout sekarang, besok udah balik ke harga normal."
+  },
+  {
+   "n": 5,
+   "sec": 6,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Klik keranjang kuning di kiri bawah sekarang juga, sebelum balik ke harga normal, langsung checkout aja!"
+  }
+ ],
+ "na": true,
+ "source": "h3"
+}

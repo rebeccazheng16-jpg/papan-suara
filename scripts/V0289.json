@@ -1,0 +1,82 @@
+{
+ "id": "V0289",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "VEIRFOO 水光油霜",
+  "id": "VEIRFOO Pink Bling Bling Cream"
+ },
+ "hook": {
+  "zh": "粉紫镭射管小黄车崩价快抢",
+  "id": "Pink Bling Bling Cream dari VEIRFOO hari ini lagi ambyar banget"
+ },
+ "src": "TikTok @vviww_ 7714003369689451783",
+ "cam": "user",
+ "prep": {
+  "zh": "VEIRFOO 粉紫镭射管水光油霜，保持桌面干净。如果可以，光线要明亮柔和。",
+  "id": "Produk VEIRFOO Pink Bling Bling Cream. Kalau bisa, pencahayaan meja kerja terang dan rapi."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Parah sih, kalau aku nggak cek keranjang kuning aku, aku nggak bakal tahu Pink Bling Bling Cream dari VEIRFOO hari ini lagi ambyar banget, Guys!"
+  },
+  {
+   "n": 2,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Ini oil cream Korea yang lagi viral, ada PDRN dari ekstrak salmon. Habis cuci muka, oles sedikit aja, aku nggak perlu numpuk serum dan krim lagi."
+  },
+  {
+   "n": 3,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Teksturnya lotion pink yang ringan banget. Aku oles ke lengan, sekali usap langsung meresap, aku ngerasa lenganku lembap dan glowing."
+  },
+  {
+   "n": 4,
+   "sec": 7,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Harga normalnya lumayan, aku biasanya sayang belinya. Tapi hari ini promonya beneran seambyar itu, aku takut besok udah balik ke harga normal."
+  },
+  {
+   "n": 5,
+   "sec": 5,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Jadi sebelum balik ke harga normal, buruan cek keranjang kuning bawah dan langsung checkout aja!"
+  }
+ ],
+ "na": true,
+ "source": "h3"
+}
