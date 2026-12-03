@@ -2,18 +2,18 @@
  "id": "V0166",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO水光胶原蛋白膜",
+  "zh": "水光胶原蛋白膜 Sodium DNA Hydraglow Collagen Mask",
   "id": "VEIRFOO Collagen Mask"
  },
  "hook": {
-  "zh": "皮肤好得像宁宁就别试",
-  "id": "Kalau kulit kamu kencang, jangan cobain masker ini"
+  "zh": "不需熬夜也有韩系水光肌",
+  "id": "gak usah buang waktu nyoba deh"
  },
  "src": "TikTok @beliicia",
  "cam": "user",
  "prep": {
-  "zh": "准备好VEIRFOO胶原蛋白膜，保持素颜。",
-  "id": "Sediakan collagen mask VEIRFOO dengan tutup terpasang dan pastikan wajah polos tanpa makeup."
+  "zh": "产品带盖，logo正面朝向镜头；素颜，无妆。尽量在光线柔和的室内拍摄。",
+  "id": "Produk dengan tutup, logo bagian depan menghadap kamera. Wajah polos tanpa makeup. Kalau bisa rekam di ruangan dengan pencahayaan lembut."
  },
  "shots": [
   {
@@ -23,10 +23,10 @@
    "broll": false,
    "face": {
     "zh": "右脸和额头已涂抹面膜",
-    "id": "Sisi kanan wajah dan dahi sudah dilapisi masker"
+    "id": "Sisi kanan wajah dan dahi sudah dioleskan masker"
    },
    "do": {
-    "zh": "展示产品时商标朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Kalau kulit kamu kencang, nggak kendor, nggak pernah begadang, dan nggak pernah pengen punya kulit glowing kayak Ningning aespa, jangan pernah cobain masker ini. Karena masker inilah yang bakal bantu kamu hemat biaya, jadi nggak perlu treatment sampai ke Korea."
@@ -37,11 +37,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "全脸已均匀涂抹面膜",
-    "id": "Seluruh wajah sudah dilapisi masker secara merata"
+    "zh": "全脸已均匀涂抹乳白色面膜",
+    "id": "Seluruh wajah sudah rata dengan masker"
    },
    "do": {
-    "zh": "展示产品时商标朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "BTW, lihat deh teksturnya ringan banget, kayak yogurt, dan goodness di dalamnya nggak kalah sama sheet mask premium. Soalnya di sini mereka pakai PDRN dari ekstrak salmon, yang harga satu mili-nya aja udah bikin kaget."
@@ -52,11 +52,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "全脸已均匀涂抹面膜",
-    "id": "Seluruh wajah sudah dilapisi masker secara merata"
+    "zh": "全脸已均匀涂抹乳白色面膜",
+    "id": "Seluruh wajah sudah rata dengan masker"
    },
    "do": {
-    "zh": "展示产品时商标朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Mungkin kalian belum familiar sama brand-nya, tapi ini produk asli impor dari Korea, jadi seratus persen ori, dan aku beneran ngerasa manfaatnya di kulitku. Jangan kaget, di Korea harganya segini loh, tapi aku dapatnya pas lagi promo sih."
@@ -67,11 +67,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "面膜干透形成透明薄膜",
-    "id": "Masker sudah kering transparan di wajah"
+    "zh": "面膜干透形成透明胶膜",
+    "id": "Masker sudah kering jadi lapisan transparan"
    },
    "do": {
-    "zh": "揭下整片面膜。",
+    "zh": "撕下面膜。",
     "id": "Kelupas maskernya."
    },
    "lines": "Kurang apa lagi, udah ada hasil uji klinisnya juga, jadi aku pakainya tenang. Dan pas udah kering, dilepasnya super gampang banget."
@@ -82,8 +82,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "撕掉面膜后的素颜",
-    "id": "Wajah bersih setelah masker dilepas"
+    "zh": "撕完面膜后的干净素颜",
+    "id": "Wajah polos bersih setelah lepas masker"
    },
    "do": {
     "zh": "",
@@ -97,11 +97,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜玻璃肌",
-    "id": "Wajah polos dengan kilau sehat"
+    "zh": "撕完面膜后的干净素颜",
+    "id": "Wajah polos bersih setelah lepas masker"
    },
    "do": {
-    "zh": "展示产品时商标朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Bahkan tulisan di kemasannya juga ada bahasa Korea-nya loh. Collagen mask VEIRFOO ini, menurutku wajib banget kalian punya. Ini beneran lifehack, kamu nggak perlu pakai skincare sepuluh langkah, cukup pakai ini aja, hasilnya di aku udah kayak gini."
@@ -112,8 +112,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜玻璃肌",
-    "id": "Wajah polos dengan kilau sehat"
+    "zh": "撕完面膜后的干净素颜",
+    "id": "Wajah polos bersih setelah lepas masker"
    },
    "do": {
     "zh": "",

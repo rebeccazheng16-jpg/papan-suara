@@ -2,18 +2,18 @@
  "id": "V0165",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 银管素颜霜 Tone-Up Cream",
+  "zh": "VEIRFOO 素颜霜",
   "id": "VEIRFOO Tone-Up Cream"
  },
  "hook": {
-  "zh": "长痘素颜也想要伪素颜遮瑕",
-  "id": "Wajah jerawatan tetap mau punya coverage"
+  "zh": "长痘也能用的清透伪素颜霜",
+  "id": "Tone up ada PDRN generasi 2"
  },
  "src": "TikTok @meimeimecin",
  "cam": "user",
  "prep": {
-  "zh": "准备 VEIRFOO 银管素颜霜（带盖，正面朝向镜头），保持素颜状态。",
-  "id": "Siapkan VEIRFOO Tone-Up Cream (tutup terpasang, logo menghadap kamera) dengan wajah polos tanpa makeup."
+  "zh": "素颜霜（盖子拧好、正面朝前），腮红刷；保持素颜无底妆。如果可以的话，背景选干净的奶白墙角。",
+  "id": "Tone-Up Cream (tutup terpasang, logo menghadap ke depan), kuas blush on; pastikan wajah bersih tanpa makeup. Kalau bisa... ambil latar sudut dinding warna putih susu."
  },
  "shots": [
   {
@@ -22,12 +22,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，带有几颗淡红痘印。",
-    "id": "Wajah polos dengan beberapa bekas jerawat tipis."
+    "zh": "素颜，带有几颗淡淡的痘印",
+    "id": "Wajah polos dengan beberapa bekas jerawat samar."
    },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "配合说话时用手指轻点脸颊上的痘印。",
+    "id": "Tekan pipi pas bilang kenyal."
    },
    "lines": "Wajah aku lagi jerawatan nih, banyak banget. Satu, dua, tiga, empat. Gara-gara aku lagi suka makan cokelat akhir-akhir ini, tapi aku butuh coverage."
   },
@@ -36,10 +36,7 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜。",
-    "id": "Wajah polos."
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -52,8 +49,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上有点涂的素颜霜乳液白点。",
-    "id": "Wajah dengan titik-titik lotion putih."
+    "zh": "脸上有点状的素颜霜",
+    "id": "Wajah dengan titik-titik krim."
    },
    "do": {
     "zh": "",
@@ -67,8 +64,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜霜已初步推开在全脸。",
-    "id": "Lotion tone-up sudah diratakan ke seluruh wajah."
+    "zh": "素颜霜已大致推开抹匀",
+    "id": "Krim sudah diratakan di wajah."
    },
    "do": {
     "zh": "",
@@ -82,8 +79,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜霜已完美融合，肤色均匀提亮。",
-    "id": "Wajah sudah merata dengan tone-up yang menyatu."
+    "zh": "素颜霜已完全抹匀，呈现自然好气色",
+    "id": "Wajah sudah merata dengan tone-up cream."
    },
    "do": {
     "zh": "展示产品时商标正面朝向镜头。",
@@ -96,10 +93,7 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "提亮后的精致妆效肌肤。",
-    "id": "Kulit wajah yang sudah cerah dan merata."
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -111,10 +105,7 @@
    "sec": 8,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "完妆状态，透出自然光泽。",
-    "id": "Wajah selesai dengan hasil glowing natural."
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -126,10 +117,7 @@
    "sec": 8,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "完美持妆的透亮肌肤。",
-    "id": "Wajah glowing dan merata."
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."

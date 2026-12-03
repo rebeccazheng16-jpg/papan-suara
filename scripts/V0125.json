@@ -2,18 +2,18 @@
  "id": "V0125",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 氧气小气泡精粹液 Bubble Cleanser",
+  "zh": "VEIRFOO 泡泡洁面乳 Bubble Cleanser",
   "id": "VEIRFOO Bubble Cleanser"
  },
  "hook": {
-  "zh": "明星同款泡沫洁面分享",
+  "zh": "明星都在用的洁面乳",
   "id": "Shannon dan yang lain aja pakai VEIRFOO"
  },
  "src": "TikTok @shannondorothea",
  "cam": "user",
  "prep": {
-  "zh": "准备好 VEIRFOO Bubble Cleanser 瓶子，瓶盖扣好，正面朝向镜头，保持素颜。",
-  "id": "Siapkan botol VEIRFOO Bubble Cleanser, tutup rapat dengan bagian depan menghadap kamera, pastikan wajah polos tanpa makeup."
+  "zh": "准备好 VEIRFOO 泡泡洁面乳，确保瓶盖完好、正面朝向镜头，全程素颜。尽量在光线充足的镜子前拍摄。",
+  "id": "Siapkan VEIRFOO Bubble Cleanser dengan tutup rapat dan logo menghadap kamera, pastikan wajah polos tanpa makeup. Kalau bisa, rekam di depan cermin dengan pencahayaan terang."
  },
  "shots": [
   {
@@ -21,10 +21,7 @@
    "sec": 5,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah polos"
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -36,10 +33,7 @@
    "sec": 12,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah polos"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -51,10 +45,7 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，脸颊微湿",
-    "id": "Wajah polos dan lembab"
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -66,10 +57,7 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah polos"
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -81,10 +69,7 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah polos"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -96,10 +81,7 @@
    "sec": 13,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah polos"
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."

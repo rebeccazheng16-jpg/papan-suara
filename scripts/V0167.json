@@ -2,18 +2,18 @@
  "id": "V0167",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO水光霜",
+  "zh": "水光霜 PDRN Cream",
   "id": "VEIRFOO PDRN Cream"
  },
  "hook": {
-  "zh": "韩国免税店大排长队的PDRN面霜到底值不值",
+  "zh": "韩国免税店排长队的面霜值得买吗",
   "id": "Nemu harta karun"
  },
  "src": "TikTok @veirfooofficialstore",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO PDRN 面霜，带透明盖，正面标志朝外，素颜。",
-  "id": "Krim VEIRFOO PDRN dengan tutup transparan, wajah bersih."
+  "zh": "产品带透明盖，正面朝向镜头；素颜。",
+  "id": "Produk dengan tutup transparan, logo menghadap kamera; wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -23,7 +23,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时，标志正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini dia krim yang bikin orang rela antri di duty free Korea sampai panjang banget. Mari kita buktiin, apakah worth it?"
@@ -47,8 +47,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "挤出面霜并抹开。",
-    "id": "Keluarin krimnya lalu ratakan."
+    "zh": "",
+    "id": ""
    },
    "lines": "Wah, teksturnya lembut banget, kayak yogurt. PDRN emang lagi viral banget guys, dalam dua tahun terakhir ini. Soalnya bahan bakunya memang mahal. Bahkan harga bahan bakunya per mili bisa bikin kaget banget."
   },
@@ -59,7 +59,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时，标志正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Makanya banyak orang lebih milih skincare dengan kandungan PDRN, daripada harus keluar uang banyak buat treatment. Sekarang kamu nggak perlu jauh-jauh lagi pergi ke Korea dan antri panjang. Karena kamu tinggal klik keranjang kuning di bawah sini, langsung cobain sekarang!"

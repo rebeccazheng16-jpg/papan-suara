@@ -2,18 +2,18 @@
  "id": "S0198",
  "brand": "SICENARI",
  "product": {
-  "zh": "SICENARI 微塑修护胶原炮面膜",
+  "zh": "SICENARI微塑修护胶原炮面膜",
   "id": "Sicenari PDRN Mask"
  },
  "hook": {
-  "zh": "皮肤粗糙暗沉怎么办？每日一片敷出水光肌",
+  "zh": "皮肤干燥粗糙看过来，平价好用每天敷一张",
   "id": "Yang kulitnya gradakan sini kumpul"
  },
  "src": "TikTok @pilihan_netizen.id",
  "cam": "user",
  "prep": {
-  "zh": "准备好 SICENARI 胶原炮面膜袋装，保持素颜、不上底妆。如果可以，保持室内自然光线或冷白光均匀。",
-  "id": "Sediakan satu pouch Sicenari Mask, pastikan wajah bersih tanpa makeup."
+  "zh": "准备SICENARI胶原炮面膜一袋，素颜无妆，保持皮肤干净。",
+  "id": "Sediakan satu pouch Sicenari PDRN Mask, pastikan wajah polos tanpa makeup."
  },
  "shots": [
   {
@@ -21,10 +21,7 @@
    "sec": 12,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，皮肤暗沉、粗糙、毛孔粗大（使用前）",
-    "id": "Kulit bare face yang kusam dan pori-pori terlihat."
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -36,12 +33,9 @@
    "sec": 13,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，透亮细腻的水光肌（使用后）",
-    "id": "Kulit wajah yang bersih, lembap, dan glowing."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时，标志正对镜头。",
+    "zh": "展示产品时，标志要正对镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Jangan mikir ini mahal ya, satu pouch gede ini isinya full dua puluh satu lembar, bisa buat sebulan. Jatuhnya sehari selembar nggak sampai tujuh ribu. So far selama aku pakai, nggak bikin perih atau cekit-cekit, justru berasa adem dan nyaman banget."

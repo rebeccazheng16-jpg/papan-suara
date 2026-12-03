@@ -2,18 +2,18 @@
  "id": "V0158",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 鎏金蛋白膜 Golden Mask",
+  "zh": "VEIRFOO 鎏金蛋白膜",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "轻松打造剥壳鸡蛋般的光泽肌",
+  "zh": "用完直接变成透亮新皮肤",
   "id": "Langsung jadi kulit baruu glowing"
  },
  "src": "TikTok @shannondorothea",
  "cam": "user",
  "prep": {
-  "zh": "准备好 VEIRFOO 鎏金蛋白膜产品，保持素颜，白墙背景。",
-  "id": "Siapkan produk VEIRFOO Golden Mask dengan tutup tertutup, pastikan wajah polos tanpa makeup."
+  "zh": "素颜，带有盖子且正面朝向镜头的 VEIRFOO 鎏金蛋白膜，刷子。",
+  "id": "Bare face, VEIRFOO Golden Mask dengan tutup tertutup dan logo menghadap ke depan, kuas."
  },
  "shots": [
   {
@@ -22,11 +22,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "满脸点涂膏体",
-    "id": "Wajah dipenuhi titik-titik krim."
+    "zh": "满脸点涂密集膏体",
+    "id": "Penuh titik-titik krim di seluruh wajah"
    },
    "do": {
-    "zh": "展示产品时商标正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Mau pakai PDRN dari ekstrak salmon tuh nggak perlu ribet, tinggal pakai masker ini aja. Habis itu ratain."
@@ -37,8 +37,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "全脸涂抹均匀",
-    "id": "Wajah tertutup rata dengan krim putih."
+    "zh": "满脸涂抹均匀的乳白色膏体",
+    "id": "Wajah tertutup rata lapisan krim putih susu"
    },
    "do": {
     "zh": "",
@@ -52,11 +52,11 @@
    "talk": false,
    "broll": false,
    "face": {
-    "zh": "全脸成膜状态",
-    "id": "Wajah tertutup lapisan protein kering."
+    "zh": "满脸成膜状态",
+    "id": "Wajah tertutup masker yang sudah kering"
    },
    "do": {
-    "zh": "撕掉面膜",
+    "zh": "从额头到下巴整片撕下乳白色蛋白膜。",
     "id": "Kelupas maskernya."
    },
    "lines": ""
@@ -67,11 +67,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "撕膜后素颜发光肌肤",
-    "id": "Kulit bersih setelah kelupas masker."
+    "zh": "撕膜后清透干净的素颜",
+    "id": "Wajah bersih dan glowing setelah lepas masker"
    },
    "do": {
-    "zh": "展示产品时商标正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Kulitku berasa glowing banget, padahal ini bukan suntik dokter, bukan pakai serum, cuma pakai masker PDRN VEIRFOO. Aku beneran ngerasa kayak punya kulit baru. Kulitku berasa bening banget, gila."
@@ -82,12 +82,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "干净透亮皮肤",
-    "id": "Kulit glowing dan bersih."
+    "zh": "撕膜后清透干净的素颜",
+    "id": "Wajah bersih dan glowing setelah lepas masker"
    },
    "do": {
-    "zh": "展示产品时商标正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "按压面颊展示弹润感。",
+    "id": "Tekan pipi pas bilang kenyal."
    },
    "lines": "Biasanya kadar PDRN di masker tuh nggak setinggi ini. Bayangin, padahal ini cuma masker loh. Aku pegang juga berasa kenyal-kenyal. Isinya juga lumayan banyak, makanya cobain deh, nggak bakal nyesel."
   }

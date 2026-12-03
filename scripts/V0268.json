@@ -2,18 +2,18 @@
  "id": "V0268",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "兰花蛋白膜 Pink Orchid Mask",
+  "zh": "兰花蛋白膜 VEIRFOO Pink Orchid Mask",
   "id": "VEIRFOO Pink Orchid Mask"
  },
  "hook": {
-  "zh": "撕膜解压＋猜猜是什么＋成分✅三连",
-  "id": "Masker peel-off yang bikin nagih + tebak ini apa + kandungan bagus ✅"
+  "zh": "撕膜解压猜产品",
+  "id": "Satisfying peel off and guess what I am using"
  },
  "src": "TikTok @angelaaudreyyy",
  "cam": "user",
  "prep": {
-  "zh": "产品：VEIRFOO兰花蛋白膜（粉色镭射管，盖子拧紧）；刮勺（白色，无字）；素颜，无妆。",
-  "id": "Produk: VEIRFOO Pink Orchid Mask (tube pink hologram, tutup terpasang); spatula (putih, polos); wajah bersih, tanpa makeup."
+  "zh": "带盖的 VEIRFOO 粉色镭射管产品，刮勺，素颜无妆。尽量在采光充足的室内背靠浅色墙面拍摄。",
+  "id": "VEIRFOO Pink Orchid Mask tube dengan tutup terpasang, spatula, wajah bersih tanpa makeup. Kalau bisa rekam di dekat jendela dengan pencahayaan alami."
  },
  "shots": [
   {
@@ -21,13 +21,10 @@
    "sec": 8,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "脸上敷着兰花蛋白膜，已成膜。",
-    "id": "Wajah sudah dilapisi Pink Orchid Mask yang sudah mengering."
-   },
+   "face": null,
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时 logo 正面朝向镜头。撕开面膜。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Kelupas maskernya."
    },
    "lines": "Kalau boleh jujur, ini tuh satisfying banget. Kalian tahu nggak sih aku lagi pakai apa? Yang lagi aku pakai ini, Pink Orchid Mask dari VEIRFOO."
   },
@@ -36,12 +33,9 @@
    "sec": 7,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，正面标志面向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Kenapa baru muncul sih? Seharusnya produk sebagus ini tuh udah ada dari dulu. Yang aku pakai ini varian pink orchid."
@@ -51,13 +45,10 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "脸上敷着兰花蛋白膜，已成膜。",
-    "id": "Wajah sudah dilapisi Pink Orchid Mask yang sudah mengering."
-   },
+   "face": null,
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "撕开面膜。",
+    "id": "Kelupas maskernya."
    },
    "lines": "Isinya ada PDRN, kolagen, dan minyak cempaka putih, bunga khas Indonesia itu. Setelah aku pakai, aku ngerasa wajahku nggak terlalu berminyak, komedonya kelihatan berkurang, dan kulitku berasa lebih kencang."
   },
@@ -66,13 +57,10 @@
    "sec": 7,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "face": null,
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Kalau rutin dipakai, wajahku sampai sore nggak gampang mengilap loh. Kalian yang kulitnya berminyak, kombinasi, atau banyak komedo, langsung pilih yang ini aja."
   },
@@ -81,12 +69,9 @@
    "sec": 6,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，正面标志面向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Sekarang klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu! Yuk buruan cobain juga!"

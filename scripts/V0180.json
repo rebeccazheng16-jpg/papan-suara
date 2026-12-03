@@ -2,18 +2,18 @@
  "id": "V0180",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "鎏金蛋白膜 Golden Mask",
+  "zh": "VEIRFOO 鎏金蛋白膜 Golden Mask",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "富士姐姐都验证过＋立赌约＋当场验证",
-  "id": "Kak Fuji sudah buktikan sendiri, aku juga mau buktiin!"
+  "zh": "熬夜脸实测卡富士同款撕拉面膜",
+  "id": "Buktikan sendiri masker viral Kak Fuji"
  },
  "src": "TikTok @beliicia",
  "cam": "user",
  "prep": {
-  "zh": "产品：VEIRFOO鎏金蛋白膜（盖子盖好，logo朝前）。道具：白色护肤发带，上妆刷。素颜，脸上无妆。",
-  "id": "Produk: VEIRFOO Golden Mask (tutup terpasang, logo menghadap kamera). Alat: Bando skincare putih, kuas. Wajah bersih tanpa makeup."
+  "zh": "产品带盖正对镜头，发带。尽量在光线明亮的房间拍摄。",
+  "id": "Produk dengan tutup, bando. Kalau bisa di ruangan yang terang."
  },
  "shots": [
   {
@@ -21,10 +21,7 @@
    "sec": 13,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，熬夜脸",
-    "id": "Wajah bersih, habis begadang"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -37,11 +34,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，发带把刘海收上去",
-    "id": "Wajah bersih, poni disingkirkan pakai bando"
+    "zh": "素颜，无乳液",
+    "id": "Bare face"
    },
    "do": {
-    "zh": "展示产品，logo正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Aku pakai VEIRFOO Golden Mask ini, jujur, ini emang pilihannya Kak Fuji. Aku oles tebal ke seluruh wajah, let's go!"
@@ -52,8 +49,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "全脸涂抹了白色面膜，发带把刘海收上去",
-    "id": "Seluruh wajah sudah dioles masker putih, poni disingkirkan pakai bando"
+    "zh": "全脸涂抹乳白色面膜",
+    "id": "Masker putih menutupi wajah"
    },
    "do": {
     "zh": "",
@@ -67,11 +64,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "全脸是干透的金色面膜，发带把刘海收上去",
-    "id": "Seluruh wajah sudah ada lapisan masker emas yang kering, poni disingkirkan pakai bando"
+    "zh": "全脸成膜",
+    "id": "Film kering di wajah"
    },
    "do": {
-    "zh": "撕下面膜。",
+    "zh": "撕开面膜。",
     "id": "Kelupas maskernya."
    },
    "lines": "Oke, aku kelupas dari pinggir wajah, satu lembar utuh. Oke, aku kelupas dari pinggir wajah, satu lembar utuh. Kata aku ini beneran, wah, Kak Fuji nggak bohong! Aku ngerasa kulitku jadi lebih lembap dan kenyal banget!"
@@ -82,11 +79,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸部水润有光泽",
-    "id": "Wajah bersih, lembap dan glowing"
+    "zh": "撕掉面膜后干净水润的素颜",
+    "id": "Wajah bersih setelah dikelupas"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Catat ya, ini VEIRFOO Golden Mask. Udah aku taruh di keranjang kuning, cus buktiin sendiri!"
