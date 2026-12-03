@@ -2,18 +2,18 @@
  "id": "V0129",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "鎏金蛋白膜 Golden Mask",
+  "zh": "VEIRFOO 鎏金蛋白膜",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "何泓姗同款洗面奶",
-  "id": "Masker viral yang sama kayak Artha"
+  "zh": "全脸撕拉嫩肤",
+  "id": "Masker protein peel-off"
  },
  "src": "TikTok @arthaadaa",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO Golden Mask 一支（盖子盖好，标签朝前）；一把刷子（金色手柄，白色刷毛）；素颜，脸上无妆。",
-  "id": "VEIRFOO Golden Mask (tutupnya terpasang, label menghadap kamera); kuas (pegangan emas, bulu putih); wajah bersih tanpa makeup."
+  "zh": "产品盖子盖好，正面朝向镜头；素颜，无妆容。",
+  "id": "Produk tutupnya terpasang, bagian depan menghadap kamera. Wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -21,10 +21,7 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，脸上无妆。",
-    "id": "Wajah bersih tanpa makeup."
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -36,10 +33,7 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，脸上无妆。",
-    "id": "Wajah bersih tanpa makeup."
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -51,13 +45,10 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，脸上无妆。",
-    "id": "Wajah bersih tanpa makeup."
-   },
+   "face": null,
    "do": {
-    "zh": "涂抹面膜；面膜干了之后，轻按脸颊；从脸颊边缘撕下面膜。",
-    "id": "Oleskan masker; tekan pipi setelah masker kering; kelupas masker dari pinggir wajah."
+    "zh": "把面膜撕掉。",
+    "id": "Kelupas maskernya."
    },
    "lines": "Teksturnya kayak krim, cukup oles tipis selapis, tunggu sampai kering, terus kelupas dari pinggir wajah. Kulit wajahku kerasa lebih halus, kelihatan lebih cerah dan glowing, tapi tetap lembut."
   },
@@ -66,10 +57,7 @@
    "sec": 8,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，脸上无妆。",
-    "id": "Wajah bersih tanpa makeup."
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."

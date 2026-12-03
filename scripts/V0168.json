@@ -3,30 +3,31 @@
  "brand": "VEIRFOO",
  "product": {
   "zh": "水光胶原蛋白膜 Sodium DNA Hydraglow Collagen Mask",
-  "id": "VEIRFOO Collagen Second Skin Mask"
+  "id": "VEIRFOO Collagen Second Skin"
  },
  "hook": {
-  "zh": "皮肤看起来又累又暗沉怎么办？",
-  "id": "Kulit kelihatan capek dan kusam?"
+  "zh": "累脸暗沉求拯救，玻璃肌轻松养成",
+  "id": "Gilaa, ini glass skin banget sih!"
  },
  "src": "TikTok @veirfooofficialstore",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO 水光胶原蛋白膜，一个面膜刷。从素颜开始拍。",
-  "id": "Produk VEIRFOO Collagen Mask, satu kuas masker. Mulai rekam dengan wajah bersih tanpa makeup."
+  "zh": "带盖子的 VEIRFOO PDRN 胶原膜银色软管正装，产品正面标志朝向镜头。最好素颜出镜。",
+  "id": "Tube VEIRFOO Collagen Second Skin dengan tutup terpasang, logo menghadap kamera. Kalau bisa tanpa makeup."
  },
  "shots": [
   {
    "n": 1,
    "sec": 8,
    "talk": true,
+   "broll": false,
    "face": {
-    "zh": "完全素颜",
-    "id": "Wajah polosan tanpa makeup"
+    "zh": "前半段完全素颜，带有轻微黑眼圈泪沟；后半段为轻薄日常妆容。",
+    "id": "Paruh pertama wajah polos tanpa makeup, paruh kedua sudah pakai makeup tipis."
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "展示产品时标志正面朝向镜头。一侧脸已经上妆，另一侧没上妆，为了让区别更明显。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
    },
    "lines": "Kalau kulit lagi kelihatan capek dan kusam, wajib banget cobain masker ini. Masker Collagen Second Skin dari VEIRFOO ini wajib banget dicoba."
   },
@@ -34,13 +35,14 @@
    "n": 2,
    "sec": 7,
    "talk": true,
+   "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih"
+    "zh": "素颜无妆。",
+    "id": "Wajah polos tanpa makeup."
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "展示产品时标志正面朝向镜头。挤出膏体到脸上，用刷子涂抹。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Kelupas maskernya."
    },
    "lines": "Ini masker perawatan yang banyak dipakai di klinik kecantikan Korea. Pakai ini, aku ngerasa kandungannya lebih gampang meresap ke kulit."
   },
@@ -48,12 +50,13 @@
    "n": 3,
    "sec": 8,
    "talk": true,
+   "broll": false,
    "face": {
-    "zh": "敷完面膜后的干净皮肤",
-    "id": "Wajah bersih setelah pakai masker"
+    "zh": "撕掉面膜后的清爽干净透亮皮肤。",
+    "id": "Kulit bersih setelah masker dilepas."
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时标志正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Habis dipakai, aku langsung ngerasa kulitku lebih halus, lembut, dan glowing. Dulu aku beli di website resmi Korea, satu pcs harganya segini loh."
@@ -62,13 +65,14 @@
    "n": 4,
    "sec": 5,
    "talk": true,
+   "broll": false,
    "face": {
-    "zh": "敷完面膜后的干净皮肤",
-    "id": "Wajah bersih setelah pakai masker"
+    "zh": "光洁透亮的素颜好皮肤。",
+    "id": "Kulit wajah bersih dan glowing."
    },
    "do": {
-    "zh": "说到‘点下面链接’时，手指向左下角。",
-    "id": "Pas bilang 'klik keranjang kuning', tunjuk ke arah kiri bawah."
+    "zh": "",
+    "id": ""
    },
    "lines": "Tapi sekarang lagi ada promo, langsung aja klik keranjang kuning di kiri bawah!"
   }

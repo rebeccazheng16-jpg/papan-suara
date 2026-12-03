@@ -2,18 +2,18 @@
  "id": "V0163",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "水光霜 Bling Bling Cream",
-  "id": "Bling Bling Cream VEIRFOO"
+  "zh": "VEIRFOO 水光霜 (Bling Bling Cream)",
+  "id": "VEIRFOO Bling Bling Cream"
  },
  "hook": {
-  "zh": "一抹水光不油腻",
-  "id": "Satu step yang nggak pernah aku skip"
+  "zh": "单步搞定通透水光肌",
+  "id": "satu step yang nggak pernah aku skip"
  },
  "src": "TikTok @inka.choices",
  "cam": "user",
  "prep": {
-  "zh": "素颜，准备好产品（盖子盖好，标签朝前）。",
-  "id": "Wajah bersih tanpa makeup. Siapkan produknya (tutupnya terpasang, label menghadap kamera)."
+  "zh": "VEIRFOO 水光霜（带透明盖，正面朝前），素颜。",
+  "id": "VEIRFOO Bling Bling Cream dengan tutup transparan, wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -23,10 +23,10 @@
    "broll": false,
    "face": {
     "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
+    "id": "wajah bersih"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Hai guys, lihat deh. Kok bisa ya, habis pakai ini kulitku berasa se-glowing ini, lihat."
@@ -36,12 +36,9 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "脸上已经涂了产品",
-    "id": "Wajah sudah pakai produk"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Nah, kalau kalian mau kulit glowing, lihat, tapi pengen tetap nggak berminyak walaupun keluar di cuaca sepanas ini, wajib cobain ini, Bling Bling Cream dari VEIRFOO."
@@ -51,12 +48,9 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "脸上已经涂了产品",
-    "id": "Wajah sudah pakai produk"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Di Korea harganya segini loh. Isinya ada PDRN, bahan perawatan mewah dari ekstrak salmon. Bling Bling Cream ini teksturnya lembut dan creamy, kayak yogurt, jadi gampang diratakan dan nyaman banget di wajah."
@@ -66,13 +60,10 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "脸上已经涂了产品",
-    "id": "Wajah sudah pakai produk"
-   },
+   "face": null,
    "do": {
-    "zh": "按压脸颊。",
-    "id": "Tekan pipi pas bilang kenyal."
+    "zh": "",
+    "id": ""
    },
    "lines": "Dan bukan cuma melembapkan aja, setelah aku pakai, aku ngerasa kulitku juga lebih kencang dan kenyal. Jadi lebih praktis, karena primer, krim, toner, dan lotion jadi satu."
   },
@@ -81,12 +72,9 @@
    "sec": 5,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "脸上已经涂了产品",
-    "id": "Wajah sudah pakai produk"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Klik keranjang kuning di kiri bawah, lagi ada harga spesial, langsung checkout ya!"

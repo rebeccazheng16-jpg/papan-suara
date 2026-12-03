@@ -2,18 +2,18 @@
  "id": "S0116",
  "brand": "SICENARI",
  "product": {
-  "zh": "SICENARI 微塑修护胶原炮 袋装 (Hydraglow Infusion Wrinkle Repair Moisturizing Mask)",
-  "id": "Sicenari Hydraglow Infusion Wrinkle Repair Moisturizing Mask"
+  "zh": "SICENARI微塑修护胶原炮面膜",
+  "id": "Sicenari Hydraglow Mask"
  },
  "hook": {
-  "zh": "发明这款面膜的人祝你上天堂",
-  "id": "Yang nyiptain masker ini, semoga masuk surga"
+  "zh": "发明这款面膜的人应该上天堂",
+  "id": "Yang nyiptain masker Sicenari ini, semoga masuk surga."
  },
- "src": "TikTok @reyreiii Skintific Daily Mask",
+ "src": "TikTok @reyreiii",
  "cam": "user",
  "prep": {
-  "zh": "敷面膜（无切口整片，边缘融进皮肤），素颜，无妆",
-  "id": "Masker lembaran di wajah (satu lembar tanpa potongan, pinggirannya menyatu dengan kulit), wajah bersih tanpa makeup"
+  "zh": "准备SICENARI胶原炮面膜，敷在脸上。尽量在温暖柔和的灯光下拍摄。",
+  "id": "Masker Sicenari sudah dipakai di wajah. Kalau bisa, pakai lampu tidur yang hangat."
  },
  "shots": [
   {
@@ -22,8 +22,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "敷着面膜",
-    "id": "Sudah pakai masker"
+    "zh": "素颜，敷着整片式服帖面膜",
+    "id": "Memakai sheet mask putih yang menempel pas di wajah"
    },
    "do": {
     "zh": "",
@@ -38,7 +38,7 @@
    "broll": false,
    "face": {
     "zh": "敷着面膜",
-    "id": "Sudah pakai masker"
+    "id": "Memakai sheet mask di wajah"
    },
    "do": {
     "zh": "",
@@ -53,7 +53,7 @@
    "broll": false,
    "face": {
     "zh": "敷着面膜",
-    "id": "Sudah pakai masker"
+    "id": "Memakai sheet mask di wajah"
    },
    "do": {
     "zh": "",
@@ -68,7 +68,7 @@
    "broll": false,
    "face": {
     "zh": "敷着面膜",
-    "id": "Sudah pakai masker"
+    "id": "Memakai sheet mask di wajah"
    },
    "do": {
     "zh": "",

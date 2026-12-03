@@ -2,18 +2,18 @@
  "id": "V0124",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "注氧小气泡精粹液 Bubble Cleanser",
+  "zh": "VEIRFOO 泡泡洁面乳",
   "id": "VEIRFOO Bubble Cleanser"
  },
  "hook": {
   "zh": "黑头躲在毛孔缝里，绿泥进得去",
-  "id": "Komedo ngumpet di pori, tapi ini bisa masuk"
+  "id": "Komedo sembunyi di pori, bisakah diatasi?"
  },
- "src": "抖音 BUV笔薇官方旗舰店",
+ "src": "TikTok @BUV笔薇官方旗舰店",
  "cam": "user",
  "prep": {
-  "zh": "素颜，备好产品（盖子盖好，标签朝前）。",
-  "id": "Wajah bersih tanpa makeup. Siapkan produknya (tutupnya terpasang, label menghadap kamera)."
+  "zh": "素颜，产品盖好盖子，正面朝向镜头。",
+  "id": "Bare face, produk tutup tertutup, label depan menghadap kamera."
  },
  "shots": [
   {
@@ -46,12 +46,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "湿润的素颜，无斑点或泛红。",
-    "id": "Wajah bersih tanpa makeup, lembap, tanpa noda atau kemerahan."
+    "zh": "素颜",
+    "id": "Bare face"
    },
    "do": {
-    "zh": "涂抹精华液时，泡沫会跟着手指出现。捏脸颊时说弹润。",
-    "id": "Oleskan essence, busa akan muncul mengikuti jari. Cubit pipi saat bilang kenyal."
+    "zh": "",
+    "id": ""
    },
    "lines": "Ini nggak boleh dipakai sembarangan, sehari dua kali cukup, soalnya kuat banget. Kalau wajahmu nggak berminyak dan nggak kotor, jangan pakai, takutnya jadi kayak kulitku, lembut banget, dicubit aja keluar air."
   },
@@ -60,12 +60,9 @@
    "sec": 7,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "全脸覆盖泡沫。",
-    "id": "Seluruh wajah tertutup busa."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Aku rutin pakai pagi dan malam, bangun besoknya kerasa ada kejutan. Sampai akhirnya aku ganti ke ini, VEIRFOO Bubble Cleanser dari Korea."
@@ -76,12 +73,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "湿润的素颜。",
-    "id": "Wajah bersih tanpa makeup, lembap."
+    "zh": "素颜",
+    "id": "Bare face"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Wajah dibasahi, oles, nggak usah digosok. Tunggu beberapa detik, muncul sendiri busa putih halus dan rapat, masuk ke sela pori, ngangkat minyak dan kotoran. Lihat, busanya makin naik."
   },
@@ -91,11 +88,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "全脸覆盖泡沫。",
-    "id": "Seluruh wajah tertutup busa."
+    "zh": "素颜",
+    "id": "Bare face"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Habis dibilas, komedoku, minyak di wajahku, pori-poriku, semuanya bersih dan seger, pori-pori kayak bisa napas lega. Isinya ada PDRN, bahan perawatan mewah dari ekstrak salmon, jadi sambil cuci muka kulit ikut dirawat."
@@ -106,11 +103,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "干净的素颜。",
-    "id": "Wajah bersih tanpa makeup."
+    "zh": "素颜",
+    "id": "Bare face"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Aku udah rekomendasiin ke banyak teman, semuanya bilang enak. Kalau wajahmu berminyak, kasar, hidungnya banyak titik hitam, wajib cobain. Di Korea harganya segini loh. Klik keranjang kuning di kiri bawah, cek harganya sekarang, beli satu botol dulu buat coba!"

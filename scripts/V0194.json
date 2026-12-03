@@ -2,18 +2,18 @@
  "id": "V0194",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "水光霜新版 40g Bling Bling Cream",
-  "id": "VEIRFOO PDRN Sodium DNA Bling Bling Cream"
+  "zh": "VEIRFOO 水光霜 (Bling Bling Cream)",
+  "id": "VEIRFOO PDRN Sodium DNA"
  },
  "hook": {
-  "zh": "让我的脸发光的保湿霜",
-  "id": "Moisturizer yang bikin wajah aku glowing"
+  "zh": "想要水光肌又怕麻烦，看这个视频",
+  "id": "Kalian yang mau glowing maksimal tapi nggak mau ribet banyak step, tonton video ini sampai selesai."
  },
  "src": "TikTok @mutiaayu_official",
  "cam": "user",
  "prep": {
-  "zh": "产品：VEIRFOO Bling Bling Cream（盖子盖好，标签朝前）。素颜出镜。",
-  "id": "Produk: VEIRFOO Bling Bling Cream (tutupnya terpasang, label menghadap kamera). Wajah bersih tanpa makeup."
+  "zh": "产品带透明盖，保持素颜，尽量在暖光房间拍摄。",
+  "id": "Produk dengan tutup transparan, bare face, kalau bisa di kamar dengan lampu hangat."
  },
  "shots": [
   {
@@ -23,7 +23,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Kalian yang mau glowing maksimal tapi nggak mau ribet banyak step, tonton video ini sampai selesai. Nah, jadi ini dia VEIRFOO PDRN Sodium DNA."
@@ -47,8 +47,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "挤出三条短竖线乳液，然后用指尖打圈涂开。",
-    "id": "Keluarkan tiga garis pendek losion, lalu ratakan dengan ujung jari."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Untuk teksturnya dia milky gini, tapi pas diaplikasikan ringan banget dan gampang meresap. Untuk pemakaiannya, aku pakainya tipis aja, terutama di area yang menurut aku mulai gampang kelihatan capek."
   },
@@ -59,8 +59,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "轻拍脸颊。双手从下巴向下抚摸颈部，停在领口处。",
-    "id": "Tepuk-tepuk pipi. Usap leher ke bawah sampai garis leher."
+    "zh": "",
+    "id": ""
    },
    "lines": "Pertama yang aku notice, aku ngerasa kulitku lebih lembap, cerah, dan kencang. Dan yang aku suka, hasil akhirnya kulitku berasa glowing, tapi bukan glowing yang berminyak gitu loh, lebih ke healthy glow."
   },
@@ -71,7 +71,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Lihat guys, buatku kulitku kelihatan sehat dan glowing. Kalian yang pengen kulit sehat dan glowing, langsung cek keranjang kuning aku ya."

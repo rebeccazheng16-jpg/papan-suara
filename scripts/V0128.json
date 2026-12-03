@@ -2,18 +2,18 @@
  "id": "V0128",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "鎏金蛋白膜 VEIRFOO Golden Mask",
+  "zh": "VEIRFOO 鎏金蛋白膜 Golden Mask",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "何泓姗同款洗面奶",
-  "id": "Masker yang sama kayak Vallene"
+  "zh": "闺蜜推荐的韩国大热撕拉面膜",
+  "id": "Rekomendasi masker viral ala Korea"
  },
- "src": "TikTok @vallene",
+ "src": "TikTok @shannondorothea",
  "cam": "user",
  "prep": {
-  "zh": "产品：VEIRFOO 鎏金蛋白膜。道具：化妆刷。素颜出镜。",
-  "id": "Produk: VEIRFOO Golden Mask. Alat: kuas makeup. Wajah bersih tanpa makeup."
+  "zh": "准备 VEIRFOO Golden Mask 黄金蛋白膜，保持素颜、无妆容。",
+  "id": "Siapkan VEIRFOO Golden Mask, pastikan wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -21,12 +21,9 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Selalu percaya sama selera Vallene soal pilih masker, dan ternyata dia memang nggak bohong! Pas aku ganti ke masker yang sama kayak dia, wajahku yang kusam, pori-poriku, kulitku yang kering mengelupas..."
@@ -36,12 +33,9 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini dia VEIRFOO Golden Mask yang lagi viral banget, masker protein yang tinggal dioles, terus pas kering bisa dikelupas satu lembar utuh. Isinya ada PDRN, bahan perawatan mewah dari ekstrak salmon."
@@ -51,13 +45,10 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "涂抹面膜。面膜干了之后，从侧面撕下面膜。",
-    "id": "Oleskan masker. Setelah masker kering, kelupas maskernya dari samping."
+    "zh": "顺着边缘撕开面膜。",
+    "id": "Kelupas dari pinggir wajah."
    },
    "lines": "Teksturnya kayak krim, cukup oles tipis selapis, tunggu sampai kering, terus kelupas dari pinggir wajah. Kulit wajahku kerasa lebih halus, kelihatan lebih cerah dan glowing, tapi tetap lembut."
   },
@@ -66,12 +57,9 @@
    "sec": 8,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Di Korea harganya segini loh. Sis, kalau wajahmu kusam dan pori-porimu besar, langsung klik keranjang kuning di kiri bawah, cobain Golden Mask dari Korea ini!"

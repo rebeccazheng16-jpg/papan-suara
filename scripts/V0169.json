@@ -6,14 +6,14 @@
   "id": "VEIRFOO Sodium DNA Hydraglow Collagen Mask"
  },
  "hook": {
-  "zh": "皮肤发光像灯泡",
-  "id": "glowing kayak lampu"
+  "zh": "涂完像灯泡一样发光的水光膜",
+  "id": "Glowing kayak lampu"
  },
  "src": "TikTok @cicinora.xiaojia",
  "cam": "user",
  "prep": {
-  "zh": "产品：VEIRFOO 水光胶原蛋白膜（新包装，银色管，盖子盖好）。素颜，不化妆。",
-  "id": "Produk: VEIRFOO Sodium DNA Hydraglow Collagen Mask (kemasan baru, tube silver, tutupnya terpasang). Wajah bersih tanpa makeup."
+  "zh": "准备 VEIRFOO 银管胶原蛋白膜，保持素颜，戴灰色发带。",
+  "id": "Sediakan VEIRFOO Collagen Mask, pastikan wajah polos tanpa makeup, pakai bandon abu-abu."
  },
  "shots": [
   {
@@ -21,7 +21,10 @@
    "sec": 7,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "脸上有水光感成膜高光",
+    "id": "Wajah glowing seperti kaca basah"
+   },
    "do": {
     "zh": "",
     "id": ""
@@ -35,7 +38,7 @@
    "broll": false,
    "face": {
     "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
+    "id": "Wajah polos"
    },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
@@ -49,8 +52,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上涂了白色乳霜",
-    "id": "Wajah sudah dilapisi krim putih"
+    "zh": "脸上涂有乳白色面膜",
+    "id": "Wajah terlapisi masker putih susu"
    },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
@@ -64,11 +67,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上是透明膜",
-    "id": "Wajah sudah dilapisi masker transparan"
+    "zh": "成膜后的透亮状态",
+    "id": "Wajah berkilau dengan masker transparan"
    },
    "do": {
-    "zh": "剥掉面膜。",
+    "zh": "撕掉面膜。",
     "id": "Kelupas maskernya."
    },
    "lines": "Nah, lihat sekarang ini, warnanya dari putih jadi transparan. Wow, sekarang kita langsung buka. Nah, buatku itu tandanya essence di dalamnya udah meresap semua ke kulit."
@@ -79,11 +82,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
+    "zh": "撕掉面膜后的干净素颜",
+    "id": "Wajah bersih setelah dikelupas"
    },
    "do": {
-    "zh": "按压脸颊，说“Q弹”。",
+    "zh": "捏脸颊说有弹性。",
     "id": "Tekan pipi pas bilang kenyal."
    },
    "lines": "Nah, hasil akhirnya, aku ngerasa kulitku glowing dan cerah. Hmm, kenyal juga, kalian lihat. Wow, kulitku berasa kayak kulit cewek Korea."

@@ -2,18 +2,18 @@
  "id": "V0107",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "鎏金蛋白膜 Golden Mask",
+  "zh": "VEIRFOO 鎏金蛋白膜",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "面膜没用？那是你没用对！",
-  "id": "Maskeran tiap hari kok nggak ada hasil? Kamu salah pakai!"
+  "zh": "敷面膜为什么没用？",
+  "id": "Tiaps hari maskeran kok mukanya gitu-gitu aja"
  },
- "src": "H3/Seedance",
+ "src": "",
  "cam": "user",
  "prep": {
-  "zh": "产品：VEIRFOO 鎏金蛋白膜（盖子盖好，标签朝前）。道具：一张白色面膜纸（无字），一个普通棒球帽，一件宽松牛仔衬衫，一支笔。皮肤：素颜，无妆。",
-  "id": "Produk: VEIRFOO Golden Mask (tutupnya terpasang, label menghadap kamera). Properti: satu lembar masker wajah putih polos (tanpa tulisan), satu topi baseball biasa, satu kemeja denim longgar, satu pulpen. Kulit: wajah bersih, tanpa makeup."
+  "zh": "VEIRFOO Golden Mask 黄金蛋白膜",
+  "id": "Produk VEIRFOO Golden Mask"
  },
  "shots": [
   {
@@ -21,10 +21,7 @@
    "sec": 8,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -36,10 +33,7 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -51,10 +45,7 @@
    "sec": 6,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -65,14 +56,11 @@
    "n": 4,
    "sec": 6,
    "talk": false,
-   "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "broll": true,
+   "face": null,
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "尽量找一段自己生闷气的日常视频代替。",
+    "id": "Pakai video keseharian yang ekspresinya lagi sebal."
    },
    "lines": ""
   },
@@ -80,14 +68,11 @@
    "n": 5,
    "sec": 5,
    "talk": false,
-   "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "broll": true,
+   "face": null,
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "尽量找一段自己无语凝噎的日常视频代替。",
+    "id": "Pakai video keseharian yang ekspresinya lagi heran."
    },
    "lines": ""
   },
@@ -95,14 +80,11 @@
    "n": 6,
    "sec": 5,
    "talk": false,
-   "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "broll": true,
+   "face": null,
    "do": {
-    "zh": "从额头向下撕下面膜。",
-    "id": "Kelupas masker lembaran dari dahi ke bawah."
+    "zh": "撕掉一张普通的旧面膜。",
+    "id": "Kelupas masker biasa dari wajah."
    },
    "lines": ""
   },
@@ -111,13 +93,10 @@
    "sec": 9,
    "talk": false,
    "broll": true,
-   "face": {
-    "zh": "脸上已涂抹 VEIRFOO 鎏金蛋白膜，已成膜。",
-    "id": "Wajah sudah pakai VEIRFOO Golden Mask, sudah jadi lapisan."
-   },
+   "face": null,
    "do": {
-    "zh": "轻轻按压脸颊，然后从脸颊外侧边缘向内撕掉面膜。撕掉面膜后，用指背轻抚脸颊。",
-    "id": "Tekan pipi perlahan, lalu kelupas maskernya dari samping pipi ke arah dalam. Setelah maskernya terkelupas, usap pipi dengan punggung jari."
+    "zh": "展示成膜效果并从侧面完整撕下一层。",
+    "id": "Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan. Kelupas maskernya."
    },
    "lines": ""
   },
@@ -126,10 +105,7 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -141,12 +117,9 @@
    "sec": 5,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，正面标志朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini dia, VEIRFOO Golden Mask. Lihat, dilepas satu lembar utuh, kayak ngelupas kulit lama."
@@ -156,12 +129,9 @@
    "sec": 13,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，正面标志朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Aku kasih tahu ya. Masker lembaran itu serumnya di kain, begitu dilepas, airnya ikut kabur. Yang ini dioles, tunggu tiga puluh, empat puluh menit, dia kering sendiri jadi satu lapisan. Air sama nutrisinya kekunci di kulit, nggak bisa ke mana-mana."
@@ -171,10 +141,7 @@
    "sec": 12,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -186,12 +153,9 @@
    "sec": 14,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，正面标志朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Banyak yang kira oles kolagen bisa nambah kolagen. Jujur ya, molekul kolagen itu besar, nggak bisa masuk. Yang hebat itu PDRN dari salmon di dalamnya, mirip banget sama DNA kita, jadi kulit kenal. Klinik di Korea habis treatment juga pakai bahan sejenis buat recovery."
@@ -201,13 +165,10 @@
    "sec": 14,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，正面标志朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Lalu tunjuk ke keranjang kuning."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Dan ini bukan barang titipan nggak jelas. BPOM, pabrik Korea, importir resmi, semua tercetak di kemasan, cek sendiri. Di Korea, sekali perawatan kulit jutaan, satu tube ini bisa dipakai berkali-kali. Klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu!"
   }

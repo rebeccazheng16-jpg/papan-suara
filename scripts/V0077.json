@@ -6,14 +6,14 @@
   "id": "VEIRFOO Cloud Cleanser"
  },
  "hook": {
-  "zh": "洗完脸皮肤紧绷干燥，很快又出油？",
-  "id": "Habis cuci muka langsung ketarik dan kering, eh nggak lama udah berminyak parah lagi?"
+  "zh": "洗面奶选错导致皮肤越洗越油",
+  "id": "Sabun muka salah bikin kulit makin berminyak"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "素颜，不化妆。产品（盖子盖好，标签朝前）。",
-  "id": "Wajah bersih tanpa makeup. Produk (tutupnya tertutup, label menghadap kamera)."
+  "zh": "VEIRFOO洁面乳，带盖子，正面朝向镜头。",
+  "id": "VEIRFOO Cloud Cleanser dengan tutupnya, bagian depan menghadap kamera."
  },
  "shots": [
   {
@@ -21,10 +21,7 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -50,7 +47,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Buat kamu yang mau nyelametin kulitnya, cobain deh VEIRFOO Cloud Cleanser dari Korea ini. Busanya halus banget, kayak cuci muka pakai awan. Minyak, debu, sisa makeup keangkat semua — lembut, nol tarikan, enak banget di muka."
@@ -62,7 +59,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Kandungannya juga nggak main-main. Bifida Ferment — kandungan mahal yang dipakai serum-serum high-end itu — di tube ini ada di urutan kedua!"
@@ -71,11 +68,11 @@
    "n": 5,
    "sec": 10,
    "talk": true,
-   "broll": true,
+   "broll": false,
    "face": null,
    "do": {
-    "zh": "用手机里现有的日常视频素材即可。",
-    "id": "Bisa pakai video sehari-hari yang sudah ada di HP kamu."
+    "zh": "",
+    "id": ""
    },
    "lines": "Setelah aku pakai, barrier kulitku berasa lebih kuat, masalah kulitku pelan-pelan berkurang: kulitku berasa lebih kuat, kusamku memudar, kemerahanku mereda, kulitku berasa lebih sehat. Bersih, sekaligus kulitku berasa terawat."
   },
@@ -98,7 +95,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Yang mau cuci muka sekaligus perbaiki barrier, lawan kusam, dan punya kulit yang stabil dan sehat — langsung klik keranjang kuning di bawah, ya!"

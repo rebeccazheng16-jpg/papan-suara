@@ -2,18 +2,18 @@
  "id": "V0125",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "注氧小气泡精粹液 VEIRFOO Bubble Cleanser",
+  "zh": "VEIRFOO 氧气小气泡精粹液 Bubble Cleanser",
   "id": "VEIRFOO Bubble Cleanser"
  },
  "hook": {
-  "zh": "连Shannon都在用的洗面奶",
-  "id": "Pembersih muka yang dipakai Shannon"
+  "zh": "明星同款泡沫洁面分享",
+  "id": "Shannon dan yang lain aja pakai VEIRFOO"
  },
  "src": "TikTok @shannondorothea",
  "cam": "user",
  "prep": {
-  "zh": "素颜，准备好产品（盖子盖好，logo朝前），湿毛巾。",
-  "id": "Wajah tanpa makeup. Siapkan produk (tutupnya terpasang, logo menghadap kamera) dan handuk basah."
+  "zh": "准备好 VEIRFOO Bubble Cleanser 瓶子，瓶盖扣好，正面朝向镜头，保持素颜。",
+  "id": "Siapkan botol VEIRFOO Bubble Cleanser, tutup rapat dengan bagian depan menghadap kamera, pastikan wajah polos tanpa makeup."
  },
  "shots": [
   {
@@ -23,10 +23,10 @@
    "broll": false,
    "face": {
     "zh": "素颜",
-    "id": "Wajah tanpa makeup"
+    "id": "Wajah polos"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Shannon dan yang lain aja pakai VEIRFOO, aku jadi ikutan beli satu yang buat cuci muka."
@@ -38,11 +38,11 @@
    "broll": false,
    "face": {
     "zh": "素颜",
-    "id": "Wajah tanpa makeup"
+    "id": "Wajah polos"
    },
    "do": {
-    "zh": "捏脸颊。",
-    "id": "Pencet pipi."
+    "zh": "",
+    "id": ""
    },
    "lines": "Aku bilang dulu ya, ini nggak boleh dipakai sembarangan, sehari dua kali cukup, soalnya kuat banget. Kalau wajahmu jarang berminyak dan nggak kotor, jangan pakai, takutnya habis cuci muka jadi kayak kulitku, lembut banget, dicubit aja keluar air."
   },
@@ -52,11 +52,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
+    "zh": "素颜，脸颊微湿",
+    "id": "Wajah polos dan lembab"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。湿润皮肤，按压一次，均匀涂抹，无需揉搓，让泡沫自然生成。等待片刻，用湿毛巾擦拭干净。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini dia, VEIRFOO Bubble Cleanser. Wajah dibasahi, pump sekali, oles rata, nggak usah digosok, nanti muncul sendiri busa putih yang halus dan rapat. Tunggu sebentar, lap pakai handuk basah, langsung bersih."
@@ -68,10 +68,10 @@
    "broll": false,
    "face": {
     "zh": "素颜",
-    "id": "Wajah tanpa makeup"
+    "id": "Wajah polos"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Sekarang tanpa makeup pun aku berani dekat-dekat ke kamera, rasanya seger dan halus. Isinya ada PDRN, bahan perawatan mewah dari ekstrak salmon, jadi sambil cuci muka kulit ikut dirawat."
@@ -83,11 +83,11 @@
    "broll": false,
    "face": {
     "zh": "素颜",
-    "id": "Wajah tanpa makeup"
+    "id": "Wajah polos"
    },
    "do": {
-    "zh": "按压脸颊。",
-    "id": "Tekan pipi."
+    "zh": "",
+    "id": ""
    },
    "lines": "Memang nggak murah, tapi kotoran di pori-poriku takut sama dia. Beneran nggak murah, tapi titik hitam di hidungku juga takut. Mahalnya parah, tapi kulitku yang kering dan ketarik habis cuci muka juga takut sama dia."
   },
@@ -98,10 +98,10 @@
    "broll": false,
    "face": {
     "zh": "素颜",
-    "id": "Wajah tanpa makeup"
+    "id": "Wajah polos"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Wajah berminyak, kasar, hidung banyak titik hitam, semuanya cocok, cowok cewek bisa pakai. Di Korea harganya segini loh. Aku cuma pakai yang cocok, bukan yang mahal. Klik keranjang kuning di kiri bawah, cek harganya di aku, checkout satu dulu buat coba!"

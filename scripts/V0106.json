@@ -2,18 +2,18 @@
  "id": "V0106",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "Pink Bling Bling Cream",
-  "id": "VEIRFOO Pink Bling Bling Cream"
+  "zh": "VEIRFOO 粉钻爆珠面霜 Pink Bling Bling Cream",
+  "id": "Veirfoo Pink Bling Bling Cream"
  },
  "hook": {
-  "zh": "换季皮肤问题？",
-  "id": "Kulit bermasalah saat pancaroba?"
+  "zh": "换季皮肤干燥紧绷怎么办",
+  "id": "Musim pancaroba kulit ketarik dan kusam"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "产品（盖子盖好，标签朝前）。素颜。",
-  "id": "Produk (tutupnya terpasang, label menghadap kamera). Wajah bersih tanpa makeup."
+  "zh": "VEIRFOO 粉钻爆珠面霜，带盖子，正面朝向镜头。保持素颜。",
+  "id": "Veirfoo Pink Bling Bling Cream dengan tutup, pastikan wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -69,12 +69,9 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，皮肤略暗沉、无光泽",
-    "id": "Wajah bersih, kulit agak kusam, tidak glowing"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标识 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Saya sendiri kulit kering, kerja di ruangan AC tiap hari. Jadi tujuh hari saya pakai ini: Pink Bling Bling Cream dari VEIRFOO. 자, 보세요. Hasilnya di akhir video."
@@ -86,7 +83,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 标识 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Kenapa saya suka? Ada tiga bahan yang kerja bareng. Tiga jenis hyaluronic acid bawa air masuk. Minyak jojoba tutup di atasnya, airnya terkunci. Sodium DNA dan kolagen, kulit saya terasa kenyal dan glowing. 완벽해요."
@@ -98,8 +95,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "涂抹产品。",
-    "id": "Oleskan produk."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Pakai di langkah terakhir, malam. Sedikit saja, ratakan. Hari ketiga, kulit saya sudah tidak ketarik. 벌써요."
   },
@@ -122,7 +119,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 标识 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Saya ngomong seribu kali, tetap lebih baik kamu coba sendiri. Di Korea harganya segini. Di sini seratus persen original, 정품이에요. Coba lihat di keranjang kuning, cuma berapa. Yuk, sama-sama punya kulit cantik!"

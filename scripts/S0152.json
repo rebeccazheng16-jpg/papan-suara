@@ -2,18 +2,18 @@
  "id": "S0152",
  "brand": "SICENARI",
  "product": {
-  "zh": "SICENARI 微塑修护胶原炮 袋装 21 片",
-  "id": "Sicenari sheet mask pouch 21 lembar"
+  "zh": "SICENARI 面膜大袋装",
+  "id": "Sicenari Pouch Masker"
  },
  "hook": {
-  "zh": "韩国 SICENARI 面膜，21 片装，每天敷也不心疼",
-  "id": "Sheet mask Korea Sicenari, 21 lembar, pakai tiap hari juga nggak rugi"
+  "zh": "韩国面膜大袋装算下来一片不到七千印尼盾",
+  "id": "Masker Korea sekantong isi 21 lembar sehari nggak sampai tujuh ribu"
  },
- "src": "",
+ "src": "@putryls_ag",
  "cam": "user",
  "prep": {
-  "zh": "SICENARI 袋装面膜（21 片装），一张小片装面膜（任何品牌，浅紫色，无文字）。素颜，无妆。",
-  "id": "Masker SICENARI kemasan kantong (isi 21 lembar), dan satu sachet masker lembaran kecil (warna ungu muda polos, tanpa tulisan). Wajah bersih tanpa makeup."
+  "zh": "准备一袋 SICENARI 面膜大袋装，保持素颜。",
+  "id": "Siapkan satu pouch besar masker Sicenari, pastikan wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -22,11 +22,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，无妆",
-    "id": "Wajah bersih tanpa makeup"
+    "zh": "素颜",
+    "id": "Bare face"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Sicenari Korea, sekantong isinya dua puluh satu lembar. Di Korea harganya mahal banget loh. Sekarang di link kanan bawah, dihitung-hitung sehari selembar nggak sampai tujuh ribu."
@@ -37,11 +37,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，无妆",
-    "id": "Wajah bersih tanpa makeup"
+    "zh": "素颜",
+    "id": "Bare face"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Sekantong ini kalau dipakai tiap hari, kayaknya tiga minggu baru habis ya. Daripada kalian beli masker yang satuan, kayak gini. Mending langsung beli yang sekantong besar. Apalagi kalau kalian emang tiap hari maskeran."

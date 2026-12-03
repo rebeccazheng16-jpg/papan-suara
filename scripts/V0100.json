@@ -6,14 +6,14 @@
   "id": "VEIRFOO Purple Tube"
  },
  "hook": {
-  "zh": "早八人有色面霜",
-  "id": "Tone-up cream untuk yang buru-buru di pagi hari"
+  "zh": "早八人懒人素颜神器",
+  "id": "Rekomendasi tone-up cream untuk makeup cepat dan anti ribet"
  },
- "src": "哈哈婧",
+ "src": "",
  "cam": "user",
  "prep": {
-  "zh": "产品（盖子盖好，标签朝前），素颜，无妆。",
-  "id": "Produk (tutup terpasang, label menghadap kamera), wajah bersih tanpa makeup."
+  "zh": "素颜，紫管素颜霜瓶盖已拧开，瓶身正面朝向镜头。如果可以，在光线明亮的梳妆台前拍摄。",
+  "id": "Pastikan wajah polos tanpa makeup, tutup VEIRFOO Purple Tube sudah dibuka dan logo menghadap kamera. Kalau bisa, rekam di depan meja rias dengan cahaya yang terang."
  },
  "shots": [
   {
@@ -22,12 +22,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih tanpa makeup."
+    "zh": "素颜，有些许暗沉和泛红",
+    "id": "Wajah polos, sedikit kusam dan ada kemerahan."
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。一侧脸已经涂抹产品，另一侧没有，以便对比。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Krim putih begini, dibaur, kulitku berasa langsung rata dan cerah. Kamu udah pernah coba tone-up cream yang bisa gantiin foundation? Lebih glowing dari primer, lebih ringan dan nempel dari foundation."
   },
@@ -36,10 +36,7 @@
    "sec": 7,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih tanpa makeup."
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -51,13 +48,10 @@
    "sec": 6,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "已经涂抹粉底。",
-    "id": "Sudah memakai foundation."
-   },
+   "face": null,
    "do": {
-    "zh": "说'痕迹'时按压脸颊。",
-    "id": "Tekan pipi pas bilang 'bekasnya'."
+    "zh": "",
+    "id": ""
    },
    "lines": "Ganti foundation, ditumpuk lapis demi lapis, makin tebal, gampang menggumpal dan luntur. Ditekan jari aja langsung ada bekasnya."
   },
@@ -67,8 +61,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "已经全脸涂抹产品。",
-    "id": "Sudah memakai produk di seluruh wajah."
+    "zh": "妆容完整，底妆均匀透亮",
+    "id": "Wajah sudah pakai tone-up, mulus dan glowing."
    },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
@@ -81,10 +75,7 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "已经全脸涂抹产品。",
-    "id": "Sudah memakai produk di seluruh wajah."
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -96,12 +87,9 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih tanpa makeup."
-   },
+   "face": null,
    "do": {
-    "zh": "一侧脸已经涂抹产品，另一侧没有，以便对比。",
+    "zh": "半边脸已经用过了，另一半还没用，这样对比才明显。",
     "id": "Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
    },
    "lines": "Di muka rasanya kayak pakai moisturizer, tapi kulitku berasa langsung lebih cerah dan mulus. Kulit aku super kering, tanpa primer tetap lembap dan nempel. Kusam dan kemerahanku, satu lapis aja buatku udah tersamar."
@@ -111,10 +99,7 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "已经涂抹产品和全妆。",
-    "id": "Sudah memakai produk dan full makeup."
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -126,10 +111,7 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "已经涂抹产品和全妆。",
-    "id": "Sudah memakai produk dan full makeup."
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -141,10 +123,7 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "已经涂抹产品和全妆。",
-    "id": "Sudah memakai produk dan full makeup."
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -156,10 +135,7 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "已经涂抹产品和全妆。",
-    "id": "Sudah memakai produk dan full makeup."
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."

@@ -2,18 +2,18 @@
  "id": "S0132",
  "brand": "SICENARI",
  "product": {
-  "zh": "SICENARI 微塑修护胶原炮 水光灌注抗皱修护保湿面膜",
-  "id": "SICENARI sheet mask PDRN"
+  "zh": "SICENARI 胶原炮水光面膜袋装",
+  "id": "Sicenari Pouch"
  },
  "hook": {
-  "zh": "干纹里的黑头嘲笑普通面膜进不去，SICENARI面膜精华灌满撑平干纹",
-  "id": "Komedo di kerutan mengejek masker biasa tidak bisa masuk, masker SICENARI mengisi kerutan dengan essence sampai rata"
+  "zh": "沙漠干皮敷它直接灌满水",
+  "id": "Masker anti kering"
  },
- "src": "抖音 BUV笔薇官方旗舰店",
+ "src": "",
  "cam": "user",
  "prep": {
-  "zh": "SICENARI 袋装面膜（21片装），素颜，无妆。",
-  "id": "Masker SICENARI kemasan pouch (isi 21 lembar), muka bersih tanpa makeup."
+  "zh": "素颜，备好 SICENARI 21片装面膜袋，封口朝上。",
+  "id": "Bare face, pouch Sicenari 21 lembar, posisi tertutup."
  },
  "shots": [
   {
@@ -45,12 +45,9 @@
    "sec": 14,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Muka bersih tanpa makeup."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini nggak usah dihemat, sehari satu lembar cukup, soalnya essence-nya banyak banget. Tapi jangan dipakai kalau kulitmu nggak kering, soalnya kulitku aja berasa lembut banget, dicubit aja keluar air. Aku rutin pakai tiap malam sebelum tidur, bangun besoknya kerasa ada kejutan."
@@ -62,7 +59,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Lihat, begitu kantongnya dibuka, essence-nya banyak banget sampai mau tumpah, satu lembar diangkat netes terus, di dasar kantong masih sisa banyak, sekalian aku oles ke leher."
@@ -72,12 +69,9 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Muka bersih tanpa makeup."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Habis maskeran, garis keringku, kulit mengelupasku, kusamku, semuanya berasa jadi lembap, kulit kayak lagi minum air banyak-banyak. Aku udah rekomendasiin ke banyak teman, semuanya bilang enak."
@@ -87,12 +81,9 @@
    "sec": 13,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Muka bersih tanpa makeup."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Wajib cobain kalau kulitmu kering atau sensitif. Harganya berapa? Kamu tanya berapa? Murahnya sampai aku nggak berani sebut, dan itu buat satu kantong isi 21 lembar. Klik keranjang kuning di kiri bawah, cek harganya sekarang, beli satu kantong dulu buat coba!"

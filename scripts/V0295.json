@@ -3,17 +3,17 @@
  "brand": "VEIRFOO",
  "product": {
   "zh": "VEIRFOO 水光胶原蛋白膜",
-  "id": "VEIRFOO Masker PDRN"
+  "id": "VEIRFOO Hydraglow Collagen Mask"
  },
  "hook": {
-  "zh": "小黄车崩价快抢",
-  "id": "Keranjang kuning harganya ambyar"
+  "zh": "小黄车崩价，怕回原价快下单",
+  "id": "Keranjang kuning harganya ambyar, takut balik harga normal"
  },
  "src": "TikTok @vviww_",
  "cam": "user",
  "prep": {
-  "zh": "产品带盖，正面朝向镜头。",
-  "id": "Produk dengan tutup, logo bagian depan menghadap kamera."
+  "zh": "准备好 VEIRFOO PDRN 银管胶原蛋白面膜（带盖，正面朝向镜头），素颜出镜。",
+  "id": "Sediakan masker VEIRFOO PDRN (tutup terpasang, logo menghadap kamera), pastikan wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -23,7 +23,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时商标正对着镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Parah sih, gara-gara Cece Celo aku iseng cek keranjang kuning, eh ternyata masker peel off PDRN dari VEIRFOO ini hari ini harganya lagi ambyar banget, guys!"
@@ -35,7 +35,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时商标正对着镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Asli nih, harga normalnya tuh nggak segini. Tapi kalau kalian checkout sekarang, dapetnya jauh di bawah harga normal. Asli, jauh banget di bawahnya!"
@@ -47,8 +47,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "撕下干透的面膜。",
+    "id": "Kelupas maskernya."
    },
    "lines": "Maskernya tinggal dioles, tunggu kering, terus dikelupas satu lembar. Habis dikelupas, kulitku kerasa kenyal, plumpy, glowing banget, guys."
   },
@@ -59,7 +59,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时商标正对着镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Makanya guys, mending checkout hari ini aja, promonya bener-bener seambyar itu. Aku takutnya besok udah balik ke harga normal. Jadi sebelum balik, buruan klik keranjang kuning di kiri bawah, langsung checkout aja!"

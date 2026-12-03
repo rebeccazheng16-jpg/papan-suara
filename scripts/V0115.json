@@ -2,18 +2,18 @@
  "id": "V0115",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "粉水光油霜 Pink Bling Bling Cream",
+  "zh": "VEIRFOO粉水光油霜",
   "id": "VEIRFOO Pink Bling Bling Cream"
  },
  "hook": {
-  "zh": "被叫“VEIRFOO受害者”的回评自拍",
-  "id": "Balas komentar 'korban VEIRFOO'"
+  "zh": "回应粉丝粉丝自拍说像受害者",
+  "id": "Korban VEIRFOO?"
  },
  "src": "TikTok @nnyimasske2",
  "cam": "user",
  "prep": {
-  "zh": "素颜，产品（盖子盖好，标签朝前）",
-  "id": "Wajah bersih tanpa makeup, produk (tutupnya terpasang, label menghadap kamera)"
+  "zh": "产品VEIRFOO粉水光油霜，保持素颜。",
+  "id": "Produk VEIRFOO Pink Bling Bling Cream, bare face."
  },
  "shots": [
   {
@@ -21,10 +21,7 @@
    "sec": 8,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -36,12 +33,9 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Kak sayang, aku juga pakai yang ini: VEIRFOO Pink Bling Bling Cream, oil cream pink dari Korea. Udah beli lagi sampai tube ketiga, pokoknya nggak bakal gagal deh. Lihat nih."
@@ -51,10 +45,7 @@
    "sec": 8,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -66,12 +57,9 @@
    "sec": 13,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Keluarnya lotion pink yang cair, sekali oles langsung meleleh kayak air. Tipis aja, tepuk-tepuk, langsung nyerap, nggak lengket sama sekali. Isinya ada PDRN, bahan perawatan mewah dari ekstrak salmon. Kulit kering, berminyak, sensitif, semua bisa pakai."
@@ -81,12 +69,9 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Coba lihat wajahku, sekarang glowing banget, kan? Di Korea harganya segini loh. Kalian wajib checkout! Klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu!"

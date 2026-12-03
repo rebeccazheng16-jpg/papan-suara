@@ -2,18 +2,18 @@
  "id": "S0149",
  "brand": "SICENARI",
  "product": {
-  "zh": "超光子胶原炮 Hydraglow Collagen Anti-Wrinkle Repair Moisturizing Facial Mask",
-  "id": "Sicenari Hydraglow Collagen Anti-Wrinkle Repair Moisturizing Facial Mask"
+  "zh": "SICENARI 超光子胶原炮面膜",
+  "id": "Sicenari Collagen Mask"
  },
  "hook": {
-  "zh": "第二罐还没用完就服了 / 敢把这几个字印在包装上",
-  "id": "Belum habis pakai dua kotak udah salut / Berani cetak tulisan segede ini di kemasan"
+  "zh": "熬夜脸用完超服帖",
+  "id": "Sering begadang tapi muka tetap mulus"
  },
- "src": "TikTok @我叫小洋",
+ "src": "@我叫小洋",
  "cam": "user",
  "prep": {
-  "zh": "素颜，准备好 Sicenari 超光子胶原炮面膜盒装（未开封），单片袋（已撕开）。",
-  "id": "Wajah bersih tanpa makeup. Siapkan masker Sicenari Hydraglow Collagen Anti-Wrinkle Repair Moisturizing Facial Mask (kotak belum dibuka), dan satu sachet masker yang sudah disobek."
+  "zh": "素颜，备好一盒Sicenari面膜",
+  "id": "Muka bersih tanpa makeup, siapkan 1 box masker Sicenari"
  },
  "shots": [
   {
@@ -22,7 +22,7 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
+    "zh": "素颜干净",
     "id": "Wajah bersih tanpa makeup"
    },
    "do": {
@@ -37,11 +37,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
+    "zh": "素颜干净",
     "id": "Wajah bersih tanpa makeup"
    },
    "do": {
-    "zh": "展示产品，正面标志朝向镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Tapi Sicenari ini, satu kotaknya isi lima lembar. Aku aja belum habis pakai, tapi aku udah beneran salut. Berani nyetak PDRN sembilan ribu sembilan ratus ppm segede ini di kotaknya, kualitasnya nggak perlu aku jelasin lagi, kan? Satu lembar isinya dua puluh lima mililiter essence."
@@ -52,11 +52,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
+    "zh": "素颜干净",
     "id": "Wajah bersih tanpa makeup"
    },
    "do": {
-    "zh": "展示产品，正面标志朝向镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Habis pakai, aku ngerasa mukaku nggak sekering dulu, dan sedikit lebih cerah. Kalau kulitmu biasanya agak kering, pakai satu lembar dua hari sekali aja udah cukup. Tapi kalau habis begadang mukamu sampai mengelupas, malam itu sebelum tidur langsung pakai satu lembar."
@@ -67,11 +67,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
+    "zh": "素颜干净",
     "id": "Wajah bersih tanpa makeup"
    },
    "do": {
-    "zh": "展示产品，正面标志朝向镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Yang paling penting, essence-nya lembap banget, habis dipakai nggak lengket, nggak berat, cowok pakai juga nggak gerah. Kalau harus cari kekurangannya, ya di Korea harganya agak mahal. Tapi coba kamu cek link di keranjang kuning kiri bawah, lihat sendiri harganya, murah banget."

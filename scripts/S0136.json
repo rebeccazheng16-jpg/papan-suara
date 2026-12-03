@@ -2,18 +2,18 @@
  "id": "S0136",
  "brand": "SICENARI",
  "product": {
-  "zh": "SICENARI 超光子胶原炮面膜 Hydraglow Collagen Anti-Wrinkle Repair Moisturizing Facial Mask",
-  "id": "Masker Sicenari Hydraglow Collagen Anti-Wrinkle Repair Moisturizing Facial Mask"
+  "zh": "SICENARI 超光子胶原炮面膜",
+  "id": "Sicenari Masker Kolagen"
  },
  "hook": {
-  "zh": "用脸担保，没有哪个厂家敢把14天抗皱印在包装盒上",
-  "id": "Aku jaminin pakai wajahku sendiri, nggak ada masker lain yang berani cetak kandungan segede ini di kotak."
+  "zh": "面部担保敢把14天抗皱印在盒上",
+  "id": "Jaminan wajah pakai masker anti-kerut PDRN"
  },
- "src": "TikTok @余干雪碧",
+ "src": "@余干雪碧",
  "cam": "user",
  "prep": {
-  "zh": "素颜，准备好SICENARI盒装面膜（未开封），单片面膜（已撕开），精华液（淡乳白微稠乳液感）。",
-  "id": "Wajah tanpa makeup. Siapkan masker Sicenari yang masih dalam kotak (belum dibuka), satu sachet masker yang sudah disobek, dan essence masker (teksturnya kental, warna putih susu)."
+  "zh": "素颜，SICENARI面膜盒。",
+  "id": "Wajah polos, kotak masker Sicenari."
  },
  "shots": [
   {
@@ -23,11 +23,11 @@
    "broll": false,
    "face": {
     "zh": "素颜",
-    "id": "Wajah tanpa makeup"
+    "id": "Wajah polos"
    },
    "do": {
-    "zh": "轻拍脸颊，然后掰手指细数纹路，轻触眼角。",
-    "id": "Ketuk pipi dua kali, lalu hitung kerutan di jari, sentuh sudut mata."
+    "zh": "展示产品时商标朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Aku cowok, hari ini aku jaminin pakai wajahku sendiri. Masker yang aku rekomendasiin ini, habis aku pakai, aku ngerasa garis kering, garis halus, kerutan di sudut mata, crow's feet, sama kusam di wajahku jadi lebih enak dilihat."
   },
@@ -38,11 +38,11 @@
    "broll": false,
    "face": {
     "zh": "素颜",
-    "id": "Wajah tanpa makeup"
+    "id": "Wajah polos"
    },
    "do": {
-    "zh": "轻揉脸颊。",
-    "id": "Gosok pipi pelan."
+    "zh": "",
+    "id": ""
    },
    "lines": "Kalau kamu pikir aku bohong, omelin aku di kolom komentar, aku nggak bakal balas. Aku sering lembur sampai begadang, wajah kering sampai mengelupas. Sekarang tiap malam sebelum tidur aku pakai satu lembar."
   },
@@ -53,11 +53,11 @@
    "broll": false,
    "face": {
     "zh": "素颜",
-    "id": "Wajah tanpa makeup"
+    "id": "Wajah polos"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。从撕开的袋子里拿出面膜，让精华液滴落。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Angkat masker dari sachet yang sudah disobek, biarkan essence menetes."
+    "zh": "展示产品时商标朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini Sicenari dari Korea, satu lembar isinya dua puluh lima mililiter essence, diangkat aja netes terus."
   },
@@ -68,11 +68,11 @@
    "broll": false,
    "face": {
     "zh": "素颜",
-    "id": "Wajah tanpa makeup"
+    "id": "Wajah polos"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。用手指轻敲产品包装盒上的PDRN字样。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Ketuk tulisan PDRN di kotak dengan jari."
+    "zh": "展示产品时商标朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Coba lihat kotaknya ini, tulisannya PDRN sembilan ribu sembilan ratus ppm. Nggak ada masker lain yang berani cetak kandungannya segede ini di kotak, nggak ada yang berani. Yang ini oke, yang ini beneran oke."
   },
@@ -83,11 +83,11 @@
    "broll": false,
    "face": {
     "zh": "素颜",
-    "id": "Wajah tanpa makeup"
+    "id": "Wajah polos"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。指向左下角的购物车。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Arahkan jari ke keranjang kuning kiri bawah."
+    "zh": "展示产品时商标朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Aku pakai sendiri, sekalian bagi satu lembar ke pacarku. Murahnya sampai aku malu nyebut harganya. Link-nya ada di keranjang kuning kiri bawah, bisa langsung checkout."
   }

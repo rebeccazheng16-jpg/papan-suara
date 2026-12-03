@@ -6,14 +6,14 @@
   "id": "VEIRFOO Breathing Cream"
  },
  "hook": {
-  "zh": "粉底卡粉浮粉？试试呼吸霜！",
-  "id": "Foundation cakey? Coba Breathing Cream!"
+  "zh": "粉底卡粉起皮怎么办",
+  "id": "Foundation kamu kusam, nyangkut di garis halus"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "准备好：VEIRFOO 呼吸霜（管状），你的日常粉底液（瓶装），一个粉色小礼盒（或任何小礼盒，贴一个问号贴纸）。素颜出镜。",
-  "id": "Siapkan: VEIRFOO Breathing Cream (tube), foundation kamu sehari-hari (botol), satu kotak hadiah pink kecil (atau kotak hadiah apa saja, tempel stiker tanda tanya). Wajah tanpa makeup."
+  "zh": "素颜，粉底霜管身带盖子。",
+  "id": "Bare face, VEIRFOO Breathing Cream tube with cap on."
  },
  "shots": [
   {
@@ -23,11 +23,11 @@
    "broll": false,
    "face": {
     "zh": "素颜",
-    "id": "Wajah tanpa makeup"
+    "id": "Bare face"
    },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Foundation kamu kusam, nyangkut di garis halus, kering ngelupas — padahal masih sisa banyak? Jangan buru-buru beli baru. Foundation cuma nutupin, nggak ngerawat. Yang kamu butuh: penyelamat foundation — VEIRFOO Breathing Cream."
   },
@@ -36,9 +36,12 @@
    "sec": 12,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "半脸干燥卡粉半脸水光",
+    "id": "Half face dry cakey, half face dewy glow"
+   },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。一边脸用产品，一边脸不用，让对比更明显。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
    },
    "lines": "Ini sebenarnya serum yang bisa dipakai buat makeup. Foundation kamu satu pump, ini setengah pump aja. Astaga — ini baru namanya base ala cewek Korea, kulitnya kayak bisa bernapas!"
@@ -48,10 +51,7 @@
    "sec": 8,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "底妆完成",
-    "id": "Base makeup sudah selesai"
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -64,8 +64,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "底妆完成",
-    "id": "Base makeup sudah selesai"
+    "zh": "精致水光底妆",
+    "id": "Dewy seamless base makeup"
    },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",

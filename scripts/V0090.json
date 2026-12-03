@@ -6,14 +6,14 @@
   "id": "VEIRFOO White Tomato Mask"
  },
  "hook": {
-  "zh": "贵妇级面膜平价替代",
-  "id": "Masker sultan harga merakyat"
+  "zh": "女生要懂得富养自己",
+  "id": "Emang cewek nggak boleh manjain diri sendiri?"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "准备好产品（VEIRFOO白番茄面膜），确保面膜是未开封的。素颜出镜。",
-  "id": "Siapkan produk (masker VEIRFOO White Tomato Mask) yang masih tersegel. Wajah polos tanpa makeup."
+  "zh": "素颜，备好 VEIRFOO 白番茄面膜单片。",
+  "id": "Bare face, siapkan 1 sachet VEIRFOO White Tomato Mask."
  },
  "shots": [
   {
@@ -35,7 +35,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品，logo正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Sampai akhirnya aku nemu brand yang mereka rekomendasiin semua, VEIRFOO, ternyata udah masuk Indonesia! Katanya partner brand-nya, Kak Lina, nego lama banget sampai harganya bisa turun. Aku lihat kok ternyata aku sanggup, ya udah aku beli satu buat coba, dan hasilnya bikin aku kaget banget."
@@ -47,7 +47,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Packagingnya aja udah beda jauh sama masker murahan, dipegang tuh mewah banget. Teman sultanku khusus nyuruh aku cek komposisinya, ternyata urutan pertamanya bukan air, tapi bahan mahal yang dipakai di serum brand besar. Dulu mana pernah aku pakai barang sebagus ini."
@@ -57,10 +57,13 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "撕开面膜敷在脸上的状态",
+    "id": "Wajah sedang pakai masker"
+   },
    "do": {
-    "zh": "撕开面膜包装，取出面膜布，然后敷在脸上。敷完面膜后，展示皮肤。",
-    "id": "Sobek kemasan masker, keluarkan lembaran masker, lalu pakai di wajah. Setelah maskeran, tunjukkan kulit wajah."
+    "zh": "",
+    "id": ""
    },
    "lines": "Lembarannya tebal, esensnya melimpah banget, seminggu lembur plus commute berjam-jam tiap hari, capeknya langsung ilang. Yang paling penting, pas baru dilepas aku sampai bengong, kirain halusinasi, kulitku berasa bening bercahaya, putih bercahaya."
   },
@@ -71,8 +74,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "按压脸颊，展示产品时 logo 正面朝向镜头。",
-    "id": "Tekan pipi pas bilang kenyal. Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Terus aku pakai sebulan lagi, lihat deh sekarang sama dulu, agak beda kan. Di Korea satu lembar ini harganya segini, di sini nggak sampai harga segelas boba!"
   },
@@ -83,7 +86,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Sering rayain kemenangan kecil biar sering menang, kata teman-teman suksesku. Cewek yang tahu cara memanjakan diri, lebih gampang jadi versi terbaiknya. Keranjang kuning di bawah udah aku siapin, sayangi diri sendiri dari sekarang!"

@@ -2,18 +2,18 @@
  "id": "V0165",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "银管素颜霜 Tone-Up Cream",
+  "zh": "VEIRFOO 银管素颜霜 Tone-Up Cream",
   "id": "VEIRFOO Tone-Up Cream"
  },
  "hook": {
-  "zh": "含二代PDRN的素颜霜",
-  "id": "Tone up ada PDRN generasi 2"
+  "zh": "长痘素颜也想要伪素颜遮瑕",
+  "id": "Wajah jerawatan tetap mau punya coverage"
  },
  "src": "TikTok @meimeimecin",
  "cam": "user",
  "prep": {
-  "zh": "素颜，脸上有一颗淡红色痘印和两三颗更淡的痘印。产品（盖子盖好，logo朝前）。一个干净的腮红刷。",
-  "id": "Wajah bersih tanpa makeup, ada satu bekas jerawat merah muda yang samar dan dua tiga bekas jerawat lain yang lebih samar. Produk (tutup terpasang, logo menghadap kamera). Satu kuas blush on yang bersih."
+  "zh": "准备 VEIRFOO 银管素颜霜（带盖，正面朝向镜头），保持素颜状态。",
+  "id": "Siapkan VEIRFOO Tone-Up Cream (tutup terpasang, logo menghadap kamera) dengan wajah polos tanpa makeup."
  },
  "shots": [
   {
@@ -22,8 +22,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸上有一颗淡红色痘印和两三颗更淡的痘印。",
-    "id": "Wajah bersih tanpa makeup, ada satu bekas jerawat merah muda yang samar dan dua tiga bekas jerawat lain yang lebih samar."
+    "zh": "素颜，带有几颗淡红痘印。",
+    "id": "Wajah polos dengan beberapa bekas jerawat tipis."
    },
    "do": {
     "zh": "",
@@ -37,11 +37,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸上有一颗淡红色痘印和两三颗更淡的痘印。",
-    "id": "Wajah bersih tanpa makeup, ada satu bekas jerawat merah muda yang samar dan dua tiga bekas jerawat lain yang lebih samar."
+    "zh": "素颜。",
+    "id": "Wajah polos."
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini aku pakai Tone-Up Cream dari VEIRFOO. Udah ada PDRN generasi kedua, bahan perawatan mewah dari ekstrak salmon. Buatku jadi berasa lebih gampang meresap ke kulit, kulitku juga berasa lebih terawat."
@@ -52,8 +52,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上点涂了乳白色的乳液。",
-    "id": "Ada totol-totol lotion putih susu di wajah."
+    "zh": "脸上有点涂的素颜霜乳液白点。",
+    "id": "Wajah dengan titik-titik lotion putih."
    },
    "do": {
     "zh": "",
@@ -67,8 +67,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "乳液已均匀涂抹全脸。",
-    "id": "Lotion sudah diratakan ke seluruh wajah."
+    "zh": "素颜霜已初步推开在全脸。",
+    "id": "Lotion tone-up sudah diratakan ke seluruh wajah."
    },
    "do": {
     "zh": "",
@@ -82,11 +82,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "全脸已均匀提亮。",
-    "id": "Wajah sudah cerah merata."
+    "zh": "素颜霜已完美融合，肤色均匀提亮。",
+    "id": "Wajah sudah merata dengan tone-up yang menyatu."
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini Korean brand, sekarang udah masuk Indonesia. Dulu harus beli di Korea aja, sekarang udah terdaftar BPOM. Udah, kayak gini aja. Ini udah skincare, udah tone-up juga."
@@ -97,8 +97,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "全脸已均匀提亮。",
-    "id": "Wajah sudah cerah merata."
+    "zh": "提亮后的精致妆效肌肤。",
+    "id": "Kulit wajah yang sudah cerah dan merata."
    },
    "do": {
     "zh": "",
@@ -112,8 +112,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "全脸已均匀提亮。",
-    "id": "Wajah sudah cerah merata."
+    "zh": "完妆状态，透出自然光泽。",
+    "id": "Wajah selesai dengan hasil glowing natural."
    },
    "do": {
     "zh": "",
@@ -127,11 +127,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "全脸已均匀提亮。",
-    "id": "Wajah sudah cerah merata."
+    "zh": "完美持妆的透亮肌肤。",
+    "id": "Wajah glowing dan merata."
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Dewi-dewi gitu, kayak kulit cewek-cewek Korea. Mau kulit glowing kayak cewek Korea? Klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu!"

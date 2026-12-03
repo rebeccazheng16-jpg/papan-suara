@@ -2,18 +2,18 @@
  "id": "V0080",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 蛋白膜 (银色镜面铝管) collagen treatment tube",
-  "id": "VEIRFOO collagen treatment"
+  "zh": "VEIRFOO 蛋白膜",
+  "id": "VEIRFOO Collagen Treatment"
  },
  "hook": {
-  "zh": "使用前后对比，无滤镜无P图",
-  "id": "Before after, tanpa filter, tanpa edit."
+  "zh": "素颜对比，见证真实亮泽",
+  "id": "Muka aku sebelum dan sesudah"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO 蛋白膜产品（银色镜面铝管）和包装盒。素颜拍摄。",
-  "id": "Produk VEIRFOO collagen treatment tube sama kotaknya. Muka polos tanpa makeup."
+  "zh": "VEIRFOO银管蛋白膜产品和纸盒，素颜无妆",
+  "id": "Tube dan kotak VEIRFOO, bare face tanpa makeup."
  },
  "shots": [
   {
@@ -22,11 +22,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Muka polos"
+    "zh": "素颜略显暗沉",
+    "id": "Bare face kusam"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Muka aku sebelum dan sesudah. Tanpa filter, tanpa edit. Bedanya satu, VEIRFOO. Ini bukan editan, bukan filter. Yang tadi itu kulit aku yang asli sebelum pakai ini."
@@ -37,8 +37,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Muka polos"
+    "zh": "素颜无妆",
+    "id": "Bare face"
    },
    "do": {
     "zh": "",
@@ -51,9 +51,12 @@
    "sec": 14,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "无",
+    "id": ""
+   },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Aku diundang brand-nya buat lihat langsung pabriknya. Setelah lihat sendiri aku makin yakin — pantes aja, ini pabrik skincare profesional di Korea. Yang katanya bikin glowing, rata-rata efeknya cuma di lapisan luar. Kelihatan bentar terus hilang. Yang ini beda."
@@ -63,9 +66,12 @@
    "sec": 12,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "无",
+    "id": ""
+   },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Karena dia pakai kandungan PDRN. PDRN itu diambil dari salmon, dan struktur DNA salmon sangat mirip sama jaringan kulit manusia, jadi di kulitku ekstraknya berasa gampang banget nyatu, kerasa terawat dari dalam."
@@ -76,11 +82,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Muka polos"
+    "zh": "无",
+    "id": ""
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Begitu aku oles, buatku udah agak kelihatan bedanya. Bukan cuma nunggu efek jangka panjang. Aku baru rekomendasiin kalau aku sendiri udah pakai dan cocok. Kalau kamu punya masalah kulit kusam dan nggak ada glow kayak aku dulu, aku saranin banget cobain. Klik keranjang kuning di kiri bawah, langsung checkout!"

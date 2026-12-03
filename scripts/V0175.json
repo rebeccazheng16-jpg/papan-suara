@@ -6,14 +6,14 @@
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "明星同款在家两步护理",
-  "id": "Perawatan dua langkah ala selebriti di rumah"
+  "zh": "在家两步护理拥有明星同款水光肌",
+  "id": "Rahasia wajah Fuji tetap oke"
  },
- "src": "TikTok @fujiiian",
+ "src": "@fujiiian",
  "cam": "user",
  "prep": {
-  "zh": "产品：VEIRFOO鎏金蛋白膜（盖子盖好，logo朝向镜头）。刷子。",
-  "id": "Produk: VEIRFOO Golden Mask (tutup terpasang, logo menghadap kamera). Kuas."
+  "zh": "带有盖子的 VEIRFOO 鎏金蛋白膜产品，保持正面朝向镜头。尽量在光线明亮的室内拍摄。",
+  "id": "Tube VEIRFOO Golden Mask dengan tutup terpasang dan logo menghadap ke depan. Kalau bisa, rekam di ruangan yang terang."
  },
  "shots": [
   {
@@ -83,8 +83,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。撕下面膜。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Kelupas maskernya."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Tunggu sampai kering jadi lapisan tipis, terus kelupas utuh dari pinggir."
   },
@@ -93,13 +93,10 @@
    "sec": 7,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，脸部干净光滑。",
-    "id": "Wajah bersih, tanpa makeup, halus."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Habis dikelupas, aku ngerasa kulitku lebih bening dan glowing, rahangku juga keliatan sedikit lebih rapi. Pakai rutin, aku juga pelan-pelan ngerasa kulitku berubah."
   },

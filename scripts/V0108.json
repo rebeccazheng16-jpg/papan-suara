@@ -2,18 +2,18 @@
  "id": "V0108",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "粉水光油霜 VEIRFOO Pink Bling Bling Cream",
+  "zh": "VEIRFOO 粉水光油霜",
   "id": "VEIRFOO Pink Bling Bling Cream"
  },
  "hook": {
   "zh": "大太阳下素颜透亮",
-  "id": "Di bawah sinar matahari langsung, kulit tetap bening dan glowing"
+  "id": "Kulitku pas kena sinar matahari langsung, tetap kelihatan bening dan glowing."
  },
- "src": "Mekri",
+ "src": "",
  "cam": "user",
  "prep": {
-  "zh": "产品：VEIRFOO Pink Bling Bling Cream（盖子盖好，标签朝前）。素颜，脸上无妆。",
-  "id": "Produk: VEIRFOO Pink Bling Bling Cream (tutup terpasang, label menghadap kamera). Wajah bersih tanpa makeup."
+  "zh": "产品带盖，正面朝向镜头；素颜无妆。建议在户外阳光下拍摄。",
+  "id": "Produk dengan tutup, logo bagian depan menghadap kamera; wajah bersih tanpa makeup. Kalau bisa, rekam di luar ruangan kena sinar matahari."
  },
  "shots": [
   {
@@ -21,10 +21,7 @@
    "sec": 5,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，脸上无妆",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -36,10 +33,7 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，脸上无妆",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -51,12 +45,9 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，脸上无妆",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Kulit kering itu karena nggak ada minyak yang ngunci airnya. Sekarang aku cuma pakai ini: VEIRFOO Pink Bling Bling Cream, oil cream dari Korea. Keluarnya lotion pink yang cair, sekali oles langsung meleleh kayak air."
@@ -66,12 +57,9 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，脸上无妆",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini brand beneran loh. Biasanya kita beli yang nggak jelas mereknya aja udah mahal. Sertifikat aslinya dari Korea aku taruh di sini ya, screenshot aja, boleh banget di-screenshot."
@@ -81,12 +69,9 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，脸上无妆",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Isinya ada PDRN, bahan perawatan mewah dari ekstrak salmon. Kulit kering, berminyak, sensitif, semua bisa pakai. Tipis aja, tepuk-tepuk, langsung nyerap, nggak lengket sama sekali."
@@ -96,12 +81,9 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，脸上无妆",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Buat kamu yang bilang pengen kulitku bening, cerah, glowing, yang bilang belum nemu yang murah tapi bagus, di Korea harganya segini loh. Sekarang bandingin sama harga di aku."
@@ -111,12 +93,9 @@
    "sec": 7,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，脸上无妆",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Yang mau kulit bening kayak aku, klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu, cobain deh!"

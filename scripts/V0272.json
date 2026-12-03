@@ -2,18 +2,18 @@
  "id": "V0272",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "鎏金蛋白膜 Golden Mask #9",
+  "zh": "VEIRFOO 鎏金蛋白膜",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "叠精华误区＋看三点",
-  "id": "Kesalahan pakai serum berlapis + tiga hal penting"
+  "zh": "你买的护肤品真的被皮肤吸收了吗",
+  "id": "Serum lapis pertamamu udah nguap dari tadi"
  },
- "src": "抖音 交个朋友甄选爆品榜",
+ "src": "",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO 鎏金蛋白膜（盖子盖好，标签朝前）。素颜。",
-  "id": "VEIRFOO Golden Mask (tutupnya tertutup, label menghadap kamera). Wajah bersih tanpa makeup."
+  "zh": "准备好 VEIRFOO 鎏金蛋白膜产品，保持素颜。",
+  "id": "Siapkan produk VEIRFOO Golden Mask, pastikan wajah polos tanpa makeup."
  },
  "shots": [
   {
@@ -95,7 +95,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Yang ini dioles kayak krim, tunggu sampai kering jadi lapisan tipis. Kayak selimut tipis yang nahan kandungannya tetap di kulit."
@@ -142,12 +142,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上已经敷好面膜，等待揭下。",
-    "id": "Wajah sudah pakai masker, siap dikelupas."
+    "zh": "敷有成膜",
+    "id": "Wajah memakai masker kering"
    },
    "do": {
-    "zh": "揭下面膜。摸脸。",
-    "id": "Kelupas maskernya. Sentuh pipi."
+    "zh": "撕下面膜。",
+    "id": "Kelupas maskernya."
    },
    "lines": "Wah, kelupas satu lembar utuh, tipis kayak plastik wrap, nggak sakit sama sekali! Aku ngerasa kulitku nggak ketarik, nggak kering, halus banget pas dipegang, kerasa lebih kenyal juga. Hah, yang kayak gini pasti mahal banget, ya?"
   },
@@ -158,8 +158,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。指向左下角。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Arahkan jari ke kiri bawah."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Di Korea memang mahal, harganya segini loh. Klik keranjang kuning di kiri bawah yang udah aku cariin, cek ada harga diskon spesial buat kamu!"
   },
@@ -170,7 +170,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Pantesan kulit orang Korea bagus-bagus semua. Aku langsung checkout satu!"

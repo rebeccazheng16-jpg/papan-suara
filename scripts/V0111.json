@@ -2,18 +2,18 @@
  "id": "V0111",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "钻光粉底霜 VEIRFOO Breathing Cream",
+  "zh": "VEIRFOO 钻光粉底霜 VEIRFOO Breathing Cream",
   "id": "VEIRFOO Breathing Cream"
  },
  "hook": {
-  "zh": "懒人底妆，告别卡粉暗沉",
-  "id": "Malas makeup, bye-bye foundation cakey dan kusam"
+  "zh": "粉底卡粉起皮怎么救",
+  "id": "Foundation cakey, cara mengatasinya"
  },
  "src": "TikTok @vinpiglet",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO Breathing Cream (带盖), 气垫粉扑。素颜。",
-  "id": "VEIRFOO Breathing Cream (dengan tutup), spons bedak. Wajah bersih tanpa makeup."
+  "zh": "VEIRFOO Breathing Cream 瓶盖拧紧正面对着镜头，气垫粉扑拿在手上。素颜无妆。",
+  "id": "Krim VEIRFOO dengan tutup tertutup menghadap kamera dan puff bedak. Wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -22,12 +22,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
+    "zh": "素颜，脸颊上有刚点上的三小点粉底霜",
+    "id": "Wajah polos dengan tiga titik krim di pipi"
    },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Buat kamu yang malas pakai bedak atau nggak sempat makeup di pagi hari, jangan buru-buru ganti foundation dulu. Foundation cakey, kelihatan abu-abu, sorenya belang, masalahnya bukan di foundation-nya, tapi kulit dasar kamu terlalu kering."
   },
@@ -36,12 +36,9 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "底妆已均匀",
-    "id": "Base makeup sudah rata"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，正面标志面向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Saya sendiri dokter, sehari-hari juga malas full makeup. Jadi saya cuma pakai ini: VEIRFOO Breathing Cream, foundation serum cream dari Korea. Ini memang serum yang bisa dipakai sebagai makeup."
@@ -51,13 +48,10 @@
    "sec": 13,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "底妆已均匀",
-    "id": "Base makeup sudah rata"
-   },
+   "face": null,
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Foundation kamu satu pump, ini setengah pump, campur dulu di punggung tangan ya. Lalu titik-titik di wajah dan ratakan. Lihat, gampang banget diratakan, nggak abu-abu sama sekali, nggak pucat, kulit saya rasanya kelihatan lebih cerah dan lebih bening."
   },
@@ -66,12 +60,9 @@
    "sec": 14,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "底妆已均匀",
-    "id": "Base makeup sudah rata"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，正面标志面向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Isinya ada PDRN, bahan perawatan mewah dari ekstrak salmon, jadi sambil makeup kulit ikut dirawat. Kulit kering, kulit sensitif, semua bisa pakai dengan tenang. Menurut saya hasilnya natural, flawless, kulit saya kelihatan glowing dari dalam, sampai malam pun nggak cakey."
@@ -81,12 +72,9 @@
    "sec": 5,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "底妆已均匀",
-    "id": "Base makeup sudah rata"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，正面标志面向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Di Korea harganya segini loh. Cek keranjang kuning di bawah, sekali checkout kamu bakal tahu sendiri!"

@@ -2,28 +2,29 @@
  "id": "V0097",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "注氧小气泡精粹液 VEIRFOO Bubble Cleanser",
+  "zh": "VEIRFOO 注氧小气泡精粹液",
   "id": "VEIRFOO Bubble Cleanser"
  },
  "hook": {
-  "zh": "清潭洞女孩都在用的洁面",
-  "id": "Pembersih yang dipakai cewek-cewek Cheongdam-dong"
+  "zh": "清潭洞女孩的秘密注氧小气泡",
+  "id": "Secret cewek Cheongdam-dong"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "准备好 VEIRFOO Bubble Cleanser。需要露出素颜。",
-  "id": "Siapin produk VEIRFOO Bubble Cleanser. Nanti perlu tunjukkin muka polos tanpa makeup."
+  "zh": "准备 VEIRFOO 注氧小气泡精粹液（盖子合上，正面朝向镜头），开始时保持素颜。",
+  "id": "Siapkan VEIRFOO Bubble Cleanser dengan tutup rapat dan logo menghadap kamera, mulai dengan wajah polos tanpa makeup."
  },
  "shots": [
   {
    "n": 1,
    "sec": 14,
    "talk": true,
+   "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。涂抹在脸上。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Oleskan ke wajah."
+    "zh": "",
+    "id": ""
    },
    "lines": "Temenku terbang ke Korea cuma buat beli ini. cewek-cewek Cheongdam-dong yang langganan klinik mahal, semuanya pakai ini — VEIRFOO Bubble Cleanser. Oles ke muka yang basah, diam beberapa detik — dia berbusa sendiri, nggak perlu digosok. Busanya yang ngangkat minyak sama sel kulit mati di pori-pori."
   },
@@ -31,12 +32,13 @@
    "n": 2,
    "sec": 13,
    "talk": true,
+   "broll": false,
    "face": {
-    "zh": "素颜，脸上还有泡沫",
-    "id": "Muka polos, masih ada busa"
+    "zh": "清水洗净后，脸部肌肤湿润清爽。",
+    "id": "Wajah basah dan bersih setelah dibilas."
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Habis dibilas, pori-pori berasa napas lega banget. siapa yang ngerti rasanya? Hidung sama pipiku berasa langsung halus, nggak kesat. Kulitku kering dan gampang sensitif, tapi ini tetap aman. Bifida Ferment ada di urutan pertama, di atas air — cek sendiri di kemasannya."
@@ -45,13 +47,14 @@
    "n": 3,
    "sec": 14,
    "talk": true,
+   "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Muka polos"
+    "zh": "素颜干净状态。",
+    "id": "Wajah polos bersih."
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。指向黄色购物篮。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Tunjuk ke arah keranjang kuning."
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Busanya halus banget, lembut kayak whipped cream yang baru dikocok. Kulit kering cukup sekali sehari, kulit berminyak pagi dan malam. Muka bersih, skincare habis ini langsung nyerap, nggak kebuang. Mau glass skin ala cewek Korea? Mulai dari Bubble Cleanser ini. Cek keranjang kuning, ya!"
   }

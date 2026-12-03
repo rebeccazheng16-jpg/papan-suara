@@ -6,14 +6,14 @@
   "id": "VEIRFOO Tone-Up Cream"
  },
  "hook": {
-  "zh": "告别暗沉毛孔粗大，打造韩式自然裸妆",
-  "id": "Kulit kusam, pori-pori besar? Pakai Tone-Up Cream biar muka cerah natural kayak cewek Korea!"
+  "zh": "韩系伪素颜好物",
+  "id": "Mau praktis tapi kulit tetap seger natural?"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "素颜，产品（盖子盖好，logo 朝向镜头）",
-  "id": "Wajah tanpa makeup, produk (tutup terpasang, logo menghadap kamera)"
+  "zh": "VEIRFOO素颜霜，素颜。另外尽量在室内光线好的地方拍摄。",
+  "id": "VEIRFOO Tone-Up Cream, bare face. Kalau bisa rekam di ruangan dengan cahaya terang."
  },
  "shots": [
   {
@@ -23,7 +23,7 @@
    "broll": false,
    "face": {
     "zh": "素颜",
-    "id": "Wajah tanpa makeup"
+    "id": "Bare face"
    },
    "do": {
     "zh": "",
@@ -36,13 +36,10 @@
    "sec": 13,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
+    "zh": "展示产品时商标朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Mau praktis tapi kulit tetap seger natural? Pakai VEIRFOO Tone-Up Cream dari Korea. Teksturnya krim, nggak ada rasa bedak. Sekali oles jadi lapisan soft-focus, pori sama kusam ketutup halus, buatku kayak kulit bawaan lahir cewek Korea."
   },
@@ -51,13 +48,10 @@
    "sec": 14,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "半边脸已涂产品",
-    "id": "Setengah wajah sudah pakai produk"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Niacinamide, di aku berasa muka kuning dan kusam jadi tampak lebih cerah, di tube ini posisinya masuk tiga besar, langsung tertulis di daftar komposisinya — bukan cuma numpang nama. Jadi makin rutin aku pakai, kulitku berasa makin cerah dan terawat."
   },
@@ -66,13 +60,10 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "全脸已涂产品",
-    "id": "Seluruh wajah sudah pakai produk"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Satu tube udah empat fungsi: primer, cover, tone-up, sama pelembap. Umur dan jenis kulit apa pun aman dipakai. Pantes aja, ini brand Korea yang dari awal bikin skincare!"
   },
@@ -81,12 +72,9 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "全脸已涂产品",
-    "id": "Seluruh wajah sudah pakai produk"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，logo 正面朝向镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini bukan barang jastip nggak jelas — BPOM-nya ada, pabriknya di Korea, Made in Korea tercetak di kemasan. Aku nggak akan rekomendasiin kalau belum aku pakai."
@@ -96,12 +84,9 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "全脸已涂产品",
-    "id": "Seluruh wajah sudah pakai produk"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，logo 正面朝向镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Dulu aku sampai terbang ke Korea buat nyetok, tiket sama hotel aja belasan juta, satu tube-nya segini harganya. Sekarang setelah masuk Indonesia jadi berapa! Klik keranjang kuning, buruan cobain!"

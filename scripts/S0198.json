@@ -2,18 +2,18 @@
  "id": "S0198",
  "brand": "SICENARI",
  "product": {
-  "zh": "SICENARI 微塑修护胶原炮 水光灌注抗皱修护保湿面膜",
-  "id": "SICENARI sheet mask PDRN 9,900ppm"
+  "zh": "SICENARI 微塑修护胶原炮面膜",
+  "id": "Sicenari PDRN Mask"
  },
  "hook": {
-  "zh": "皮肤粗糙暗沉？一片面膜搞定！",
-  "id": "Kulit kasar dan kusam? Satu masker beres!"
+  "zh": "皮肤粗糙暗沉怎么办？每日一片敷出水光肌",
+  "id": "Yang kulitnya gradakan sini kumpul"
  },
  "src": "TikTok @pilihan_netizen.id",
  "cam": "user",
  "prep": {
-  "zh": "SICENARI 袋装面膜（21片装），素颜，无妆。",
-  "id": "Masker SICENARI kemasan isi 21 lembar. Wajah bersih tanpa makeup."
+  "zh": "准备好 SICENARI 胶原炮面膜袋装，保持素颜、不上底妆。如果可以，保持室内自然光线或冷白光均匀。",
+  "id": "Sediakan satu pouch Sicenari Mask, pastikan wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -22,8 +22,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，无妆，皮肤粗糙暗沉。",
-    "id": "Wajah bersih, tanpa makeup, kulit kasar dan kusam."
+    "zh": "素颜，皮肤暗沉、粗糙、毛孔粗大（使用前）",
+    "id": "Kulit bare face yang kusam dan pori-pori terlihat."
    },
    "do": {
     "zh": "",
@@ -37,11 +37,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，无妆，皮肤水润。",
-    "id": "Wajah bersih, tanpa makeup, kulit lembap."
+    "zh": "素颜，透亮细腻的水光肌（使用后）",
+    "id": "Kulit wajah yang bersih, lembap, dan glowing."
    },
    "do": {
-    "zh": "展示产品，正面标志朝向镜头。",
+    "zh": "展示产品时，标志正对镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Jangan mikir ini mahal ya, satu pouch gede ini isinya full dua puluh satu lembar, bisa buat sebulan. Jatuhnya sehari selembar nggak sampai tujuh ribu. So far selama aku pakai, nggak bikin perih atau cekit-cekit, justru berasa adem dan nyaman banget."

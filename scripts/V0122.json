@@ -2,18 +2,18 @@
  "id": "V0122",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "鎏金蛋白膜 Golden Mask",
+  "zh": "VEIRFOO 鎏金蛋白膜 Golden Mask",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "何泓姗同款洗面奶",
-  "id": "Masker viral yang sama kayak Clarice!"
+  "zh": "何泓姗同款撕拉面膜好用",
+  "id": "Rekomendasi masker protein VEIRFOO Golden Mask"
  },
- "src": "Clarice",
+ "src": "TikTok @claricedorothea",
  "cam": "user",
  "prep": {
-  "zh": "产品（盖子盖好，logo 朝前），刷子（干净的，没有logo），素颜，脸部干净无妆。",
-  "id": "Produk (tutup terpasang, logo menghadap kamera), kuas (bersih, tanpa logo), wajah bersih tanpa makeup."
+  "zh": "请准备VEIRFOO鎏金蛋白膜产品，带瓶盖，正面朝向镜头。保持素颜状态。",
+  "id": "Siapkan produk VEIRFOO Golden Mask dengan tutup terpasang dan menghadap ke kamera. Pastikan wajah polos tanpa makeup."
  },
  "shots": [
   {
@@ -21,10 +21,7 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，脸部干净无妆。",
-    "id": "Wajah bersih tanpa makeup."
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -36,10 +33,7 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，脸部干净无妆。",
-    "id": "Wajah bersih tanpa makeup."
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -52,11 +46,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸部干净无妆。",
-    "id": "Wajah bersih tanpa makeup."
+    "zh": "裸脸",
+    "id": "Wajah polos tanpa produk"
    },
    "do": {
-    "zh": "撕下面膜。",
+    "zh": "撕掉面膜。",
     "id": "Kelupas maskernya."
    },
    "lines": "Teksturnya kayak krim, cukup oles tipis selapis, tunggu sampai kering, terus kelupas dari pinggir wajah. Kulit wajahku kerasa lebih halus, kelihatan lebih cerah dan glowing, tapi tetap lembut."
@@ -67,8 +61,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸部干净无妆。",
-    "id": "Wajah bersih tanpa makeup."
+    "zh": "裸脸",
+    "id": "Wajah polos tanpa produk"
    },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",

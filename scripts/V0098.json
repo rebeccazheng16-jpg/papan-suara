@@ -2,18 +2,18 @@
  "id": "V0098",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "光感奢润绵密洁面乳 Cloud Cleanser",
+  "zh": "VEIRFOO 洁面乳 Cloud Cleanser",
   "id": "VEIRFOO Cloud Cleanser"
  },
  "hook": {
-  "zh": "洗面奶测评：油皮亲妈，洗完不紧绷",
-  "id": "Review pembersih wajah: Cocok untuk kulit berminyak, bersih tapi tidak ketarik"
+  "zh": "大油田洗完清爽不紧绷",
+  "id": "Kulit super berminyak?"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "洗面奶（盖子盖好，标签朝前）；洗脸巾；素颜，脸上无妆。",
-  "id": "Pembersih wajah (tutupnya tertutup, label menghadap kamera); handuk muka; wajah bersih tanpa makeup."
+  "zh": "准备 VEIRFOO 洁面乳，素颜即可。",
+  "id": "Siapkan VEIRFOO Cloud Cleanser, muka polos tanpa makeup."
  },
  "shots": [
   {
@@ -22,8 +22,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸上带油光。",
-    "id": "Wajah bersih, berminyak."
+    "zh": "素颜，额头贴着透明圆贴片",
+    "id": "Bare face with a clear round patch on the forehead."
    },
    "do": {
     "zh": "",
@@ -37,11 +37,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸上无妆。",
-    "id": "Wajah bersih tanpa makeup."
+    "zh": "素颜",
+    "id": "Bare face."
    },
    "do": {
-    "zh": "展示产品，正面Logo对着镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini dia, VEIRFOO Cloud Cleanser dari Korea, yang dipakai di klinik-klinik kecantikan. Teksturnya krim putih susu, lembut banget. Di muka rasanya empuk, nyaman banget. Di dalamnya ada tiga surfaktan asam amino yang lembut, cepat ngangkat minyak dan kotoran di pori-pori."
@@ -52,11 +52,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸上无妆。",
-    "id": "Wajah bersih tanpa makeup."
+    "zh": "洗净后的清爽脸庞",
+    "id": "Clean washed face."
    },
    "do": {
-    "zh": "展示产品，正面Logo对着镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Yang paling aku suka itu busanya — tambah sedikit air, digosok langsung jadi busa tebal kayak awan. Beda sama busa sabun muka biasa yang kasar dan cepat kempes. Kandungannya lebih gila lagi: Bifida Ferment yang dipakai brand-brand mewah, di sini ada di urutan kedua!"
@@ -67,11 +67,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸上无妆。",
-    "id": "Wajah bersih tanpa makeup."
+    "zh": "额头和脸颊带有少量白泡",
+    "id": "White foam on forehead and cheek."
    },
    "do": {
-    "zh": "展示产品，正面Logo对着镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ada juga PDRN, bahan perawatan mewah dari ekstrak salmon — jadi bersih, dan buatku kulit kerasa lebih lembap. Habis cuci muka, kulitku berasa halus, lembut, empuk, kelihatan bersih dan cerah."
@@ -82,11 +82,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸上无妆。",
-    "id": "Wajah bersih tanpa makeup."
+    "zh": "洁面后的清爽素颜",
+    "id": "Freshly washed bare face."
    },
    "do": {
-    "zh": "展示产品，正面Logo对着镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Cocok banget buat kulit berminyak — bersih, tapi nggak ketarik. Kalau kamu udah pernah coba, beneran nggak bakal lirik yang lain. Mumpung promonya masih ada, checkout di keranjang kuning di bawah, lebih hemat!"

@@ -6,24 +6,28 @@
   "id": "VEIRFOO Pink Bling Bling Cream"
  },
  "hook": {
-  "zh": "我宣布这是我的人生妆前",
-  "id": "Aku nobatkan ini primer terbaik seumur hidupku"
+  "zh": "水光肌与素颜反差惊艳",
+  "id": "Wajib banget aku share ini makeup seglowing ini"
  },
- "src": "复刻包包大人",
+ "src": "",
  "cam": "user",
  "prep": {
-  "zh": "准备 VEIRFOO 粉水光油霜、一个普通妆前乳、粉底液、粉扑。需要露出素颜，皮肤暗沉干燥的状态。",
-  "id": "Siapin VEIRFOO Pink Bling Bling Cream, satu primer biasa, foundation, dan puff. Muka polos tanpa makeup, kondisi kulit lagi kusam dan kering."
+  "zh": "素颜、带盖产品",
+  "id": "Bare face, produk dengan tutup terpasang"
  },
  "shots": [
   {
    "n": 1,
    "sec": 10,
    "talk": true,
-   "face": null,
+   "broll": false,
+   "face": {
+    "zh": "全妆水光肌",
+    "id": "Full makeup dewy"
+   },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Wajib banget aku share ini! Makeup se-glowing ini, padahal kulit asliku kusam dan kering parah. Rahasianya cuma satu: VEIRFOO Pink Bling Bling Cream. Pertama kali pakai, langsung aku rekomendasiin ke bestie."
   },
@@ -31,13 +35,14 @@
    "n": 2,
    "sec": 9,
    "talk": true,
+   "broll": false,
    "face": {
     "zh": "素颜",
-    "id": "Muka polos"
+    "id": "Bare face"
    },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Keluarnya lotion pink yang cair banget. Diratain, langsung meleleh kayak air, nyerap tanpa bekas. Beda sama primer lain yang tebal, digosok malah menggumpal, cuma numpang di atas kulit."
   },
@@ -45,13 +50,14 @@
    "n": 3,
    "sec": 12,
    "talk": true,
+   "broll": false,
    "face": {
-    "zh": "刚涂完油霜的素颜",
-    "id": "Muka polos setelah pakai oil cream"
+    "zh": "刚涂抹完水光肌的素颜",
+    "id": "Bare face dewy"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。说 拍粉底 的时候用粉扑拍脸。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Pas bilang 'tap foundation', tepuk-tepuk pipi pakai puff."
+    "zh": "",
+    "id": ""
    },
    "lines": "Kulit kering itu bukan kurang air, tapi nggak ada minyak yang ngunci. Ini oil cream: Jojoba plus tiga Hyaluronic Acid, ditambah Sodium DNA dan kolagen. Habis itu langsung tap foundation, hasilnya buatku kayak glass skin alami, lembap tapi nggak lengket."
   },
@@ -59,13 +65,14 @@
    "n": 4,
    "sec": 10,
    "talk": true,
+   "broll": false,
    "face": {
-    "zh": "素颜，皮肤暗沉干燥",
-    "id": "Muka polos, kulit kusam dan kering"
+    "zh": "素颜半侧面",
+    "id": "Bare face half profile"
    },
    "do": {
-    "zh": "说 薄涂 的时候涂抹产品。展示产品时 logo 正面朝向镜头。",
-    "id": "Pas bilang 'oles tipis', usap produknya. Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Kemarin kulitku kering dan kusam banget. Aku oles tipis, lima menit langsung nyerap semua. Lanjut foundation, langsung nempel rapi, nggak ada yang ngangkat. Sudah terdaftar BPOM, dibuat di Korea, cek sendiri di kemasannya."
   },
@@ -73,13 +80,14 @@
    "n": 5,
    "sec": 10,
    "talk": true,
+   "broll": false,
    "face": {
-    "zh": "化好妆的样子",
-    "id": "Sudah makeup lengkap"
+    "zh": "全妆水光肌",
+    "id": "Full makeup dewy"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。说 小黄车 的时候手指向左下角。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Pas bilang 'keranjang kuning', tunjuk ke arah kiri bawah."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Yang foundation-nya sering cakey dan ngelupas, jangan buru-buru ganti foundation, coba ini dulu. Di Korea harganya segini loh. Klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu!"
   }

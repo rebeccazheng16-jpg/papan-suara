@@ -2,18 +2,18 @@
  "id": "V0173",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "鎏金蛋白膜 Golden Mask",
+  "zh": "VEIRFOO 鎏金蛋白膜 Golden Mask",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "陈伟霆懂定价",
-  "id": "Kak Fuji beneran paham soal harga"
+  "zh": "大牌平替好物推荐",
+  "id": "Rekomendasi produk bagus harga miring"
  },
  "src": "TikTok @fujiiian",
  "cam": "user",
  "prep": {
-  "zh": "产品：VEIRFOO 鎏金蛋白膜（盖子盖好，logo 朝向镜头）。素颜，脸上无妆。",
-  "id": "Produk: VEIRFOO Golden Mask (tutupnya terpasang, logo menghadap kamera). Wajah bersih tanpa makeup."
+  "zh": "VEIRFOO 鎏金蛋白膜产品，保持瓶盖关闭，干净清爽的素颜。",
+  "id": "Produk VEIRFOO Golden Mask dengan tutup tertutup, wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -47,8 +47,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Teksturnya krim putih susu, aku oles tebal satu lapis, tunggu sampai kering, terus aku kelupas utuh dari pinggir wajah. Wajahku pas dipegang halus banget, dan keliatan lebih cerah dikit."
   },

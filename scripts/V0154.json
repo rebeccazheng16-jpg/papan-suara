@@ -2,18 +2,18 @@
  "id": "V0154",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "粉水光油霜 Pink Bling Bling Cream",
+  "zh": "VEIRFOO 粉水光油霜",
   "id": "VEIRFOO Pink Bling Bling Cream"
  },
  "hook": {
-  "zh": "女明星上镜有气血、化妆师早不用粉红腮红",
-  "id": "Artis di kamera kelihatan seger dan bening banget, tapi wajahnya nggak kelihatan pakai apa-apa?"
+  "zh": "女明星上镜气血感是怎么来的？",
+  "id": "Pernah sadar nggak, artis-artis di kamera kelihatan seger dan bening banget, tapi wajahnya nggak kelihatan pakai apa-apa?"
  },
  "src": "小红书 Meili蜜语美妆",
  "cam": "user",
  "prep": {
-  "zh": "产品（盖子盖好），一瓶普通的精华液（不是我们的产品）带滴管的，干净的脸没有化妆。",
-  "id": "Produk (tutupnya terpasang), satu botol serum biasa (bukan produk kita) dengan pipet, wajah bersih tanpa makeup."
+  "zh": "准备 VEIRFOO 粉水光油霜软管，保持素颜干净。",
+  "id": "Siapkan tube VEIRFOO Pink Bling Bling Cream, pastikan wajah polos."
  },
  "shots": [
   {
@@ -22,12 +22,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih"
+    "zh": "素颜干净",
+    "id": "Wajah polos"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。挤出一点产品到手指，然后轻拍到脸颊。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Peras sedikit produk ke jari, lalu tepuk-tepuk ke pipi."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Pernah sadar nggak, artis-artis di kamera kelihatan seger dan bening banget, tapi wajahnya nggak kelihatan pakai apa-apa?"
   },
@@ -36,10 +36,7 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih"
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -51,13 +48,10 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih"
-   },
+   "face": null,
    "do": {
-    "zh": "左脸滴精华，右脸挤粉水光，然后同时抹开。最后转脸约 15 度把画面右侧水光脸颊送到镜头前停 2 秒以上展示。",
-    "id": "Pipi kiri ditetesi serum, pipi kanan diperas Pink Bling Bling Cream, lalu ratakan bersamaan."
+    "zh": "左侧脸颊涂普通精华，右侧脸颊涂粉水光，对比两边质地。",
+    "id": "Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
    },
    "lines": "Lihat deh, pipi kiri ini aku tetesin serum biasa, lengket, sebentar aja udah kering. Yang kanan pakai ini, menurutku pipiku kayak ada rona seger dari dalam, bening dan glowing, kan?"
   },
@@ -66,13 +60,10 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。挤出一点产品到手指，然后轻拍到脸颊和额头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Peras sedikit produk ke jari, lalu tepuk-tepuk ke pipi dan dahi."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Yang aku pakai ini VEIRFOO Pink Bling Bling Cream, oil cream dari Korea. Keluarnya lotion cair warna pink muda, oles aja di pipi sama dahi, tepuk-tepuk pakai dua tangan."
   },
@@ -81,10 +72,7 @@
    "sec": 14,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "已涂抹产品",
-    "id": "Sudah pakai produk"
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -96,10 +84,7 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "已涂抹产品",
-    "id": "Sudah pakai produk"
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."

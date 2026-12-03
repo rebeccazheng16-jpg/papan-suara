@@ -2,18 +2,18 @@
  "id": "S0162",
  "brand": "SICENARI",
  "product": {
-  "zh": "SICENARI 超光子胶原炮面膜 Hydraglow Collagen Anti-Wrinkle Repair Moisturizing Facial Mask",
-  "id": "Sicenari Hydraglow Collagen Anti-Wrinkle Repair Moisturizing Facial Mask"
+  "zh": "SICENARI 超光子胶原炮面膜",
+  "id": "Sicenari Hydraglow Collagen Mask"
  },
  "hook": {
-  "zh": "揭膜亮脸，精华超多，免洗",
-  "id": "Masker dibuka, wajah langsung glowing, serumnya banyak, nggak usah dibilas"
+  "zh": "揭膜亮脸，敷完皮肤透亮有光泽",
+  "id": "Kulit langsung glowing setelah lepas masker"
  },
- "src": "TikTok @linalie6666 Lina",
+ "src": "@linalie6666",
  "cam": "user",
  "prep": {
-  "zh": "素颜，准备好面膜（未开封），如果可以，背景是明亮干净的浴室。",
-  "id": "Wajah tanpa makeup, siapkan masker (belum dibuka). Kalau bisa, pakai latar kamar mandi yang terang dan bersih."
+  "zh": "素颜，单片面膜装一包",
+  "id": "Wajah polos tanpa makeup, satu sachet masker"
  },
  "shots": [
   {
@@ -36,10 +36,13 @@
    "sec": 8,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah polos"
+   },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Sekarang aku buka, langsung tempel aja. Jangan lupa ada serumnya, wah, serumnya segini banyak, satu lembar isinya dua puluh lima ml."
   },
@@ -53,7 +56,7 @@
     "id": "Memakai masker"
    },
    "do": {
-    "zh": "揭下整片面膜。",
+    "zh": "撕掉面膜。",
     "id": "Kelupas maskernya."
    },
    "lines": "Tunggu lima menit. Udah lima menit, langsung dicopot, wah! Aku ngerasa wajahku glowing banget, bukan main-main."
@@ -63,7 +66,10 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah polos"
+   },
    "do": {
     "zh": "",
     "id": ""

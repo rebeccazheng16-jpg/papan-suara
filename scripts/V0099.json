@@ -2,31 +2,32 @@
  "id": "V0099",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 呼吸霜 Breathing Cream",
+  "zh": "呼吸霜 Breathing Cream",
   "id": "VEIRFOO Breathing Cream"
  },
  "hook": {
-  "zh": "半脸实测拯救粉底液",
-  "id": "Tes setengah wajah, foundation jadi bagus"
+  "zh": "粉底太干卡粉怎么办",
+  "id": "Penyelamat foundation"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO 呼吸霜、你自己的粉底液、粉扑。开始前，半边脸只涂普通粉底液，另半边脸涂混合了 VEIRFOO 的粉底液。",
-  "id": "VEIRFOO Breathing Cream, foundation kamu sendiri, sama puff. Sebelum mulai, setengah wajah pakai foundation biasa aja, setengah lagi pakai foundation yang udah dicampur VEIRFOO."
+  "zh": "VEIRFOO呼吸霜（带盖，正面朝向镜头），常用粉底液。半脸带妆测试，左脸普通粉底右脸呼吸霜加粉底。",
+  "id": "VEIRFOO Breathing Cream (tutup terpasang, logo menghadap depan), foundation biasa. Tes setengah wajah, sisi kiri foundation biasa dan sisi kanan campuran foundation dengan Breathing Cream."
  },
  "shots": [
   {
    "n": 1,
    "sec": 11,
    "talk": true,
+   "broll": false,
    "face": {
-    "zh": "半边脸涂普通粉底，另半边脸涂混合粉底",
-    "id": "Setengah wajah foundation biasa, setengah lagi foundation campuran"
+    "zh": "全脸带妆，左脸普通粉底右脸呼吸霜混合底妆。",
+    "id": "Wajah full makeup, sisi kiri foundation biasa dan sisi kanan campuran foundation."
    },
    "do": {
-    "zh": "一边脸已经涂了，另一边还没涂，这样能看出区别。",
-    "id": "Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Lihat sendiri seberapa penting penyelamat foundation ini. Dua sisi wajah aku pakai foundation yang sama. Sisi yang cuma foundation, sebentar aja udah cakey dan belang. Sisi satunya yang dicampur ini, buatku kelihatan lebih glowing dan halus."
   },
@@ -34,9 +35,13 @@
    "n": 2,
    "sec": 13,
    "talk": true,
-   "face": null,
+   "broll": false,
+   "face": {
+    "zh": "精致底妆带光泽。",
+    "id": "Base makeup tipis dan dewy."
+   },
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Penyelamat foundation ini, VEIRFOO Breathing Cream, bisa ngubah semua foundation kamu yang susah dipakai jadi foundation glowing. Kusam, nyangkut di garis halus, kering ngelupas, kelihatan abu-abu — semua masalah base makeup-ku berasa langsung beres. Teksturnya creamy, sekali dibaur langsung nyatu."
@@ -45,10 +50,14 @@
    "n": 3,
    "sec": 14,
    "talk": true,
-   "face": null,
+   "broll": false,
+   "face": {
+    "zh": "均匀精致底妆。",
+    "id": "Base makeup tipis dan merata."
+   },
    "do": {
-    "zh": "在手背上混合，然后涂到脸上。",
-    "id": "Campur di punggung tangan, lalu pakai ke muka."
+    "zh": "",
+    "id": ""
    },
    "lines": "Caranya gampang banget: foundation kamu satu pump, ini setengah pump, campur di punggung tangan, langsung pakai ke muka. Hasilnya sebagus ini. Cuma glow yang keluar dari dalam kulit yang bisa ngalahin cakey dan belang. Dicampur, dibaur, selesai — makeup nggak sampai sepuluh menit."
   },
@@ -56,9 +65,13 @@
    "n": 4,
    "sec": 11,
    "talk": true,
-   "face": null,
+   "broll": false,
+   "face": {
+    "zh": "精致底妆。",
+    "id": "Base makeup tahan lama."
+   },
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Cuacanya panas banget, paling takut siang-siang makeup udah berminyak dan luntur. Tapi pakai ini, kamu nggak perlu takut. Aku seharian syuting di luar, hampir tiga puluh derajat, sampai malam makeup-nya masih cantik banget."
@@ -67,9 +80,13 @@
    "n": 5,
    "sec": 13,
    "talk": true,
-   "face": null,
+   "broll": false,
+   "face": {
+    "zh": "精致带妆。",
+    "id": "Wajah full makeup."
+   },
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Jangan kira penyelamat foundation ini cuma gimmick. Di dalamnya beneran ada PDRN, bahan berharga dari ekstrak salmon — makeup sambil kulitku berasa terawat. Seminggu aku pakai, kulitku berasa lebih kencang. Keren banget, kan? Sekarang aku hampir tiap hari pakai ini."
@@ -78,10 +95,14 @@
    "n": 6,
    "sec": 14,
    "talk": true,
-   "face": null,
+   "broll": false,
+   "face": {
+    "zh": "分镜切换前带妆，中间切素颜，最后切回带妆。",
+    "id": "Wajah full makeup, lalu wajah bare face, lalu kembali full makeup."
+   },
    "do": {
-    "zh": "对比展示带妆和素颜的皮肤状态。展示产品时 标志 正面朝向镜头。",
-    "id": "Bandingin pas lagi makeup sama muka polos. Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Makeup-nya rapi banget, kulit tanpa makeup juga buatku kelihatan lebih muda dan kenyal. Ingat, beban makeup ke kulit itu numpuk sedikit demi sedikit. Jadi base makeup kita sendiri harus bisa rawat kulit. Klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu!"
   }

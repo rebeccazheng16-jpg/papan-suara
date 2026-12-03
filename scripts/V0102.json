@@ -6,21 +6,25 @@
   "id": "VEIRFOO Bubble Cleanser"
  },
  "hook": {
-  "zh": "十个韩女九个在用的泡泡膜",
-  "id": "Sepuluh cewek Korea, sembilan pakai ini"
+  "zh": "韩女都在用的泡泡膜",
+  "id": "Rahasia kulit mulus cewek Korea"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "素颜，脸上不要化妆。准备好 VEIRFOO Bubble Cleanser 产品，一个没有字的白色软管（S2用），一条湿的白毛巾（S3用），和一部手机（S5用）。",
-  "id": "Muka bersih tanpa makeup. Siapkan produk VEIRFOO Bubble Cleanser, satu tube putih polos tanpa tulisan (untuk S2), handuk putih basah (untuk S3), dan HP (untuk S5)."
+  "zh": "纯素颜，产品盖好盖子且正面朝向镜头。",
+  "id": "Bare face, produk dengan tutup rapat dan logo menghadap kamera."
  },
  "shots": [
   {
    "n": 1,
    "sec": 8,
    "talk": true,
-   "face": null,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Bare face"
+   },
    "do": {
     "zh": "",
     "id": ""
@@ -31,9 +35,10 @@
    "n": 2,
    "sec": 10,
    "talk": true,
+   "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini dibawain temenku yang sering bolak-balik Korea. Katanya di sana, sepuluh cewek Korea, sembilan pakai ini — VEIRFOO Bubble Cleanser. Sabun cuci muka biasa cuma bersihin permukaan, kotoran di pori-pori tetap nyangkut."
@@ -42,6 +47,7 @@
    "n": 3,
    "sec": 10,
    "talk": true,
+   "broll": false,
    "face": null,
    "do": {
     "zh": "",
@@ -53,12 +59,10 @@
    "n": 4,
    "sec": 12,
    "talk": true,
-   "face": {
-    "zh": "干净的素颜",
-    "id": "Muka bersih"
-   },
+   "broll": false,
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Bahan nomor satunya Bifida Ferment, posisinya di atas air, banyak serum high-end harga jutaan juga mengandalkan bahan ini. Lembut, kulit sensitif juga aman. Sudah terdaftar BPOM, dibuat di pabrik Korea, importirnya resmi, semua bisa kamu cek sendiri di kemasannya."
@@ -67,12 +71,10 @@
    "n": 5,
    "sec": 11,
    "talk": true,
-   "face": {
-    "zh": "干净的素颜",
-    "id": "Muka bersih"
-   },
+   "broll": false,
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Dulu aku sampai ke klinik di Korea, sekali treatment hampir 38 juta. Sekarang tiap minggu bisa facial sendiri di rumah. Klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu!"

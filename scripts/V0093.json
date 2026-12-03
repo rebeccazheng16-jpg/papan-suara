@@ -2,18 +2,18 @@
  "id": "V0093",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "水光霜 VEIRFOO PDRN Bling Bling Cream",
-  "id": "VEIRFOO PDRN Bling Bling Cream"
+  "zh": "水光霜 VEIRFOO Blingbling Cream",
+  "id": "VEIRFOO Blingbling Cream"
  },
  "hook": {
-  "zh": "平价贵妇护肤，解锁水光肌",
-  "id": "Rahasia kulit glowing ala klinik kecantikan, tapi harga terjangkau!"
+  "zh": "平价水光肌秘籍",
+  "id": "Emang cewek nggak boleh manjain diri sendiri?"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "素颜，产品（盖子盖好，标签朝前）",
-  "id": "Wajah bersih tanpa makeup. Siapkan produknya (tutupnya terpasang, label menghadap kamera)."
+  "zh": "备好 VEIRFOO 水光霜，盖子合上，正面朝向镜头。尽量在光线明亮的房间拍摄。",
+  "id": "Siapkan VEIRFOO Blingbling Cream, tutup terpasang dan logo menghadap kamera. Kalau bisa rekam di ruangan yang cukup cahaya."
  },
  "shots": [
   {
@@ -21,10 +21,7 @@
    "sec": 12,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -38,7 +35,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Terus belakangan ini kok di mana-mana pada bahas krim yang ini, sampai aku penasaran banget. Ternyata VEIRFOO, brand Korea yang udah masuk Indonesia, dan pas aku cek harganya, aku sanggup. Ya udah aku beli satu buat coba."
@@ -49,12 +46,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
+    "zh": "素颜，无底妆",
+    "id": "Bare-faced"
    },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "轻压面颊展现紧致感。",
+    "id": "Tekan pipi pas bilang kenyal."
    },
    "lines": "Teksturnya tuh ringan banget, dioles langsung meresap, nggak ada sisa putih, nggak lengket sama sekali. Yang bikin aku kaget, baru beberapa detik kulitku berasa udah basah berkilau, kayak habis facial."
   },
@@ -63,10 +60,7 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "带妆，底妆是水光肌",
-    "id": "Sudah pakai makeup, base makeup-nya glass skin"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -78,12 +72,9 @@
    "sec": 14,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "带妆，脸部高光",
-    "id": "Sudah pakai makeup, wajah sangat glowing"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Di Korea satu tube kayak gini harganya segini. Di sini? Coba kamu cek sendiri sekarang, beda jauh banget. Cewek yang tahu cara memanjakan diri, lebih gampang jadi versi terbaiknya. Keranjang kuningnya udah aku cariin buat kalian ya, mulai sayangi diri sendiri dari sekarang!"

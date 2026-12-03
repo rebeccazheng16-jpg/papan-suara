@@ -2,18 +2,18 @@
  "id": "V0036",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "素颜霜 Sodium DNA Firming Tone-Up Primer",
-  "id": "VEIRFOO Sodium DNA Tone-Up Primer"
+  "zh": "VEIRFOO 黄金素颜霜",
+  "id": "VEIRFOO Sodium DNA Firming Tone-Up Primer"
  },
  "hook": {
-  "zh": "伪素颜妆容，心机好气色",
-  "id": "Makeup no-makeup look, biar kelihatan fresh seharian"
+  "zh": "素颜霜让底妆自然清新",
+  "id": "Makeup fresh kayak habis mandi dengan complexion halus"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "素颜，产品（盖子盖好，标签朝前）。",
-  "id": "Wajah bersih tanpa makeup. Produknya (tutupnya terpasang, label menghadap kamera)."
+  "zh": "素颜霜（瓶盖朝前，标签面向镜头），素颜状态。",
+  "id": "VEIRFOO Sodium DNA Firming Tone-Up Primer, muka bare face."
  },
  "shots": [
   {
@@ -21,10 +21,7 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
     "zh": "",
     "id": ""
@@ -36,12 +33,9 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，标志正面面向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "...makanya kalau ada complexion yang bikin kulit kelihatan halus dan natural, aku pasti langsung cek out. Ini aku lagi pakai VEIRFOO Sodium DNA Tone-Up Primer ini..."
@@ -51,12 +45,9 @@
    "sec": 12,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "全脸已涂抹产品",
-    "id": "Seluruh wajah sudah pakai produk"
-   },
+   "face": null,
    "do": {
-    "zh": "一侧脸已涂抹产品，另一侧未涂抹，以便对比。",
+    "zh": "脸的一侧已经用过了，另一侧还没用，这样对比才明显。",
     "id": "Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
    },
    "lines": "...nih, lihat bedanya. Pori-pori jadi kelihatan lebih blur, tapi hasilnya tuh tetap natural dan enggak kerasa berat di muka. Yang aku suka lagi nih, finish-nya tuh kayak airbrushed, glowy tapi tetap nyatu ke kulit."
@@ -66,12 +57,9 @@
    "sec": 12,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "全脸已涂抹产品",
-    "id": "Seluruh wajah sudah pakai produk"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品，标志正面面向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Jadi kelihatan itu smooth, fresh, dan enggak cakey. Emang ya kalau complexion-nya udah bagus tuh bawaannya jadi pede, terus kelihatan segar gitu sepanjang hari. Jadi kalau kalian sering nanya kenapa makeup aku selalu kelihatan fresh！"
