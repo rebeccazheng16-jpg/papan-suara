@@ -1,0 +1,70 @@
+{
+ "id": "V0314",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "水光霜 (VEIRFOO PDRN 霜)",
+  "id": "VEIRFOO krim PDRN"
+ },
+ "hook": {
+  "zh": "小黄车价格太离谱",
+  "id": "harga di keranjang kuning ambyar banget"
+ },
+ "src": "TikTok @vviww_",
+ "cam": "user",
+ "prep": {
+  "zh": "银管PDRN霜带透明盖，保持盖好未开封。",
+  "id": "Krim PDRN VEIRFOO dengan tutup transparan tertutup rapat."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 10,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Parah sih, kalau aku nggak cek keranjang kuning aku nih, aku nggak bakalan tahu kalau ternyata krim PDRN dari VEIRFOO hari ini harganya ambyar banget di keranjang kuning aku, guys."
+  },
+  {
+   "n": 2,
+   "sec": 11,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Asli nih, di Korea harganya segini loh, harga normalnya memang nggak murah. Tapi kalau kalian checkout-nya sekarang ya, kalian bisa dapat harga yang jauh lebih rendah. Asli, rendah banget sampai nggak masuk akal."
+  },
+  {
+   "n": 3,
+   "sec": 6,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Makanya nih guys, buat kalian mending kalian checkout hari ini aja, karena promo spesialnya bener-bener se-ambyar itu."
+  },
+  {
+   "n": 4,
+   "sec": 12,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Aku takutnya ya, kalau kalian nggak checkout, dia itu balik ke harga normal, guys. Jadi sebelum balik ke harga normal, kalian harus udah checkout. Jadi buruan deh cek keranjang kuning aku sekarang juga, dan langsung di-checkout aja."
+  }
+ ],
+ "na": false,
+ "source": "h3"
+}

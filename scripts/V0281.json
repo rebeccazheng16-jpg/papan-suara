@@ -2,18 +2,18 @@
  "id": "V0281",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 水光霜",
+  "zh": "VEIRFOO 水光霜新版",
   "id": "VEIRFOO Bling Bling Cream"
  },
  "hook": {
-  "zh": "大牌水光霜限时大降价",
-  "id": "Bling Bling Cream dari VEIRFOO lagi ambyar banget"
+  "zh": "水光霜疯狂降价，怕恢复原价赶快下单",
+  "id": "Bling Bling Cream lagi ambyar banget, buruan checkout"
  },
  "src": "TikTok @vviww_",
  "cam": "user",
  "prep": {
-  "zh": "准备 VEIRFOO PDRN 水光霜银管透明盖，保持产品带盖且正面朝向镜头。",
-  "id": "Siapkan tube VEIRFOO Bling Bling Cream dengan tutup transparan, pastikan bagian depan menghadap kamera."
+  "zh": "准备两支 VEIRFOO 水光霜，盖子盖好，正面朝上放在毛毯上。",
+  "id": "Siapkan dua tube VEIRFOO Bling Bling Cream dengan tutup terpasang di atas karpet."
  },
  "shots": [
   {
@@ -23,7 +23,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时商标正对着镜头",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Parah sih, kalau aku nggak cek keranjang kuning aku hari ini, aku nggak bakal tahu Bling Bling Cream dari VEIRFOO ini lagi ambyar banget, Guys. Asli."
@@ -35,44 +35,20 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时商标正对着镜头",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
-   },
-   "lines": "Awalnya aku lihat beauty influencer yang rekomen, asli dari Korea, buat ngelembapin sekaligus ngerawat kulit. Harga normalnya lumayan, aku sayang belinya."
-  },
-  {
-   "n": 3,
-   "sec": 8,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Teksturnya ringan, sekali oles langsung meresap. Ada PDRN, alpha arbutin sama kolagen. Aku pakai tiap pagi sebelum makeup, aku ngerasa kulitku lebih lembap dan glowing."
-  },
-  {
-   "n": 4,
-   "sec": 7,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时商标正对着镜头",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Aku takutnya promo ini cuma hari ini, besok udah balik ke harga normal. Jadi mending kalian checkout sekarang aja, Guys."
   },
   {
-   "n": 5,
+   "n": 3,
    "sec": 5,
    "talk": true,
    "broll": false,
    "face": null,
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Buruan cek keranjang kuning aku sekarang juga, sebelum balik ke harga normal, langsung checkout aja!"
   }

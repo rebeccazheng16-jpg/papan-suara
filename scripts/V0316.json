@@ -1,0 +1,112 @@
+{
+ "id": "V0316",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "VEIRFOO兰花蛋白膜",
+  "id": "VEIRFOO Pink Orchid Mask"
+ },
+ "hook": {
+  "zh": "粉膜变透明直接整片撕下来",
+  "id": "Masker pink transparan langsung peel off"
+ },
+ "src": "@juwitatya",
+ "cam": "user",
+ "prep": {
+  "zh": "素颜，准备好 VEIRFOO 兰花蛋白膜，把盖子盖好，正面标志对着镜头，尽量在光线亮、背景干净的地方拍。",
+  "id": "Wajah polos, siapkan VEIRFOO Pink Orchid Mask (tutup rapat, logo depan menghadap kamera), kalau bisa di tempat terang dan rapi."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 11,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "脸上敷着干透的粉色半透明亮膜",
+    "id": "Wajah sudah pakai masker pink setengah transparan yang kering"
+   },
+   "do": {
+    "zh": "展示产品时，正面标志要对着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Kalau maskernya udah transparan kayak gini, tandanya udah harus di-peel off ya. Jadi ini tuh peel off mask, bukan sembarang peel off mask ya, karena aku ngerasa wajahku beneran jadi lebih glowing dan cerahan."
+  },
+  {
+   "n": 2,
+   "sec": 15,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah polos"
+   },
+   "do": {
+    "zh": "展示产品时，正面标志要对着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Kandungannya ada pe-de-er-en, kolagen, sama minyak cempaka putih yang udah nggak asing lagi buat kita. Jadi setelah aku pakai, wajahku nggak cuma kelihatan lebih cerah, tapi aku juga ngerasa nggak gampang berminyak lagi, komedo di hidungku kelihatan berkurang, dan kulitku berasa lebih kencang."
+  },
+  {
+   "n": 3,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "脸上敷着湿润亮泽的玫瑰粉色面膜层",
+    "id": "Wajah dilapisi masker pink basah dan glowing"
+   },
+   "do": {
+    "zh": "展示产品时，正面标志要对着镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Ini masker protein dari VEIRFOO ya, mereka ada beberapa varian, kalau aku pakai yang pink orchid, fokusnya buat kontrol minyak dan komedo."
+  },
+  {
+   "n": 4,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "脸上敷着干透的粉色半透明亮膜",
+    "id": "Wajah sudah pakai masker pink setengah transparan yang kering"
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Kalau maskernya udah transparan kayak gini, tandanya udah harus di-peel off ya."
+  },
+  {
+   "n": 5,
+   "sec": 4,
+   "talk": false,
+   "broll": false,
+   "face": {
+    "zh": "脸上敷着干透的粉色半透明亮膜，随后撕完变回干净水光素颜",
+    "id": "Wajah pakai masker kering, lalu setelah dikelupas jadi wajah bersih glowing"
+   },
+   "do": {
+    "zh": "从耳侧外缘捏住面膜整片撕下来。",
+    "id": "Kelupas maskernya."
+   },
+   "lines": ""
+  },
+  {
+   "n": 6,
+   "sec": 9,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "撕完面膜后干净清爽的微水光素颜",
+    "id": "Wajah bersih dan segar setelah masker dikelupas"
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Dan ini dia hasilnya, wajahku berasa segar nggak berminyak, glowing, cerahan, terus kerasa kencang banget. Buat kalian yang mau cobain, klik keranjang kuning di kiri bawah ya!"
+  }
+ ],
+ "na": false,
+ "source": "h3"
+}

@@ -1,6 +1,40 @@
 {
  "scripts": [
   {
+   "id": "V0316",
+   "brand": "VEIRFOO",
+   "product": {
+    "zh": "VEIRFOO兰花蛋白膜",
+    "id": "VEIRFOO Pink Orchid Mask"
+   },
+   "hook": {
+    "zh": "粉膜变透明直接整片撕下来",
+    "id": "Masker pink transparan langsung peel off"
+   },
+   "src": "@juwitatya",
+   "shots": 6,
+   "sec": 51,
+   "na": false,
+   "source": "h3"
+  },
+  {
+   "id": "V0314",
+   "brand": "VEIRFOO",
+   "product": {
+    "zh": "水光霜 (VEIRFOO PDRN 霜)",
+    "id": "VEIRFOO krim PDRN"
+   },
+   "hook": {
+    "zh": "小黄车价格太离谱",
+    "id": "harga di keranjang kuning ambyar banget"
+   },
+   "src": "TikTok @vviww_",
+   "shots": 4,
+   "sec": 39,
+   "na": false,
+   "source": "h3"
+  },
+  {
    "id": "V0296",
    "brand": "VEIRFOO",
    "product": {
@@ -72,16 +106,16 @@
    "id": "V0292",
    "brand": "VEIRFOO",
    "product": {
-    "zh": "VEIRFOO 鎏金蛋白膜",
+    "zh": "VEIRFOO 鎏金蛋白膜 Golden Mask",
     "id": "VEIRFOO Golden Mask"
    },
    "hook": {
-    "zh": "小黄车崩价怕回原价快下单",
-    "id": "Golden Mask lagi ambyar banget"
+    "zh": "疯狂安利限时超级好价",
+    "id": "parah banget promo Golden Mask VEIRFOO"
    },
    "src": "TikTok @vviww_",
-   "shots": 5,
-   "sec": 35,
+   "shots": 3,
+   "sec": 20,
    "na": true,
    "source": "h3"
   },
@@ -178,12 +212,12 @@
     "id": "VEIRFOO Golden Mask"
    },
    "hook": {
-    "zh": "限时大降价，快囤货",
-    "id": "Golden Mask VEIRFOO lagi ambyar banget"
+    "zh": "闪购大降价快抢",
+    "id": "Masker VEIRFOO lagi ambyar"
    },
-   "src": "TikTok @nainem13",
-   "shots": 4,
-   "sec": 32,
+   "src": "TikTok @nainem13 / @vviww_",
+   "shots": 3,
+   "sec": 23,
    "na": true,
    "source": "h3"
   },
@@ -242,16 +276,16 @@
    "id": "V0282",
    "brand": "VEIRFOO",
    "product": {
-    "zh": "VEIRFOO 水光胶原蛋白膜",
-    "id": "VEIRFOO Collagen Mask"
+    "zh": "VEIRFOO水光胶原蛋白膜",
+    "id": "VEIRFOO PDRN Collagen Mask"
    },
    "hook": {
-    "zh": "惊叹 VEIRFOO 胶原蛋白膜正在大降价",
-    "id": "Kaget banget Collagen Mask VEIRFOO lagi ambyar"
+    "zh": "疯狂抢购好物，手慢无",
+    "id": "Collagen Mask dari VEIRFOO lagi ambyar banget"
    },
    "src": "TikTok @vviww_",
-   "shots": 5,
-   "sec": 35,
+   "shots": 3,
+   "sec": 20,
    "na": true,
    "source": "h3"
   },
@@ -259,16 +293,16 @@
    "id": "V0281",
    "brand": "VEIRFOO",
    "product": {
-    "zh": "VEIRFOO 水光霜",
+    "zh": "VEIRFOO 水光霜新版",
     "id": "VEIRFOO Bling Bling Cream"
    },
    "hook": {
-    "zh": "大牌水光霜限时大降价",
-    "id": "Bling Bling Cream dari VEIRFOO lagi ambyar banget"
+    "zh": "水光霜疯狂降价，怕恢复原价赶快下单",
+    "id": "Bling Bling Cream lagi ambyar banget, buruan checkout"
    },
    "src": "TikTok @vviww_",
-   "shots": 5,
-   "sec": 35,
+   "shots": 3,
+   "sec": 20,
    "na": true,
    "source": "h3"
   },
@@ -280,12 +314,12 @@
     "id": "VEIRFOO Collagen Mask"
    },
    "hook": {
-    "zh": "限时大降价快抢",
-    "id": "Keranjang kuning VEIRFOO lagi ambyar banget"
+    "zh": "发现 VEIRFOO 胶原蛋白膜正在大降价，提醒大家抓紧抢购",
+    "id": "Masker oles VEIRFOO lagi ambyar banget"
    },
    "src": "TikTok @vviww_",
-   "shots": 5,
-   "sec": 33,
+   "shots": 3,
+   "sec": 20,
    "na": true,
    "source": "h3"
   },
@@ -344,16 +378,16 @@
    "id": "V0276",
    "brand": "VEIRFOO",
    "product": {
-    "zh": "水光胶原蛋白膜 VEIRFOO PDRN Hydraglow Collagen Mask",
-    "id": "VEIRFOO PDRN Collagen Mask"
+    "zh": "VEIRFOO 水光胶原蛋白膜",
+    "id": "VEIRFOO Hydraglow Collagen Mask"
    },
    "hook": {
-    "zh": "水光面膜崩价抢购",
-    "id": "Collagen Mask VEIRFOO lagi ambyar"
+    "zh": "囤货面膜超划算，快去抢购",
+    "id": "Masker VEIRFOO lagi ambyar banget, buruan checkout!"
    },
    "src": "TikTok @vviww_",
-   "shots": 4,
-   "sec": 31,
+   "shots": 3,
+   "sec": 23,
    "na": true,
    "source": "h3"
   },

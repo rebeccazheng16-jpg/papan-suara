@@ -6,14 +6,14 @@
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "限时大降价，快囤货",
-  "id": "Golden Mask VEIRFOO lagi ambyar banget"
+  "zh": "闪购大降价快抢",
+  "id": "Masker VEIRFOO lagi ambyar"
  },
- "src": "TikTok @nainem13",
+ "src": "TikTok @nainem13 / @vviww_",
  "cam": "user",
  "prep": {
-  "zh": "产品带盖，标志正面朝着镜头。尽量在暖光下拍摄。",
-  "id": "Produk dengan tutup, logo bagian depan menghadap kamera. Kalau bisa di ruangan dengan cahaya hangat."
+  "zh": "金管蛋白膜，带金盖，正面朝向镜头。如果可以，在暖光下拍摄。",
+  "id": "Empat tube Golden Mask VEIRFOO dengan tutup emas, logo menghadap kamera. Kalau bisa, rekam di bawah lampu hangat."
  },
  "shots": [
   {
@@ -23,7 +23,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时标志正面朝着镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Beb, parah sih! Kalau aku nggak cek keranjang kuning aku hari ini, aku nggak bakal tahu Golden Mask dari VEIRFOO ini lagi ambyar banget. Asli!"
@@ -35,31 +35,19 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时标志正面朝着镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Makanya aku langsung stok beberapa tube sekaligus. Ini masker oles PDRN asli Korea, harga normalnya lumayan, biasanya aku sayang belinya."
   },
   {
    "n": 3,
-   "sec": 9,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时标志正面朝着镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
-   },
-   "lines": "Lihat, teksturnya creamy, ada kilau keemasan tipis. Aku oles juga ke leher dan tangan, tunggu kering terus kelupas satu lembar utuh. Aku ngerasa kulitku lebih halus dan kenyal."
-  },
-  {
-   "n": 4,
    "sec": 8,
    "talk": true,
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时标志正面朝着镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Tapi harga tiap akun beda-beda ya Beb, aku takut besok udah balik ke harga normal. Buruan klik keranjang kuning di bawah, langsung checkout aja!"

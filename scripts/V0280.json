@@ -6,14 +6,14 @@
   "id": "VEIRFOO Collagen Mask"
  },
  "hook": {
-  "zh": "限时大降价快抢",
-  "id": "Keranjang kuning VEIRFOO lagi ambyar banget"
+  "zh": "发现 VEIRFOO 胶原蛋白膜正在大降价，提醒大家抓紧抢购",
+  "id": "Masker oles VEIRFOO lagi ambyar banget"
  },
  "src": "TikTok @vviww_",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO水光胶原蛋白膜带盖产品，干净白色桌面。如果可以，保持桌面整洁明亮。",
-  "id": "Produk VEIRFOO Collagen Mask dengan tutup, meja putih bersih. Kalau bisa, cahaya ruangan terang."
+  "zh": "产品 VEIRFOO 水光胶原蛋白膜，保持带盖状态，标签正对镜头。尽量在光线明亮的白色桌面拍摄。",
+  "id": "Produk VEIRFOO Collagen Mask dengan tutup terpasang dan label menghadap ke depan. Kalau bisa, rekam di atas meja putih yang terang."
  },
  "shots": [
   {
@@ -42,30 +42,6 @@
   },
   {
    "n": 3,
-   "sec": 6,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Teksturnya lembut banget kayak yogurt. Aku oles ke lengan, gampang banget ratanya, aku ngerasa lenganku langsung lembap dan glowing."
-  },
-  {
-   "n": 4,
-   "sec": 7,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时商标正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
-   },
-   "lines": "Harga normalnya lumayan, aku biasanya sayang belinya. Tapi hari ini promonya beneran seambyar itu, aku takut besok udah balik ke harga normal."
-  },
-  {
-   "n": 5,
    "sec": 5,
    "talk": true,
    "broll": false,
