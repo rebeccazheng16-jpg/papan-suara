@@ -2,18 +2,18 @@
  "id": "V0288",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 鎏金蛋白膜",
+  "zh": "VEIRFOO鎏金蛋白膜",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "面膜全网崩价快抢",
-  "id": "Masker VEIRFOO diskon ambyar"
+  "zh": "小黄车崩价，怕回原价快下单",
+  "id": "Golden mask harganya diskon parah, takut balik normal jadi cepet checkout"
  },
  "src": "TikTok @vviww_",
  "cam": "user",
  "prep": {
-  "zh": "一整盒带盖正装 VEIRFOO 鎏金蛋白膜，瓶盖朝上排好；无妆素手。",
-  "id": "Satu kotak penuh produk VEIRFOO Golden Mask tutupnya di atas; tangan bersih tanpa makeup."
+  "zh": "准备好竖直插满管子的小纸盒和产品，标签正对镜头。",
+  "id": "Sediakan dus kecil berisi penuh tube produk dengan logo menghadap ke kamera."
  },
  "shots": [
   {
@@ -30,30 +30,6 @@
   },
   {
    "n": 2,
-   "sec": 7,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
-   },
-   "lines": "Ini masker oles PDRN asli Korea, PDRN-nya dari ekstrak salmon. Gentle banget, aku pakai nggak ngerasa perih atau ketarik sama sekali."
-  },
-  {
-   "n": 3,
-   "sec": 8,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "顺着手臂边缘整片揭下面膜。",
-    "id": "Kelupas maskernya."
-   },
-   "lines": "Oles tipis, tunggu kering jadi lapisan bening, terus kelupas satu lembar utuh, satisfying banget. Habis dilepas, aku ngerasa kulitku lebih kenyal, cerah dan glowing."
-  },
-  {
-   "n": 4,
    "sec": 8,
    "talk": true,
    "broll": false,

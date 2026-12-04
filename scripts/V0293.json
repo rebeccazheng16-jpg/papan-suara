@@ -6,14 +6,14 @@
   "id": "VEIRFOO Pink Bling Bling Cream"
  },
  "hook": {
-  "zh": "空调房皮肤干燥起皮，好用便宜快冲",
-  "id": "Kulit kering karena AC, buruan cek out promo ini"
+  "zh": "空调房皮肤干裂，限时大促赶紧抢",
+  "id": "Kulit kering karena AC dan diskon kilat keranjang kuning"
  },
  "src": "TikTok @vviww_",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO粉钻水光油霜产品。如果可以，背景保持整洁，光线明亮。",
-  "id": "Produk VEIRFOO Pink Bling Bling Cream dengan tutup terpasang dan logo menghadap ke depan. Kalau bisa, gunakan latar belakang yang rapi dan pencahayaan yang terang."
+  "zh": "准备两支 VEIRFOO 粉色水光油霜，确保盖子盖好、正面朝向镜头。背景光线明亮柔和即可。",
+  "id": "Siapkan dua tube VEIRFOO Pink Bling Bling Cream dengan tutup rapat menghadap kamera. Kalau bisa, pilih latar belakang dengan cahaya hangat."
  },
  "shots": [
   {
@@ -23,55 +23,19 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时商标正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Guys, kalau tiap hari kena AC, kulit kering, kusam, garis halus banyak, dengerin ini. Pink Bling Bling Cream VEIRFOO di keranjang kuning aku hari ini lagi ambyar banget!"
   },
   {
    "n": 2,
-   "sec": 8,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时商标正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
-   },
-   "lines": "Ini oil cream Korea yang lagi viral. Pagi buat base makeup, malam buat skincare, satu tube dua fungsi. Aku nggak perlu numpuk skincare lagi."
-  },
-  {
-   "n": 3,
-   "sec": 8,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Ada PDRN, kolagen sama niacinamide. Lotion pink, sekali usap langsung meresap, nggak lengket. Sisanya aku oles ke lengan, aku ngerasa lembap dan glowing."
-  },
-  {
-   "n": 4,
-   "sec": 7,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时商标正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
-   },
-   "lines": "Harga normalnya lumayan, jarang banget dapet promo kayak gini. Aku takutnya kalau nggak checkout sekarang, besok udah balik ke harga normal."
-  },
-  {
-   "n": 5,
    "sec": 6,
    "talk": true,
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时商标正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Klik keranjang kuning di kiri bawah sekarang juga, sebelum balik ke harga normal, langsung checkout aja!"

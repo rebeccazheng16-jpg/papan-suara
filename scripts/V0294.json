@@ -2,18 +2,18 @@
  "id": "V0294",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 鎏金蛋白膜",
-  "id": "VEIRFOO Golden Mask"
+  "zh": "VEIRFOO 鎏金蛋白膜 Golden Mask",
+  "id": "Golden Mask VEIRFOO"
  },
  "hook": {
-  "zh": "空调房皮肤干荒，大牌平替蛋白膜疯狂掉价",
-  "id": "Kulit kering karena AC, Golden Mask VEIRFOO lagi ambyar"
+  "zh": "空调房皮肤干燥起皮，好用大牌疯狂降价",
+  "id": "Kulit kering karena AC dan harga diskon parah"
  },
  "src": "TikTok @vviww_",
  "cam": "user",
  "prep": {
-  "zh": "产品带盖，正面朝向镜头，素手出镜。背景如果可以的话，用色彩丰富且好看的装饰。",
-  "id": "Produk dengan tutup, logo bagian depan menghadap kamera, tangan polos tanpa baju lengan panjang. Kalau bisa background pakai dekorasi warna-warni yang estetik."
+  "zh": "准备两支 VEIRFOO 鎏金蛋白膜，保持瓶盖紧闭。台面保持干净。",
+  "id": "Siapkan dua tube Golden Mask VEIRFOO dengan tutup rapat, latar belakang meja gelap rapi."
  },
  "shots": [
   {
@@ -30,42 +30,6 @@
   },
   {
    "n": 2,
-   "sec": 8,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时商标正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
-   },
-   "lines": "Ini masker oles Korea yang lagi viral. Cuci muka, oles tipis, tunggu kering, kelupas, beres! Aku nggak perlu numpuk toner, serum sama krim lagi."
-  },
-  {
-   "n": 3,
-   "sec": 9,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Bifida, bahan andalan serum mewah dari merek-merek besar ini, ada di urutan pertama, plus PDRN dari ekstrak salmon. Sisanya aku oles ke lengan, aku ngerasa langsung lembap dan glowing."
-  },
-  {
-   "n": 4,
-   "sec": 7,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时商标正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
-   },
-   "lines": "Harga normalnya lumayan, jarang banget dapet promo kayak gini. Aku takutnya kalau nggak checkout sekarang, besok udah balik ke harga normal."
-  },
-  {
-   "n": 5,
    "sec": 6,
    "talk": true,
    "broll": false,

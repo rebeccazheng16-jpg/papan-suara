@@ -2,18 +2,18 @@
  "id": "V0290",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO鎏金蛋白膜",
+  "zh": "VEIRFOO 鎏金蛋白膜",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "小黄车崩价怕回原价快下单",
-  "id": "Keranjang kuning ambyar, buruan checkout sebelum balik ke harga normal"
+  "zh": "限时降价快抢",
+  "id": "Cek keranjang kuning sekarang"
  },
- "src": "TikTok @vviww_ 7714003369689451783",
+ "src": "TikTok @vviww_",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO鎏金蛋白膜产品，双手及手臂洁净。",
-  "id": "Produk VEIRFOO Golden Mask, tangan dan lengan bersih."
+  "zh": "产品带盖，正面朝向镜头。",
+  "id": "Produk dengan tutup terpasang, logo menghadap ke depan."
  },
  "shots": [
   {
@@ -42,37 +42,13 @@
   },
   {
    "n": 3,
-   "sec": 8,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Teksturnya creamy, ada kilau keemasan tipis. Aku oles tipis ke lengan, tunggu kering terus kelupas satu lembar utuh, aku ngerasa lenganku halus dan glowing."
-  },
-  {
-   "n": 4,
-   "sec": 7,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Harga normalnya lumayan, aku biasanya sayang belinya. Tapi hari ini promonya beneran seambyar itu, aku takut besok udah balik ke harga normal."
-  },
-  {
-   "n": 5,
    "sec": 5,
    "talk": true,
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Jadi sebelum balik ke harga normal, buruan cek keranjang kuning bawah dan langsung checkout aja!"
   }

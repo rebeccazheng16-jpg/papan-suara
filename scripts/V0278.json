@@ -2,18 +2,18 @@
  "id": "V0278",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 胶原蛋白膜 (Collagen Mask)",
+  "zh": "VEIRFOO胶原蛋白膜",
   "id": "VEIRFOO Collagen Mask"
  },
  "hook": {
-  "zh": "VEIRFOO 胶原蛋白膜大降价疯狂囤货",
-  "id": "Collagen Mask VEIRFOO di keranjang kuning promonya ambyar sampai borong satu kotak"
+  "zh": "胶原蛋白膜限时大促，快去抢购",
+  "id": "Collagen Mask VEIRFOO promonya ambyar banget"
  },
  "src": "TikTok @vviww_",
  "cam": "user",
  "prep": {
-  "zh": "准备好 VEIRFOO 胶原蛋白膜软管产品，保持带盖正面向前。如果可以，可在柔和自然光和深灰色地毯背景下拍摄。",
-  "id": "Siapkan produk VEIRFOO Collagen Mask dalam kondisi tertutup dengan bagian depan menghadap kamera. Kalau bisa, gunakan latar belakang karpet abu-abu tua dengan pencahayaan alami yang lembut."
+  "zh": "准备好VEIRFOO胶原蛋白膜产品，盖子盖好，正面朝向镜头。",
+  "id": "Siapkan produk VEIRFOO Collagen Mask dengan tutup terpasang dan logo menghadap ke depan."
  },
  "shots": [
   {
@@ -23,43 +23,19 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时商标朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Guys, aku kaget banget! Collagen Mask VEIRFOO di keranjang kuning aku hari ini promonya ambyar banget, sampai aku borong satu kotak penuh."
   },
   {
    "n": 2,
-   "sec": 7,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时商标朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
-   },
-   "lines": "Ini masker oles PDRN asli Korea, PDRN-nya dari ekstrak salmon. Gentle banget, aku pakai nggak ngerasa perih atau ketarik sama sekali."
-  },
-  {
-   "n": 3,
    "sec": 8,
    "talk": true,
    "broll": false,
    "face": null,
    "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Oles tipis, tunggu empat puluh menit sampai jadi bening, terus dilepas satu lapisan. Habis dilepas, aku ngerasa kulitku lebih kenyal, cerah dan glowing."
-  },
-  {
-   "n": 4,
-   "sec": 8,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时商标朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Harga normalnya lumayan, tapi hari ini beneran seambyar itu. Takutnya besok udah balik normal, jadi buruan cek keranjang kuning aku dan langsung checkout aja!"

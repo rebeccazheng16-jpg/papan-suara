@@ -2,18 +2,18 @@
  "id": "V0289",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 水光油霜",
+  "zh": "VEIRFOO 粉紫镭射管水光油霜",
   "id": "VEIRFOO Pink Bling Bling Cream"
  },
  "hook": {
-  "zh": "粉紫镭射管小黄车崩价快抢",
-  "id": "Pink Bling Bling Cream dari VEIRFOO hari ini lagi ambyar banget"
+  "zh": "小黄车崩价，快去抢购",
+  "id": "Peringatan flash sale, buruan checkout"
  },
- "src": "TikTok @vviww_ 7714003369689451783",
+ "src": "TikTok @vviww_",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO 粉紫镭射管水光油霜，保持桌面干净。如果可以，光线要明亮柔和。",
-  "id": "Produk VEIRFOO Pink Bling Bling Cream. Kalau bisa, pencahayaan meja kerja terang dan rapi."
+  "zh": "准备 VEIRFOO 粉紫镭射管水光油霜产品，瓶盖拧紧，正面朝向镜头。如果可以，在明亮干净的白色梳妆台前拍摄。",
+  "id": "Siapkan produk VEIRFOO Pink Bling Bling Cream dengan tutup terpasang dan logo menghadap ke depan. Kalau bisa, rekam di atas meja rias putih yang terang dan bersih."
  },
  "shots": [
   {
@@ -42,37 +42,13 @@
   },
   {
    "n": 3,
-   "sec": 7,
+   "sec": 5,
    "talk": true,
    "broll": false,
    "face": null,
    "do": {
     "zh": "",
     "id": ""
-   },
-   "lines": "Teksturnya lotion pink yang ringan banget. Aku oles ke lengan, sekali usap langsung meresap, aku ngerasa lenganku lembap dan glowing."
-  },
-  {
-   "n": 4,
-   "sec": 7,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时商标正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
-   },
-   "lines": "Harga normalnya lumayan, aku biasanya sayang belinya. Tapi hari ini promonya beneran seambyar itu, aku takut besok udah balik ke harga normal."
-  },
-  {
-   "n": 5,
-   "sec": 5,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时商标正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Jadi sebelum balik ke harga normal, buruan cek keranjang kuning bawah dan langsung checkout aja!"
   }

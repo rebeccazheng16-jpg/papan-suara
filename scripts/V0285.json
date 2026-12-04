@@ -6,14 +6,14 @@
   "id": "VEIRFOO Pink Bling Bling Cream"
  },
  "hook": {
-  "zh": "囤货崩价好物分享",
+  "zh": "惊现大降价，不买就亏了",
   "id": "Beb, parah sih! Kalau aku nggak cek keranjang kuning aku hari ini..."
  },
- "src": "TikTok @nainem13",
+ "src": "TikTok @vviww_",
  "cam": "user",
  "prep": {
-  "zh": "准备好四支 VEIRFOO 粉紫镭射管水光油霜产品，保持瓶盖完整。",
-  "id": "Empat tube VEIRFOO Pink Bling Bling Cream."
+  "zh": "准备好VEIRFOO粉紫镭射管水光油霜，盖子盖好，正面朝向镜头。",
+  "id": "Siapkan beberapa tube VEIRFOO Pink Bling Bling Cream dengan tutup rapat, logo menghadap kamera."
  },
  "shots": [
   {
@@ -23,7 +23,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Beb, parah sih! Kalau aku nggak cek keranjang kuning aku hari ini, aku nggak bakal tahu Pink Bling Bling Cream dari VEIRFOO ini lagi ambyar banget. Asli!"
@@ -35,31 +35,19 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Makanya aku langsung stok beberapa tube sekaligus. Ini oil cream PDRN asli Korea, harga normalnya lumayan, biasanya aku sayang belinya."
   },
   {
    "n": 3,
-   "sec": 10,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Lihat, lotion pink yang ringan banget, sekali usap langsung meresap. Walaupun oil cream, nggak lengket sama sekali. Sisanya aku oles ke leher dan tangan, aku ngerasa kulitku lembap dan glowing."
-  },
-  {
-   "n": 4,
    "sec": 8,
    "talk": true,
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Tapi harga tiap akun beda-beda ya Beb, aku takut besok udah balik ke harga normal. Buruan klik keranjang kuning di bawah, langsung checkout aja!"

@@ -6,14 +6,14 @@
   "id": "VEIRFOO Collagen Mask"
  },
  "hook": {
-  "zh": "天天空调脸干起皮，大牌胶原蛋白膜闪购骨折价",
-  "id": "Kulit kering karena AC dan collagen mask VEIRFOO lagi diskon parah"
+  "zh": "空调房皮肤干燥起皮、好价赶紧冲",
+  "id": "Kulit kering karena AC, buruan cekout sebelum harga normal!"
  },
  "src": "TikTok @vviww_",
  "cam": "user",
  "prep": {
-  "zh": "准备 VEIRFOO 胶原蛋白膜，盖子朝上摆在镜头前。尽量在光线明亮安静的房间拍摄。",
-  "id": "Siapkan produk VEIRFOO Collagen Mask, tutup produk menghadap ke kamera. Kalau bisa, rekam di ruangan yang terang dan tenang."
+  "zh": "产品带盖、正面朝向镜头，深色桌面。如果可以，背景加一点彩色发光装饰更有氛围。",
+  "id": "Produk VEIRFOO dengan tutup terpasang, logo menghadap ke depan, meja gelap. Kalau bisa, pakai latar belakang lampu bokeh yang warna-warni."
  },
  "shots": [
   {
@@ -23,55 +23,19 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时商标正对着镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Guys, kalau tiap hari kena AC, kulit kering, kusam, garis halus banyak, dengerin ini. Collagen Mask VEIRFOO di keranjang kuning aku hari ini lagi ambyar banget!"
   },
   {
    "n": 2,
-   "sec": 8,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时商标正对着镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
-   },
-   "lines": "Ini masker oles Korea yang lagi viral. Cuci muka, oles tipis, tunggu sampai bening, lepas, beres! Aku nggak perlu numpuk toner, serum sama krim lagi."
-  },
-  {
-   "n": 3,
-   "sec": 7,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Ada PDRN dari ekstrak salmon, kolagen juga. Teksturnya kayak yogurt. Sisanya aku oles ke lengan, aku ngerasa langsung lembap dan glowing."
-  },
-  {
-   "n": 4,
-   "sec": 7,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Harga normalnya lumayan, jarang banget dapet promo kayak gini. Aku takutnya kalau nggak checkout sekarang, besok udah balik ke harga normal."
-  },
-  {
-   "n": 5,
    "sec": 6,
    "talk": true,
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时商标正对着镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Klik keranjang kuning di kiri bawah sekarang juga, sebelum balik ke harga normal, langsung checkout aja!"
