@@ -3,28 +3,28 @@
  "brand": "SICENARI",
  "product": {
   "zh": "SICENARI 超光子胶原炮面膜",
-  "id": "Sicenari Masker PDRN"
+  "id": "Masker Sicenari PDRN"
  },
  "hook": {
-  "zh": "平价大牌替代院线面膜",
-  "id": "Masker sultan tapi harga teman"
+  "zh": "平价大牌平替水光面膜",
+  "id": "Masker bagus rasa skincare mahal"
  },
  "src": "TikTok @linalie6666",
  "cam": "user",
  "prep": {
-  "zh": "一盒 SICENARI 面膜产品，素颜无妆。卡片正面面向镜头。",
-  "id": "Satu kotak produk Sicenari, wajah bare face tanpa makeup. Logo di depan."
+  "zh": "素颜，桌上备好 SICENARI 面膜盒，带塑封。尽量在采光好的客厅拍摄。",
+  "id": "Wajah polos, siapkan kotak masker Sicenari di meja. Kalau bisa, rekam di ruang tamu yang terang."
  },
  "shots": [
   {
    "n": 1,
    "sec": 11,
    "talk": true,
-   "broll": false,
+   "broll": true,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Udah, udah! Masker Sicenari ini udah terdaftar BPOM, original dari Korea, ingredient-nya jelas banget. Di urutan pertama ada Bifida, kamu tahu nggak? Ada PDRN juga. Serum brand mewah ini juga pakai Bifida, harganya berapa?"
   },
@@ -35,7 +35,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Sebotol kecil aja mahalnya bikin syok! Tapi yang ini, satu kotak isinya lima lembar, satu lembar dua puluh lima ml, harganya murah sampai bikin kaget, langsung bawa pulang, bisa skincare-an kayak eonni-eonni Korea."
@@ -47,10 +47,10 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
-   "lines": "Jadi anggap aja ini investasi buat wajah sendiri, sehari selembar nggak sampai tiga puluh ribu loh. Langsung klik keranjang kuning di bawah, checkout sekarang ya!"
+   "lines": "Jadi anggap aja ini investasi buat wajah sendiri, harganya ramah banget buat kualitas sekelas ini loh. Langsung klik keranjang kuning di bawah, checkout sekarang ya!"
   },
   {
    "n": 4,
@@ -59,7 +59,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": ""
