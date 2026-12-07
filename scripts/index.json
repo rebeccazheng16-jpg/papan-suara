@@ -1908,12 +1908,12 @@
    "id": "V0009",
    "brand": "VEIRFOO",
    "product": {
-    "zh": "VEIRFOO PDRN 晶光面霜",
-    "id": "VEIRFOO PDRN Blingbling Cream"
+    "zh": "水光霜 VEIRFOO PDRN Cream",
+    "id": "VEIRFOO PDRN Cream"
    },
    "hook": {
-    "zh": "韩国院线PDRN面霜，一抹即亮",
-    "id": "Krim PDRN klinik Korea, langsung glowing!"
+    "zh": "韩系光泽感水光霜",
+    "id": "Krim glowing Korea"
    },
    "src": "",
    "shots": 5,

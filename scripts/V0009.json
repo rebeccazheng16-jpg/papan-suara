@@ -2,18 +2,18 @@
  "id": "V0009",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO PDRN 晶光面霜",
-  "id": "VEIRFOO PDRN Blingbling Cream"
+  "zh": "水光霜 VEIRFOO PDRN Cream",
+  "id": "VEIRFOO PDRN Cream"
  },
  "hook": {
-  "zh": "韩国院线PDRN面霜，一抹即亮",
-  "id": "Krim PDRN klinik Korea, langsung glowing!"
+  "zh": "韩系光泽感水光霜",
+  "id": "Krim glowing Korea"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "产品（盖子盖好，标签朝前）；素颜，脸部干净无妆。",
-  "id": "Produk (tutupnya tertutup, label menghadap ke depan); muka bersih tanpa makeup."
+  "zh": "素颜，产品带盖且正面朝向镜头。",
+  "id": "Bare face, produk dengan tutup dan logo menghadap kamera."
  },
  "shots": [
   {
@@ -22,12 +22,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸部干净无妆。",
-    "id": "Muka bersih tanpa makeup."
+    "zh": "素颜，两颊微黯淡",
+    "id": "Bare face, agak kusam"
    },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Pakai aja dulu, kalau nggak cocok tinggal balikin kok. Cobain deh krim glowing dari Korea ini."
   },
@@ -37,11 +37,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸部干净无妆。",
-    "id": "Muka bersih tanpa makeup."
+    "zh": "素颜，肌肤有光泽",
+    "id": "Bare face, kulit glowing"
    },
    "do": {
-    "zh": "展示产品，正面Logo面向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Liat nih, aku masih polosan banget, tapi kulitku udah glowing. Krim glowing yang lagi viral gara-gara makeup artist Korea ini, satu tube doang udah gantiin toner, serum, sama pelembab kamu sekaligus."
@@ -52,8 +52,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上已涂面霜，右侧脸颊有几点粉底液。",
-    "id": "Sudah pakai krim, ada beberapa titik foundation di pipi kanan."
+    "zh": "带有先前涂抹的底层光泽",
+    "id": "Kulit sudah glowing dari krim sebelumnya"
    },
    "do": {
     "zh": "",
@@ -67,11 +67,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "已上淡妆，皮肤水润有光泽。",
-    "id": "Sudah pakai makeup tipis, kulit lembap dan glowing."
+    "zh": "轻薄底妆，肌肤有光泽",
+    "id": "Makeup tipis, kulit glowing"
    },
    "do": {
-    "zh": "展示产品，正面Logo面向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini krim glowing yang dijual di klinik kecantikan Korea. Di dalemnya ada Salmon PDRN sama peptide, bahan yang sering dipakai serum high-end. Formula semewah ini jarang banget ada di sini."
@@ -82,11 +82,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸部干净无妆。",
-    "id": "Muka bersih tanpa makeup."
+    "zh": "肌肤柔软有弹性",
+    "id": "Kulit lembut dan kenyal"
    },
    "do": {
-    "zh": "展示产品，正面Logo面向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Malam aku pakai, garis halusku berasa keisi, pagi sebelum makeup aku ngerasa glowing kayak cewek Korea, pipi berasa lembut kenyal. Di Korea harganya segini loh. Klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu!"
