@@ -2,18 +2,18 @@
  "id": "V0316",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO兰花蛋白膜",
+  "zh": "兰花蛋白膜 Pink Orchid Mask",
   "id": "VEIRFOO Pink Orchid Mask"
  },
  "hook": {
-  "zh": "粉膜变透明直接整片撕下来",
-  "id": "Masker pink transparan langsung peel off"
+  "zh": "撕掉面膜看透亮好皮肤",
+  "id": "Peel off mask for glowing skin"
  },
- "src": "@juwitatya",
+ "src": "TikTok @juwitatya",
  "cam": "user",
  "prep": {
-  "zh": "素颜，准备好 VEIRFOO 兰花蛋白膜，把盖子盖好，正面标志对着镜头，尽量在光线亮、背景干净的地方拍。",
-  "id": "Wajah polos, siapkan VEIRFOO Pink Orchid Mask (tutup rapat, logo depan menghadap kamera), kalau bisa di tempat terang dan rapi."
+  "zh": "兰花蛋白膜，盖子合好且正对镜头；素颜，不带妆。",
+  "id": "VEIRFOO Pink Orchid Mask dengan tutup tertutup menghadap kamera, wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -22,12 +22,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上敷着干透的粉色半透明亮膜",
-    "id": "Wajah sudah pakai masker pink setengah transparan yang kering"
+    "zh": "满脸已干粉色半透明亮膜",
+    "id": "Wajah sudah tertutup lapisan masker pink kering."
    },
    "do": {
-    "zh": "展示产品时，正面标志要对着镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Kalau maskernya udah transparan kayak gini, tandanya udah harus di-peel off ya. Jadi ini tuh peel off mask, bukan sembarang peel off mask ya, karena aku ngerasa wajahku beneran jadi lebih glowing dan cerahan."
   },
@@ -37,11 +37,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Wajah polos"
+    "zh": "素颜干净",
+    "id": "Wajah bersih."
    },
    "do": {
-    "zh": "展示产品时，正面标志要对着镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Kandungannya ada pe-de-er-en, kolagen, sama minyak cempaka putih yang udah nggak asing lagi buat kita. Jadi setelah aku pakai, wajahku nggak cuma kelihatan lebih cerah, tapi aku juga ngerasa nggak gampang berminyak lagi, komedo di hidungku kelihatan berkurang, dan kulitku berasa lebih kencang."
@@ -52,11 +52,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上敷着湿润亮泽的玫瑰粉色面膜层",
-    "id": "Wajah dilapisi masker pink basah dan glowing"
+    "zh": "满脸湿亮粉膏",
+    "id": "Wajah masih basah dilapisi masker pink."
    },
    "do": {
-    "zh": "展示产品时，正面标志要对着镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini masker protein dari VEIRFOO ya, mereka ada beberapa varian, kalau aku pakai yang pink orchid, fokusnya buat kontrol minyak dan komedo."
@@ -67,8 +67,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上敷着干透的粉色半透明亮膜",
-    "id": "Wajah sudah pakai masker pink setengah transparan yang kering"
+    "zh": "满脸已干透的粉色半透明亮膜",
+    "id": "Masker sudah kering transparan di wajah."
    },
    "do": {
     "zh": "",
@@ -80,13 +80,13 @@
    "n": 5,
    "sec": 4,
    "talk": false,
-   "broll": false,
+   "broll": true,
    "face": {
-    "zh": "脸上敷着干透的粉色半透明亮膜，随后撕完变回干净水光素颜",
-    "id": "Wajah pakai masker kering, lalu setelah dikelupas jadi wajah bersih glowing"
+    "zh": "脸部局部贴满粉膜",
+    "id": "Wajah masih tertutup masker pink."
    },
    "do": {
-    "zh": "从耳侧外缘捏住面膜整片撕下来。",
+    "zh": "撕掉面膜。",
     "id": "Kelupas maskernya."
    },
    "lines": ""
@@ -97,8 +97,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "撕完面膜后干净清爽的微水光素颜",
-    "id": "Wajah bersih dan segar setelah masker dikelupas"
+    "zh": "撕完后干净清爽微水光的皮肤",
+    "id": "Wajah bersih dan segar setelah masker dikelupas."
    },
    "do": {
     "zh": "",
