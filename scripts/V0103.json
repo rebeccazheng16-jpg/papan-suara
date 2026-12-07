@@ -2,18 +2,18 @@
  "id": "V0103",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "鎏金蛋白膜 Golden Mask",
+  "zh": "鎏金蛋白膜 VEIRFOO Golden Mask",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "不想快速变老的女生，每天用这款发光面膜",
-  "id": "Cewek yang nggak mau cepat tua, tiap hari pakai mask glowing ini."
+  "zh": "不想老太快的女生每天都在用的发光面膜",
+  "id": "Cewek yang nggak mau cepat tua, tiap hari pakai mask glowing ini"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "产品（盖子盖好，logo朝前）；刷子；素颜，脸部干净无妆。",
-  "id": "Produk (tutupnya terpasang, logo menghadap kamera); kuas; wajah bersih tanpa makeup."
+  "zh": "VEIRFOO 鎏金蛋白膜（盖好盖子，正面朝向镜头）、面膜刷。拍摄前保持素颜干净。",
+  "id": "VEIRFOO Golden Mask (tutup rapat, logo menghadap kamera), kuas masker. Wajah bersih polos tanpa makeup sebelum mulai."
  },
  "shots": [
   {
@@ -33,13 +33,10 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "半边脸涂好面膜，半边脸素颜。",
-    "id": "Satu sisi wajah sudah dipakai masker, sisi satunya belum."
-   },
+   "face": null,
    "do": {
-    "zh": "用刷子把面膜刷在脸上。",
-    "id": "Oles rata di wajah pakai kuas."
+    "zh": "",
+    "id": ""
    },
    "lines": "Malam habis cuci muka, oles rata di wajah. Kulitku berasa rata, cerah, dan glowing pas aku pegang. Yang garis halusnya banyak dan kulitnya mulai kendur, makin kerasa."
   },
@@ -49,12 +46,12 @@
    "talk": false,
    "broll": false,
    "face": {
-    "zh": "脸上已经敷好面膜，面膜已干。",
-    "id": "Wajah sudah pakai masker, maskernya sudah kering."
+    "zh": "面部已成膜",
+    "id": "Masker sudah kering di wajah"
    },
    "do": {
-    "zh": "从额头往下撕面膜。",
-    "id": "Kelupas maskernya dari dahi ke dagu."
+    "zh": "撕下面膜。",
+    "id": "Kelupas maskernya."
    },
    "lines": ""
   },
@@ -86,14 +83,14 @@
    "n": 6,
    "sec": 4,
    "talk": false,
-   "broll": true,
+   "broll": false,
    "face": {
-    "zh": "脸上已经敷好面膜，面膜已干。",
-    "id": "Wajah sudah pakai masker, maskernya sudah kering."
+    "zh": "面部已成膜",
+    "id": "Masker sudah kering di wajah"
    },
    "do": {
-    "zh": "从脸颊侧面往鼻子方向撕面膜。",
-    "id": "Kelupas maskernya dari samping pipi ke arah hidung."
+    "zh": "撕下面膜。",
+    "id": "Kelupas maskernya."
    },
    "lines": ""
   }
