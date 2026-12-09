@@ -6,14 +6,14 @@
   "id": "Sicenari Lip Serum"
  },
  "hook": {
-  "zh": "寻找水光且显色的护唇精华",
-  "id": "Mencari lip serum yang lembap dan ada warnanya"
+  "zh": "寻找滋润且带漂亮颜色的水光护唇精华",
+  "id": "Nyari lip serum yang lembap plus warnanya cantik"
  },
- "src": "@fernlaksikaaa",
+ "src": "TikTok @fernlaksikaaa",
  "cam": "user",
  "prep": {
-  "zh": "产品开盖斜口朝上，保持素颜干净状态。",
-  "id": "Produk lip serum dalam kondisi terbuka, wajah bersih."
+  "zh": "准备SICENARI护唇精华管（保持开盖无盖子，正面朝向镜头），素颜无唇妆。",
+  "id": "Siapkan tube lip serum Sicenari tanpa tutup dengan bagian depan menghadap kamera, pastikan bibir bersih."
  },
  "shots": [
   {
@@ -21,10 +21,13 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜，唇部饱满有水光感。",
+    "id": "Bibir lembap dan plumpy."
+   },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Girls, aku nyari ini lama banget! Lip serum yang ada warnanya, di bibir juicy banget. Aku suka banget yang lembap, tapi jarang nemu yang lembap plus warnanya cantik."
   },
@@ -35,7 +38,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Dioles juga nggak nyangkut di garis bibir sama sekali! Ini dia, lip serum terbaru dari SICENARI, asli Korea, aku juga baru pertama kali coba."
@@ -47,7 +50,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Warnanya ngikutin warna bibirku sendiri, jadi tiap orang beda-beda. Cantik banget, pink alami dari bibirku sendiri, aku ngerasa wajahku langsung keliatan lebih fresh. Ini baru sekali oles loh."
@@ -71,7 +74,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Buat kalian yang bibirnya kering kayak aku, yang nyari lip serum anti gagal, nggak ngelupas, nggak numpuk di garis bibir, plus ada warna cantiknya, menurutku ini worth it dicoba. Cek keranjang kuning ya!"
