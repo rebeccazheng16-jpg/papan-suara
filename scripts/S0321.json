@@ -3,17 +3,17 @@
  "brand": "SICENARI",
  "product": {
   "zh": "SICENARI DNA钠胶原水光淡纹护唇精华",
-  "id": "Sicenari lip serum"
+  "id": "Sicenari Lip Serum"
  },
  "hook": {
-  "zh": "唇部水光变色精华安利",
-  "id": "Lip serum yang ada warnanya di bibir juicy banget"
+  "zh": "寻找水光且显色的护唇精华",
+  "id": "Mencari lip serum yang lembap dan ada warnanya"
  },
- "src": "TikTok @fernlaksikaaa",
+ "src": "@fernlaksikaaa",
  "cam": "user",
  "prep": {
-  "zh": "产品开盖无帽，保持素颜。",
-  "id": "Produk sudah buka tutup, tanpa tutup. Wajah bare face."
+  "zh": "产品开盖斜口朝上，保持素颜干净状态。",
+  "id": "Produk lip serum dalam kondisi terbuka, wajah bersih."
  },
  "shots": [
   {
@@ -23,8 +23,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Girls, aku nyari ini lama banget! Lip serum yang ada warnanya, di bibir juicy banget. Aku suka banget yang lembap, tapi jarang nemu yang lembap plus warnanya cantik."
   },
@@ -59,10 +59,10 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
-   "lines": "Lihat ya, aku tempel bibir ke punggung tangan gini, di tangan cuma ada kilau bening. Suka banget! Aku ngerasa garis bibirku keliatan lebih samar, buatku makin di-zoom makin cantik."
+   "lines": "Lihat ya, aku tempel bibir ke punggung tangan gini, tanganku bersih, nggak lengket sama sekali. Suka banget! Aku ngerasa garis bibirku keliatan lebih samar, buatku makin di-zoom makin cantik."
   },
   {
    "n": 5,

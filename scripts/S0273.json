@@ -2,115 +2,58 @@
  "id": "S0273",
  "brand": "SICENARI",
  "product": {
-  "zh": "SICENARI 微塑修护胶原炮 水光灌注抗皱修护保湿面膜（敏感肌）袋装 21 片",
-  "id": "SICENARI PDRN Golden Mask (isi 21)"
+  "zh": "SICENARI 护唇精华",
+  "id": "SICENARI Lip Serum"
  },
  "hook": {
-  "zh": "这样的面膜你也敢上脸",
-  "id": "Masker kayak gini, kamu berani tempel di muka?"
+  "zh": "出门懒得涂口红就用这款护唇精华",
+  "id": "Mager pakai lipstik, pakai lip serum ini aja"
  },
- "src": "V0272: 复刻抖音 交个朋友甄选爆品榜「你买的羽绒服绒子含量是多少？」外星人 AI 科普短剧",
+ "src": "TikTok @mella_okt",
  "cam": "user",
  "prep": {
-  "zh": "SICENARI 面膜袋装（21 片装），面膜袋子不翻面，开袋内部挂实拍图，裸粉美甲。素颜，无妆。",
-  "id": "Produk SICENARI PDRN Golden Mask (isi 21 lembar), kuku pakai kuteks nude pink. Wajah bersih tanpa makeup."
+  "zh": "准备 SICENARI 护唇精华，保持素颜。",
+  "id": "Siapkan Sicenari Lip Serum, pastikan wajah bare face."
  },
  "shots": [
   {
    "n": 1,
-   "sec": 4,
-   "talk": true,
-   "broll": false,
-   "face": {
-    "zh": "素颜，敷着面膜",
-    "id": "Wajah tanpa makeup, sudah pakai sheet mask putih polos"
-   },
-   "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Masker kayak gini, kamu berani tempel di muka?"
-  },
-  {
-   "n": 2,
-   "sec": 4,
-   "talk": true,
-   "broll": false,
-   "face": {
-    "zh": "素颜，敷着面膜",
-    "id": "Wajah tanpa makeup, masih pakai sheet mask putih polos"
-   },
-   "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Emang kenapa? Aku pakai enak-enak aja."
-  },
-  {
-   "n": 3,
-   "sec": 4,
-   "talk": true,
-   "broll": false,
-   "face": {
-    "zh": "素颜，敷着面膜",
-    "id": "Wajah tanpa makeup, sudah pakai sheet mask putih polos"
-   },
-   "do": {
-    "zh": "撕下面膜。用小镜子检查脸。",
-    "id": "Kelupas maskernya. Cek wajah di cermin kecil."
-   },
-   "lines": "Lho, kok nggak ada bedanya sama sekali! Ini kan masker mahal!"
-  },
-  {
-   "n": 4,
-   "sec": 5,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Lihat komposisinya, nomor satu air. Kamu bayar mahal, kebanyakan cuma buat ngasih minum muka."
-  },
-  {
-   "n": 5,
-   "sec": 4,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Tapi ini kan masker dari Korea…"
-  },
-  {
-   "n": 6,
    "sec": 10,
    "talk": true,
    "broll": false,
    "face": null,
    "do": {
-    "zh": "挤出小袋中剩余的精华液到脖子和手。",
-    "id": "Peras sachet kosong, oleskan sisa esensi ke leher dan tangan."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
-   "lines": "Kamu beli masker Korea sekali cuma kuat satu lembar, terus disimpan nunggu weekend. Habis dipakai pun nggak rela dibuang, sisa esensinya diperas buat leher. Seminggu sekali, kulitmu mana bisa kejaga?"
+   "lines": "Yang keluar rumah males pakai lipstik, pakainya lip serum ini. Nggak nyangkut di garis bibir, nggak kering ngelupas. Ini aku pakai tuh lip serum-nya, ini nggak pakai lipstik tuh."
   },
   {
-   "n": 7,
-   "sec": 4,
+   "n": 2,
+   "sec": 9,
    "talk": true,
    "broll": false,
    "face": null,
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
-   "lines": "Abis mahal, sayang kalau dipakai tiap hari."
+   "lines": "Aku mingkem gini, tetep lembap, nggak lengket sama sekali. Warnanya ngikutin warna bibirku sendiri, makin dimingkem, bibirku makin lembap, makin berkilau, mukaku berasa langsung seger."
   },
   {
-   "n": 8,
+   "n": 3,
+   "sec": 11,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Harganya murah bikin kaget! Satu tube udah kayak lip serum plus lip tint. Nggak ada drama bibir ngelupas, nyangkut di garis bibir, apalagi sudut bibir pecah. Nggak pakai lipstik, pakainya ini."
+  },
+  {
+   "n": 4,
    "sec": 12,
    "talk": true,
    "broll": false,
@@ -119,79 +62,7 @@
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
-   "lines": "Aku udah ngamatin manusia ribuan tahun. Orang Korea maskeran tiap hari, bukan seminggu sekali. Kulit bagus itu dirawat tiap hari, kayak minum air, nggak bisa seminggu sekali. Ini SICENARI, satu kantong isi dua puluh satu lembar."
-  },
-  {
-   "n": 9,
-   "sec": 7,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
-   },
-   "lines": "Komposisi nomor satunya Bifida, bahan andalan merek-merek besar ini, ada PDRN sama kolagen juga. Dengerin, kantongnya goyang aja bunyinya esensi semua."
-  },
-  {
-   "n": 10,
-   "sec": 8,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
-   },
-   "lines": "Wah, tiap lembarnya basah banget! Sisa esensinya masih cukup buat leher sama tangan. Sehari pakai selembar nggak sampai tujuh ribu, tiap hari nggak sayang!"
-  },
-  {
-   "n": 11,
-   "sec": 6,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Seminggu pakai tiap hari, aku ngerasa kulitku lembap terus, makeup juga lebih nempel, nggak cuma pas weekend."
-  },
-  {
-   "n": 12,
-   "sec": 8,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "",
-    "id": ""
-   },
-   "lines": "Kulit bagus orang Korea ya dirawat kayak gini tiap hari. Klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu!"
-  },
-  {
-   "n": 13,
-   "sec": 4,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
-   },
-   "lines": "Mulai sekarang aku maskeran tiap hari!"
-  },
-  {
-   "n": 14,
-   "sec": 4,
-   "talk": true,
-   "broll": false,
-   "face": null,
-   "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
-   },
-   "lines": "Manusia… akhirnya pinter juga."
+   "lines": "Ini dipakai setelah skincare pagi. Keluar rumah males pakai lipstik, pakainya ini aja. Satu tube dua fungsi, hemat banget. Klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu! Ambil sekarang!"
   }
  ],
  "na": false,
