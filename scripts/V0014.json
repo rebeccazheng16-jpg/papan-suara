@@ -6,14 +6,14 @@
   "id": "VEIRFOO Blingbling Cream"
  },
  "hook": {
-  "zh": "韩国女生的水光肌秘密",
-  "id": "Rahasia glass skin ala cewek Korea"
+  "zh": "韩系水光肌秘密",
+  "id": "rahasia glass skin ala cewek Korea"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO 水光霜（盖子盖好，标签朝前）。素颜出镜。",
-  "id": "VEIRFOO Blingbling Cream (tutupnya tertutup, label menghadap kamera). Wajah tanpa makeup."
+  "zh": "VEIRFOO水光霜管，带盖，正面朝外。素颜。",
+  "id": "Tube VEIRFOO Blingbling Cream, tutup terpasang, logo menghadap ke depan. Wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -21,12 +21,9 @@
    "sec": 8,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Masih belum tahu rahasia glass skin ala cewek Korea? Nih, aku kasih tahu. VEIRFOO Blingbling Cream, brand Korea yang lagi viral banget di sana."
@@ -38,7 +35,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "半边脸已经涂了产品，半边脸还没有，这样对比效果更明显。",
+    "zh": "脸的一侧已经用过了，另一侧还没用，这样对比才明显。",
     "id": "Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
    },
    "lines": "Pas dioles ke wajah, teksturnya lembut banget dan cepat meresap. Aku ngerasa kulitku langsung lebih glowing."
@@ -50,7 +47,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Hero ingredient-nya itu Niacinamide dosis tinggi sama Centella, loh. Banyak serum high-end yang harganya jutaan juga mengandalkan dua kandungan ini."

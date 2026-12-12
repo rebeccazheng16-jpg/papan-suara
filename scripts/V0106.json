@@ -2,18 +2,18 @@
  "id": "V0106",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 粉钻爆珠面霜 Pink Bling Bling Cream",
-  "id": "Veirfoo Pink Bling Bling Cream"
+  "zh": "VEIRFOO粉光面霜",
+  "id": "VEIRFOO Pink Bling Bling Cream"
  },
  "hook": {
   "zh": "换季皮肤干燥紧绷怎么办",
-  "id": "Musim pancaroba kulit ketarik dan kusam"
+  "id": "Musim pancaroba kulit ketarik"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO 粉钻爆珠面霜，带盖子，正面朝向镜头。保持素颜。",
-  "id": "Veirfoo Pink Bling Bling Cream dengan tutup, pastikan wajah bersih tanpa makeup."
+  "zh": "准备好VEIRFOO粉光面霜，保持素颜干净面部。",
+  "id": "Sediakan VEIRFOO Pink Bling Bling Cream, pastikan wajah polos."
  },
  "shots": [
   {
@@ -69,7 +69,10 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜略显黯 哑",
+    "id": "Wajah polos agak kusam"
+   },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."

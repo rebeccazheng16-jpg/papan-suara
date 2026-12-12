@@ -2,18 +2,18 @@
  "id": "V0105",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "粉水光油霜 Pink Bling Bling Cream",
+  "zh": "粉水光油霜 VEIRFOO Pink Bling Bling Cream",
   "id": "VEIRFOO Pink Bling Bling Cream"
  },
  "hook": {
-  "zh": "早晨水光肌，告别片状面膜",
-  "id": "Glass skin ala Korea semudah ini, nggak perlu sheet mask lagi!"
+  "zh": "素颜打造韩系水光肌只要三十秒",
+  "id": "Ternyata glass skin ala cewek Korea segampang ini."
  },
- "src": "抖音 @xiongxiaoxiong.",
+ "src": "抖音 xiongxiaoxiong",
  "cam": "user",
  "prep": {
-  "zh": "素颜，不化妆，不戴项链。产品：VEIRFOO Pink Bling Bling Cream（盖子盖好，标志朝前）。道具：粉扑，纸巾，散粉刷，液体腮红（全部空白无字）。",
-  "id": "Wajah bersih tanpa makeup, tanpa kalung. Produk: VEIRFOO Pink Bling Bling Cream (tutupnya tertutup, logo menghadap kamera). Alat: spons makeup, tisu, kuas bedak, liquid blush (semuanya polos tanpa tulisan)."
+  "zh": "素颜，拿着一瓶有盖子的 VEIRFOO Pink Bling Bling Cream，正面对着镜头。",
+  "id": "Bare face, VEIRFOO Pink Bling Bling Cream dengan tutupnya, logo bagian depan menghadap kamera."
  },
  "shots": [
   {
@@ -22,8 +22,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，不化妆，不戴项链。",
-    "id": "Wajah bersih tanpa makeup, tanpa kalung."
+    "zh": "素颜，无妆容",
+    "id": "Bare face"
    },
    "do": {
     "zh": "",
@@ -37,11 +37,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，不化妆，不戴项链，脸颊和鼻子周围有点泛红。",
-    "id": "Wajah bersih tanpa makeup, tanpa kalung, kulit agak kemerahan di pipi dan sekitar hidung."
+    "zh": "素颜，脸颊有轻微泛红",
+    "id": "Bare face dengan sedikit kemerahan"
    },
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时，商标正面要对着镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Tapi Pink Bling Bling ini, tiga detik langsung meresap, tunggu tiga puluh detik, kulitku berasa langsung glowing. Lihat, yang pink ini cocok banget buat pagi-pagi, kulitku berasa cepet tenang, kayak kebangun. Buatku super glowing, merah-merahnya berasa lebih tenang."
@@ -52,12 +52,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，不化妆，不戴项链，皮肤有水光感。",
-    "id": "Wajah bersih tanpa makeup, tanpa kalung, kulit glowing."
+    "zh": "上了一层水光霜的面, 局部上了粉底",
+    "id": "Satu sisi wajah sudah dipakai foundation, sisi satunya belum, biar bedanya kelihatan."
    },
    "do": {
-    "zh": "一侧脸颊已经涂了粉底，另一侧没有，这样对比更明显。",
-    "id": "Satu sisi wajah sudah dipakai foundation, sisi satunya belum, biar bedanya kelihatan."
+    "zh": "局部涂抹了粉底和面霜",
+    "id": "Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
    },
    "lines": "Habis meresap, kulitnya jadi agak lengket, jadi foundation apa pun nempel kuat, lebih rapi dan nyatu. Bagian yang pakai foundation sama yang cuma pakai Pink Bling Bling, bedanya cuma di noda."
   },
@@ -67,8 +67,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "一侧脸颊涂了粉底，另一侧没有，两边都有水光感。",
-    "id": "Satu sisi wajah sudah pakai foundation, sisi satunya belum, kedua sisi glowing."
+    "zh": "半边脸粉底半边脸素颜水光肌",
+    "id": "Satu sisi wajah sudah dipakai foundation, sisi satunya belum, biar bedanya kelihatan."
    },
    "do": {
     "zh": "",
@@ -82,12 +82,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "一侧脸颊涂了粉底，全脸都有水光感。",
-    "id": "Satu sisi wajah sudah pakai foundation, seluruh wajah glowing."
+    "zh": "上妆和定妆后的脸",
+    "id": "Satu sisi wajah sudah dipakai bedak, sisi satunya belum, biar bedanya kelihatan."
    },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "轻轻按压纸巾在面颊上。",
+    "id": "Tekan pipi dengan tisu."
    },
    "lines": "Udah pakai bedak pun, masih kelihatan kilau tipis. Ini yang belum, ini yang udah, tetap ada glow cantik. Tapi dipegang, super fresh, sama sekali nggak nempel di muka. Wah, suka banget!"
   },
@@ -97,8 +97,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "底妆完成，清透自然，有水光感。",
-    "id": "Base makeup sudah selesai, tipis dan natural, ada glow."
+    "zh": "带光泽感的底妆面容",
+    "id": "Wajah dengan riasan akhir yang glowing"
    },
    "do": {
     "zh": "",

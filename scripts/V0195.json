@@ -2,18 +2,18 @@
  "id": "V0195",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "水光霜新版 40g Bling Bling Cream",
-  "id": "VEIRFOO Bling Bling Cream versi baru"
+  "zh": "水光霜 Bling Bling Cream",
+  "id": "VEIRFOO Bling Bling Cream"
  },
  "hook": {
-  "zh": "喜欢水光肌怕脱妆的试试水光定喷",
-  "id": "Suka glass skin tapi takut makeup luntur? Coba ini!"
+  "zh": "喜欢水光肌又怕脱妆的姐妹必看",
+  "id": "Suka glass skin ala Korea tapi takut makeup luntur"
  },
- "src": "抖音 初级小江",
+ "src": "",
  "cam": "user",
  "prep": {
-  "zh": "产品（盖子盖好，logo 朝前），素颜或带妆。",
-  "id": "Produk (tutup terpasang, logo menghadap kamera), wajah bersih tanpa makeup atau sudah pakai makeup."
+  "zh": "VEIRFOO水光霜（带透明盖，正面朝向镜头），素颜。尽量在光线明亮的门厅拍摄。",
+  "id": "VEIRFOO Bling Bling Cream dengan tutup transparan, wajah polos tanpa makeup. Kalau bisa, rekam di depan pintu rumah yang terang."
  },
  "shots": [
   {
@@ -21,10 +21,13 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah polos"
+   },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "展示产品时商标朝向镜头，挤出乳液并推开",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Kelupas maskernya."
    },
    "lines": "Kalian yang suka glass skin ala Korea, tapi takut makeup-nya luntur dan cakey, wajib cobain VEIRFOO Bling Bling Cream versi baru. Setelah meresap, wajahku kelihatan glowing tembus cahaya kayak glass skin Korea gini."
   },
@@ -35,8 +38,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "使劲搓脸；泼水。",
-    "id": "Gosok pipi kencang; siram air ke pipi."
+    "zh": "",
+    "id": ""
    },
    "lines": "Aku gosok kenceng gini aja nggak luntur. Bahkan nangis di pelukan pacar pun, makeup-ku tetap rapi. Pulang malam, base makeup-ku nggak kusam, nggak abu-abu, malah makin malam makin cantik."
   },
@@ -47,7 +50,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标朝向镜头",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Brand ini hasil riset lab di Korea, skincare-nya dari dulu memang jago banget. Kali ini blingbling cream-nya di-upgrade pakai PDRN, nih tulisannya ada di kemasan."
@@ -59,7 +62,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标朝向镜头",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Kulitku super kering, dan sejak pakai ini, toner, lotion, krim, sama primer yang dulu udah bisa aku buang semua. Makin parah cakey-nya, makin kerasa enaknya pakai ini. Buat pemula, ikutin aku aja, habis cuci muka langsung pakai ini. Pencet sedikit di punggung tangan dulu,"
@@ -71,8 +74,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "推开乳液。",
+    "id": "Tekan pipi pas bilang kenyal."
    },
    "lines": "totol ke wajah, terus ratakan, lotion putihnya langsung jadi bening, base makeup di atasnya langsung jadi glass skin ala Korea. Glowing kayak gini, jalan di Korea pasti dipanggil unnie sama orang."
   },
@@ -83,7 +86,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标朝向镜头",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Dan yang penting, di Korea harganya segini loh. Yang nggak suka makeup tebal tapi takut luntur, klik keranjang kuning di kiri bawah, cobain satu deh!"

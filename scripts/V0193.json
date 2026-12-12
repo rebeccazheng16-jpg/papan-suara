@@ -2,18 +2,18 @@
  "id": "V0193",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO小紫管素颜霜",
+  "zh": "小紫管素颜霜 VEIRFOO Purple Tube",
   "id": "VEIRFOO Purple Tube"
  },
  "hook": {
-  "zh": "涂了发灰的人看过来，加上半脸对比",
-  "id": "Kalian yang pakai tone up cream tapi wajahnya abu-abu"
+  "zh": "涂了发灰的素颜霜看过来",
+  "id": "Kalian yang pakai tone up cream, tapi wajahnya langsung abu-abu"
  },
  "src": "@soomika30",
  "cam": "user",
  "prep": {
-  "zh": "素颜， VEIRFOO小紫管素颜霜（带盖）",
-  "id": "Bare face, VEIRFOO Purple Tube dengan tutupnya"
+  "zh": "VEIRFOO紫色软管素颜霜（盖子朝上，正面朝镜头），底妆全素（无粉底无腮红，眼妆保留）。",
+  "id": "VEIRFOO Purple Tube dengan tutup menghadap ke atas dan logo di depan, wajah bersih tanpa foundation atau blush (tetap pakai riasan mata)."
  },
  "shots": [
   {
@@ -22,8 +22,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "全素颜",
-    "id": "Bare face"
+    "zh": "素颜，无粉底无腮红",
+    "id": "Wajah polos tanpa foundation atau blush"
    },
    "do": {
     "zh": "展示产品时商标正面朝向镜头。",
@@ -37,12 +37,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "左脸有白色的素颜霜线条，右脸素颜",
-    "id": "Sisi kiri wajah ada garis putih, sisi kanan masih bare face"
+    "zh": "额头和左脸有未推开的白色乳霜线条",
+    "id": "Ada garis krim putih di dahi dan pipi kiri"
    },
    "do": {
-    "zh": "一侧脸已经涂了，另一侧还没涂，让对比更明显。",
-    "id": "Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
+    "zh": "",
+    "id": ""
    },
    "lines": "Cukup pagi-pagi pakai ini, mau berangkat kerja, olahraga, nggak usah makeup, aku ngerasa wajahku udah kelihatan flawless banget. Ini bisa kalian jadiin primer, jadi habis ini mau makeup atau nggak makeup, terserah kalian."
   },
@@ -50,10 +50,10 @@
    "n": 3,
    "sec": 6,
    "talk": false,
-   "broll": true,
+   "broll": false,
    "face": {
-    "zh": "两边脸都已抹匀，全脸白皙",
-    "id": "Kedua sisi wajah sudah diratakan, tampak merata"
+    "zh": "左脸已推匀，右脸有未推开的白色乳霜线条",
+    "id": "Sisi wajah kiri sudah diratakan, sisi kanan masih ada garis krim"
    },
    "do": {
     "zh": "",
@@ -67,8 +67,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "全脸白皙均匀",
-    "id": "Seluruh wajah rata dan cerah"
+    "zh": "全脸已推匀，保持白皙均匀",
+    "id": "Seluruh wajah sudah diratakan dan tampak cerah merata"
    },
    "do": {
     "zh": "展示产品时商标正面朝向镜头。",
@@ -82,8 +82,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "全脸白皙均匀",
-    "id": "Seluruh wajah rata dan cerah"
+    "zh": "全脸已推匀，保持白皙均匀",
+    "id": "Seluruh wajah sudah diratakan dan tampak cerah merata"
    },
    "do": {
     "zh": "展示产品时商标正面朝向镜头。",

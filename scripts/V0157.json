@@ -2,18 +2,18 @@
  "id": "V0157",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "水光胶原蛋白膜 Sodium DNA Hydraglow Collagen Mask",
-  "id": "VEIRFOO Sodium DNA Hydraglow Collagen Mask"
+  "zh": "水光胶原蛋白膜 VEIRFOO PDRN Hydraglow Collagen Mask",
+  "id": "VEIRFOO Collagen Mask"
  },
  "hook": {
-  "zh": "用完像刚做完皮肤管理",
+  "zh": "只用这个，常被误以为做过医美",
   "id": "Cuma pakai ini, suka dikira habis treatment"
  },
  "src": "TikTok @veirfooofficialstore",
  "cam": "user",
  "prep": {
-  "zh": "产品（盖子盖好，logo朝前）；刷子；素颜，脸上无妆。",
-  "id": "Produk (tutupnya terpasang, logo menghadap kamera); kuas; wajah bersih tanpa makeup."
+  "zh": "需要VEIRFOO水光胶原蛋白膜新包装60g一支（带盖，正面朝前），涂抹刷一把，保持素颜、面部干净无妆。",
+  "id": "Sediakan VEIRFOO Collagen Mask (tutup rapat, logo menghadap depan), kuas masker, pastikan wajah polos tanpa makeup."
  },
  "shots": [
   {
@@ -22,12 +22,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上已涂好面膜，眼唇周围留空。",
-    "id": "Wajah sudah dilapisi masker, area mata dan bibir kosong."
+    "zh": "左侧脸颊已涂抹半透明膏体",
+    "id": "Sebagian wajah sudah diolesi krim."
    },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Cobain sekali aja, kamu bakal langsung ngerti kenapa produk ini sering kehabisan di Korea."
   },
@@ -37,11 +37,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸上无妆。",
-    "id": "Wajah bersih tanpa makeup."
+    "zh": "全脸干净无膏体，光洁透亮",
+    "id": "Wajah bersih dan glowing."
    },
    "do": {
-    "zh": "脸部一侧已使用，另一侧尚未，以便看出区别。",
+    "zh": "脸的一侧已经用过，另一侧还没用，让对比更明显。",
     "id": "Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
    },
    "lines": "Lihat deh, sisi yang aku pakai ini buatku agak lebih cerah, kenyal, dan glowing. Sisi satunya masih agak kusam dan kurang fresh."
@@ -52,8 +52,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸上无妆。",
-    "id": "Wajah bersih tanpa makeup."
+    "zh": "全脸干净无膏体",
+    "id": "Wajah bersih."
    },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
@@ -67,12 +67,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸上无妆。",
-    "id": "Wajah bersih tanpa makeup."
+    "zh": "前额和左脸带有刚挤出的膏体",
+    "id": "Dahi dan pipi ada krim."
    },
    "do": {
-    "zh": "敷面膜；揭面膜。",
-    "id": "Aplikasikan masker; Kelupas maskernya."
+    "zh": "撕下 Golden Mask。",
+    "id": "Kelupas maskernya."
    },
    "lines": "Pakai VEIRFOO Collagen Mask, aku ngerasa kulitku ternutrisi maksimal, lebih kenyal, lembap, dan glowing. Di website resmi Korea, satu pcs harganya segini loh."
   },
@@ -82,8 +82,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸上无妆。",
-    "id": "Wajah bersih tanpa makeup."
+    "zh": "全脸干净无膏体",
+    "id": "Wajah bersih."
    },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",

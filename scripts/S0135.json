@@ -2,18 +2,18 @@
  "id": "S0135",
  "brand": "SICENARI",
  "product": {
-  "zh": "SICENARI 微塑修护胶原炮 水光灌注抗皱修护保湿面膜",
-  "id": "SICENARI sheet mask PDRN 9,900ppm"
+  "zh": "SICENARI 袋装面膜",
+  "id": "Sicenari Masker Pouch"
  },
  "hook": {
-  "zh": "蛇姨没疯🐍「小破面霜」居家素颜分肤质讲用法",
-  "id": "Masker murah ini bikin kulit glowing, skincare mahalku dulu cuma penipuan!"
+  "zh": "平价大袋面膜拯救干燥肌",
+  "id": "Masker murah untuk kulit kering"
  },
- "src": "抖音 蛇姨没疯🐍",
+ "src": "",
  "cam": "user",
  "prep": {
-  "zh": "素颜，头发扎成丸子头。准备好 SICENARI 袋装面膜（21片装），保持袋子是满的、鼓鼓的，不要扁塌。S2 需要打开袋子，S5 需要合上袋子。",
-  "id": "Wajah tanpa makeup, rambut diikat cepol. Siapkan masker SICENARI kemasan isi 21 lembar, pastikan kemasannya penuh dan mengembang, jangan kempes. Untuk S2, kemasan harus sudah terbuka. Untuk S5, kemasan harus tertutup."
+  "zh": "Sicenari 袋装面膜，素颜无妆",
+  "id": "Pouch masker Sicenari, wajah polos tanpa makeup"
  },
  "shots": [
   {
@@ -21,13 +21,10 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。用手指点鼻翼、脸颊、嘴角。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Sentuh sisi hidung, pipi, dan sudut mulut."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Masker receh ini nih... Tiap hari kena AC, wajah makin kering. Kulit berminyak sering ngerasa luarnya berminyak tapi dalamnya kering... wajahnya mengkilap, tapi pinggirnya ngelupas, sekali makeup langsung cakey."
   },
@@ -36,12 +33,9 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。从袋子里拿出一片面膜，让精华液滴回袋子里。用指尖轻拍脸颊和鼻翼。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Siang hari nggak usah pakai... malam sebelum tidur pakai selembar. Essence-nya banyak banget, bagian yang kering, ngelupas, minyaknya nggak stabil... tepuk satu lapis lagi."
@@ -51,13 +45,10 @@
    "sec": 12,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "用手指计数。用手掌轻拍脸颊。",
-    "id": "Hitung dengan jari. Tekan pipi dengan telapak tangan."
+    "zh": "",
+    "id": ""
    },
    "lines": "Mau kulit kering, berminyak, atau kombinasi, semuanya cocok. Kalau makeup-mu sering kering dan kurang lembap... pagi pakai selembar sebelum makeup. Habis dilepas, tepuk-tepuk... nggak berminyak, nggak berat, nggak lengket, aku ngerasa glow-nya keluar dari kulitku sendiri."
   },
@@ -66,10 +57,7 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -81,13 +69,10 @@
    "sec": 7,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah tanpa makeup"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。把产品递向画面外，再收回。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Ulurkan produk ke samping seolah memberikannya kepada seseorang, lalu tarik kembali."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Komposisinya nggak usah dipelajari, balik kantongnya, kasih lihat suamimu... dia yang nggak pernah baca komposisi aja ngerti isinya bagus semua."
   }

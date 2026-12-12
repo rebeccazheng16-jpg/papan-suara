@@ -2,18 +2,18 @@
  "id": "V0111",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 钻光粉底霜 VEIRFOO Breathing Cream",
+  "zh": "VEIRFOO 呼吸气垫粉底霜",
   "id": "VEIRFOO Breathing Cream"
  },
  "hook": {
-  "zh": "粉底卡粉起皮怎么救",
-  "id": "Foundation cakey, cara mengatasinya"
+  "zh": "懒得扑粉、干皮不浮粉的韩系精华粉底液",
+  "id": "Foundation cakey, kelihatan abu-abu, sorenya belang"
  },
  "src": "TikTok @vinpiglet",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO Breathing Cream 瓶盖拧紧正面对着镜头，气垫粉扑拿在手上。素颜无妆。",
-  "id": "Krim VEIRFOO dengan tutup tertutup menghadap kamera dan puff bedak. Wajah bersih tanpa makeup."
+  "zh": "准备 VEIRFOO 呼吸气垫粉底霜与赠品粉扑，保持素颜、面部清爽。",
+  "id": "Sediakan VEIRFOO Breathing Cream dan puff, pastikan wajah bersih."
  },
  "shots": [
   {
@@ -22,8 +22,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸颊上有刚点上的三小点粉底霜",
-    "id": "Wajah polos dengan tiga titik krim di pipi"
+    "zh": "刚开始上妆，脸颊有三个粉底点。",
+    "id": "Ada tiga titik foundation di pipi."
    },
    "do": {
     "zh": "展示产品时商标正面朝向镜头。",

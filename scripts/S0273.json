@@ -2,18 +2,18 @@
  "id": "S0273",
  "brand": "SICENARI",
  "product": {
-  "zh": "SICENARI 护唇精华",
+  "zh": "SICENARI DNA钠胶原水光淡纹护唇精华",
   "id": "Sicenari Lip Serum"
  },
  "hook": {
-  "zh": "懒得涂口红就用这款护唇精华",
-  "id": "Keluar rumah males pakai lipstik, pakainya lip serum ini."
+  "zh": "出门懒得涂口红就用这款护唇精华",
+  "id": "Yang keluar rumah males pakai lipstik, pakainya lip serum ini."
  },
  "src": "TikTok @mella_okt",
  "cam": "user",
  "prep": {
-  "zh": "需要SICENARI护唇精华管（开盖斜口头，正面LOGO朝外）。如果可以，在光线柔和的客厅背景下拍摄。",
-  "id": "Siapkan tube lip serum Sicenari (tutup terbuka, logo menghadap ke depan). Kalau bisa, rekam di latar belakang ruang tamu dengan pencahayaan yang lembut."
+  "zh": "产品拿在手里，保持管身正面朝向镜头，开盖斜口朝上，素颜无口红。",
+  "id": "Produk lip serum Sicenari dipegang dengan posisi logo depan menghadap kamera, kondisi tanpa tutup, bibir polos tanpa lipstik."
  },
  "shots": [
   {
@@ -21,9 +21,12 @@
    "sec": 12,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜，唇部饱满有光泽。",
+    "id": "Bibir polos, lembap, dan berkilau."
+   },
    "do": {
-    "zh": "展示产品时logo正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Yang keluar rumah males pakai lipstik, pakainya lip serum ini. Nggak nyangkut di garis bibir, nggak kering ngelupas. Ini aku pakai tuh lip serum-nya, lip serum PDRN dari Korea, ini nggak pakai lipstik tuh."
@@ -33,9 +36,12 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜，唇部有水光感。",
+    "id": "Bibir lembap dan berkilau."
+   },
    "do": {
-    "zh": "展示产品时logo正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Aku mingkem gini, tetep lembap, nggak lengket sama sekali. Warnanya ngikutin warna bibirku sendiri, makin dimingkem, bibirku makin lembap, makin berkilau, mukaku berasa langsung seger."
@@ -45,9 +51,12 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜，气色红润。",
+    "id": "Bibir lembap dan merah natural."
+   },
    "do": {
-    "zh": "展示产品时logo正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Harganya murah bikin kaget! Satu tube udah kayak lip serum plus lip tint. Nggak ada drama bibir ngelupas, nyangkut di garis bibir, apalagi sudut bibir pecah. Nggak pakai lipstik, pakainya ini."
@@ -57,9 +66,12 @@
    "sec": 12,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜，唇部保持水润。",
+    "id": "Bibir lembap dan segar."
+   },
    "do": {
-    "zh": "展示产品时logo正面朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini dipakai setelah skincare pagi. Keluar rumah males pakai lipstik, pakainya ini aja. Satu tube dua fungsi, hemat banget. Klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu! Ambil sekarang!"

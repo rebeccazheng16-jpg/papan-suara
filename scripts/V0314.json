@@ -6,14 +6,14 @@
   "id": "VEIRFOO krim PDRN"
  },
  "hook": {
-  "zh": "水光霜价格太便宜了",
-  "id": "harga krim PDRN ambyar banget"
+  "zh": "价格离谱太便宜",
+  "id": "harga ambyar banget"
  },
  "src": "TikTok @vviww_",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO PDRN霜带透明盖本体",
-  "id": "krim PDRN VEIRFOO dengan tutup transparan"
+  "zh": "VEIRFOO PDRN霜带盖银管本体，素颜，尽量在明亮干净的室内拍摄。",
+  "id": "Tube silver VEIRFOO PDRN tertutup, bare face, kalau bisa rekam di ruangan yang terang dan bersih."
  },
  "shots": [
   {
@@ -35,8 +35,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Asli nih, di Korea harganya segini loh, harga normalnya memang nggak murah. Tapi kalau kalian checkout-nya sekarang ya, kalian bisa dapat harga yang jauh lebih rendah. Asli, rendah banget sampai nggak masuk akal."
   },
@@ -47,8 +47,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Makanya nih guys, buat kalian mending kalian checkout hari ini aja, karena promo spesialnya bener-bener se-ambyar itu."
   },
@@ -59,8 +59,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Aku takutnya ya, kalau kalian nggak checkout, dia itu balik ke harga normal, guys. Jadi sebelum balik ke harga normal, kalian harus udah checkout. Jadi buruan deh cek keranjang kuning aku sekarang juga, dan langsung di-checkout aja."
   }

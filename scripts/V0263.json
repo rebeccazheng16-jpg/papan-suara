@@ -2,18 +2,18 @@
  "id": "V0263",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 水光油霜 + 钻光粉底霜",
-  "id": "VEIRFOO Pink Bling Bling Cream dan Breathing Cream"
+  "zh": "VEIRFOO水光油霜+钻光粉底霜+SICENARI护唇精华",
+  "id": "VEIRFOO Pink Bling Bling Cream, Breathing Cream, dan SICENARI Lip Serum"
  },
  "hook": {
   "zh": "在书店被要电话的自然裸妆",
-  "id": "Makeup natural biar dimintain nomor telepon di toko buku"
+  "id": "Makeup natural biar dimintain nomor di toko buku"
  },
  "src": "小红书 yrui.rm",
  "cam": "user",
  "prep": {
-  "zh": "素颜，准备好VEIRFOO 水光油霜（粉紫镭射管）、VEIRFOO 钻光粉底霜（淡粉色哑光管）、防晒霜、粉扑、粉底刷、眉笔、卧蚕笔、睫毛膏、眼线笔、散粉、腮红膏、SICENARI 护唇精华（薄荷绿管）。",
-  "id": "Wajah bersih tanpa makeup. Siapkan VEIRFOO Pink Bling Bling Cream (tube pink-ungu), VEIRFOO Breathing Cream (tube pink matte), sunscreen, puff, kuas foundation, pensil alis, pensil aegyo-sal, maskara, eyeliner, bedak tabur, cream blush, dan SICENARI Lip Serum (tube hijau mint)."
+  "zh": "准备好VEIRFOO Pink Bling Bling Cream、VEIRFOO Breathing Cream和SICENARI护唇精华，不化底妆，分清妆前妆后，保持透亮光泽感。",
+  "id": "Siapkan VEIRFOO Pink Bling Bling Cream, VEIRFOO Breathing Cream, dan SICENARI Lip Serum. Wajah polos tanpa makeup di awal."
  },
  "shots": [
   {
@@ -21,7 +21,10 @@
    "sec": 8,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "精致完整妆容",
+    "id": "Makeup lengkap dan natural"
+   },
    "do": {
     "zh": "",
     "id": ""
@@ -34,8 +37,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
+    "zh": "素颜无妆",
+    "id": "Wajah polos tanpa makeup"
    },
    "do": {
     "zh": "",
@@ -49,11 +52,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
+    "zh": "素颜无妆",
+    "id": "Wajah polos tanpa makeup"
    },
    "do": {
-    "zh": "展示产品，标志正面朝向镜头。",
+    "zh": "展示产品时，商标正面要对着镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Pertama, sunscreen yang biasa aku pakai. Terus Pink Bling Bling Cream ini,"
@@ -64,12 +67,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih tanpa makeup"
+    "zh": "素颜无妆转为水光肌",
+    "id": "Dari wajah polos jadi glowing"
    },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "一侧脸抹粉红乳液并轻拍吸收。",
+    "id": "Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
    },
    "lines": "aku tepuk-tepuk, aku ngerasa kulitku kelihatan bening dari dalam, kayak orang yang kulitnya memang bening dari sananya."
   },
@@ -80,10 +83,10 @@
    "broll": false,
    "face": {
     "zh": "水光底妆",
-    "id": "Base makeup dewy"
+    "id": "Kulit glowing dengan base"
    },
    "do": {
-    "zh": "展示产品，标志正面朝向镜头。",
+    "zh": "展示产品时，商标正面要对着镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Breathing Cream foundation ini harus dipakai natural banget ya. Pakai kuas foundation, simetris kiri kanan, ratakan ke seluruh wajah."
@@ -95,7 +98,7 @@
    "broll": false,
    "face": {
     "zh": "水光底妆",
-    "id": "Base makeup dewy"
+    "id": "Kulit glowing dengan base"
    },
    "do": {
     "zh": "",
@@ -110,7 +113,7 @@
    "broll": false,
    "face": {
     "zh": "水光底妆",
-    "id": "Base makeup dewy"
+    "id": "Kulit glowing dengan base"
    },
    "do": {
     "zh": "",
@@ -124,11 +127,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "水光底妆",
-    "id": "Base makeup dewy"
+    "zh": "精致完整妆容",
+    "id": "Makeup lengkap dan natural"
    },
    "do": {
-    "zh": "展示产品，标志正面朝向镜头。",
+    "zh": "展示产品时，商标正面要对着镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Tadaa!"

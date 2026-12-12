@@ -2,18 +2,18 @@
  "id": "V0194",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 水光霜 (Bling Bling Cream)",
+  "zh": "水光霜 Bling Bling Cream",
   "id": "VEIRFOO PDRN Sodium DNA"
  },
  "hook": {
-  "zh": "想要水光肌又怕麻烦，看这个视频",
-  "id": "Kalian yang mau glowing maksimal tapi nggak mau ribet banyak step, tonton video ini sampai selesai."
+  "zh": "如何打造无瑕水光肌",
+  "id": "Moisturizer yang bikin wajah aku glowing"
  },
  "src": "TikTok @mutiaayu_official",
  "cam": "user",
  "prep": {
-  "zh": "产品带透明盖，保持素颜，尽量在暖光房间拍摄。",
-  "id": "Produk dengan tutup transparan, bare face, kalau bisa di kamar dengan lampu hangat."
+  "zh": "VEIRFOO PDRN 水光霜带透明盖，保持素颜，如果可以背景保持暖墙和窗帘。背景虚化。",
+  "id": "Produk VEIRFOO PDRN Sodium DNA dengan tutup transparan. Wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -23,7 +23,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Kalian yang mau glowing maksimal tapi nggak mau ribet banyak step, tonton video ini sampai selesai. Nah, jadi ini dia VEIRFOO PDRN Sodium DNA."
@@ -47,8 +47,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "挤面霜。",
+    "id": "Kelupas maskernya."
    },
    "lines": "Untuk teksturnya dia milky gini, tapi pas diaplikasikan ringan banget dan gampang meresap. Untuk pemakaiannya, aku pakainya tipis aja, terutama di area yang menurut aku mulai gampang kelihatan capek."
   },
@@ -71,7 +71,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Lihat guys, buatku kulitku kelihatan sehat dan glowing. Kalian yang pengen kulit sehat dan glowing, langsung cek keranjang kuning aku ya."
