@@ -2,18 +2,18 @@
  "id": "V0103",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "鎏金蛋白膜 VEIRFOO Golden Mask",
+  "zh": "鎏金蛋白面膜 VEIRFOO Golden Mask",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "不想老太快的女生每天都在用的发光面膜",
-  "id": "Cewek yang nggak mau cepat tua, tiap hari pakai mask glowing ini"
+  "zh": "不想变老的女生每天用这款发光面膜",
+  "id": "Cewek yang nggak mau cepat tua pakai mask glowing ini"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO 鎏金蛋白膜（盖好盖子，正面朝向镜头）、面膜刷。拍摄前保持素颜干净。",
-  "id": "VEIRFOO Golden Mask (tutup rapat, logo menghadap kamera), kuas masker. Wajah bersih polos tanpa makeup sebelum mulai."
+  "zh": "VEIRFOO 鎏金蛋白面膜（盖好盖子）、面膜刷。素颜洗完脸状态。尽量光线明亮均匀。",
+  "id": "VEIRFOO Golden Mask (tutup rapat), kuas masker. Kondisi wajah bersih tanpa makeup. Kalau bisa pencahayaan terang dan merata."
  },
  "shots": [
   {
@@ -23,7 +23,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Cewek yang nggak mau cepat tua, tiap hari pakai mask glowing ini. Ini bukan masker biasa, di dalamnya ada PDRN dan kolagen."
@@ -33,10 +33,13 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah bersih"
+   },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "涂抹面膜。",
+    "id": "Oleskan maskernya ke wajah."
    },
    "lines": "Malam habis cuci muka, oles rata di wajah. Kulitku berasa rata, cerah, dan glowing pas aku pegang. Yang garis halusnya banyak dan kulitnya mulai kendur, makin kerasa."
   },
@@ -46,11 +49,11 @@
    "talk": false,
    "broll": false,
    "face": {
-    "zh": "面部已成膜",
+    "zh": "面膜已成膜",
     "id": "Masker sudah kering di wajah"
    },
    "do": {
-    "zh": "撕下面膜。",
+    "zh": "撕掉面膜。",
     "id": "Kelupas maskernya."
    },
    "lines": ""
@@ -62,7 +65,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Urutan pertama komposisinya Bifida Ferment loh. Bahan andalan merek-merek besar ini. Isinya juga ada PDRN, bahan dari ekstrak salmon, per gramnya aja mahalnya bikin kaget. Terus ada niacinamide, kolagen larut, sama elastin juga."
@@ -74,7 +77,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Mau umur kamu tiga puluh, empat puluh, lima puluh, atau enam puluh. Kalau garis halusnya banyak, kusam karena begadang, kulit kering dan nggak kenyal, langsung beli golden mask ini. Asli brand Korea. Klik keranjang kuning di bawah, worth it banget!"
@@ -85,11 +88,11 @@
    "talk": false,
    "broll": false,
    "face": {
-    "zh": "面部已成膜",
+    "zh": "面膜已成膜",
     "id": "Masker sudah kering di wajah"
    },
    "do": {
-    "zh": "撕下面膜。",
+    "zh": "撕掉面膜。",
     "id": "Kelupas maskernya."
    },
    "lines": ""
