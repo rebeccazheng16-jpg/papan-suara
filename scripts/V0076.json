@@ -2,18 +2,18 @@
  "id": "V0076",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 小紫管素颜霜",
-  "id": "VEIRFOO Tone-up Cream"
+  "zh": "小紫管素颜霜 VEIRFOO Purple Tube Tone-up Cream",
+  "id": "VEIRFOO Tube Ungu"
  },
  "hook": {
-  "zh": "素颜粗糙用它伪造韩系好皮肤",
-  "id": "Muka kusam, pori-pori besar? Pakai tube ungu VEIRFOO."
+  "zh": "告别厚重底妆，韩国素颜霜伪装天生好皮",
+  "id": "Muka kusam dan pori-pori besar? Pakai tone-up cream ini biar kelihatan kayak kulit bagus bawaan lahir."
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "准备 VEIRFOO 小紫管素颜霜，保持素颜干净面容。",
-  "id": "Siapkan VEIRFOO Tone-up Cream, pastikan wajah polos tanpa makeup."
+  "zh": "VEIRFOO素颜霜小紫管（带盖，正面朝向镜头），保持素颜。",
+  "id": "Tube ungu VEIRFOO dengan tutup terpasang, logo menghadap ke depan, wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -21,7 +21,10 @@
    "sec": 7,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜，略显黯沉",
+    "id": "Wajah asli, agak kusam"
+   },
    "do": {
     "zh": "",
     "id": ""
@@ -33,7 +36,10 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah asli"
+   },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -45,7 +51,10 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah asli"
+   },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -57,7 +66,10 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah asli"
+   },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -69,7 +81,10 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah asli"
+   },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -81,7 +96,10 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah asli"
+   },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."

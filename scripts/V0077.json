@@ -2,18 +2,18 @@
  "id": "V0077",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "光感奢润绵密洁面乳 VEIRFOO Cloud Cleanser",
+  "zh": "VEIRFOO 光感奢润绵密洁面乳",
   "id": "VEIRFOO Cloud Cleanser"
  },
  "hook": {
-  "zh": "洗面奶选错导致皮肤越洗越油",
-  "id": "Sabun muka salah bikin kulit makin berminyak"
+  "zh": "洗完脸又干又油，当心洗面奶毁了屏障",
+  "id": "Habis cuci muka ketarik tapi malah gampang berminyak?"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO洁面乳，带盖子，正面朝向镜头。",
-  "id": "VEIRFOO Cloud Cleanser dengan tutupnya, bagian depan menghadap kamera."
+  "zh": "VEIRFOO洁面乳，瓶盖朝上，正面朝向镜头。",
+  "id": "Tube VEIRFOO Cloud Cleanser, tutup di atas, logo depan menghadap kamera."
  },
  "shots": [
   {
@@ -32,7 +32,7 @@
    "n": 2,
    "sec": 12,
    "talk": true,
-   "broll": false,
+   "broll": true,
    "face": null,
    "do": {
     "zh": "",
@@ -68,7 +68,7 @@
    "n": 5,
    "sec": 10,
    "talk": true,
-   "broll": false,
+   "broll": true,
    "face": null,
    "do": {
     "zh": "",
@@ -80,7 +80,7 @@
    "n": 6,
    "sec": 11,
    "talk": true,
-   "broll": false,
+   "broll": true,
    "face": null,
    "do": {
     "zh": "",

@@ -1606,8 +1606,8 @@
     "id": "VEIRFOO PDRN Twin Eye Cream"
    },
    "hook": {
-    "zh": "眼周抗老，从根源解决眼部问题",
-    "id": "Anti-aging area mata, atasi masalah mata dari akarnya"
+    "zh": "每天玩手机眼,角细纹越来越深怎么办？",
+    "id": "Atasi garis halus di ujung mata akibat main HP"
    },
    "src": "",
    "shots": 7,
@@ -1619,12 +1619,12 @@
    "id": "V0077",
    "brand": "VEIRFOO",
    "product": {
-    "zh": "光感奢润绵密洁面乳 VEIRFOO Cloud Cleanser",
+    "zh": "VEIRFOO 光感奢润绵密洁面乳",
     "id": "VEIRFOO Cloud Cleanser"
    },
    "hook": {
-    "zh": "洗面奶选错导致皮肤越洗越油",
-    "id": "Sabun muka salah bikin kulit makin berminyak"
+    "zh": "洗完脸又干又油，当心洗面奶毁了屏障",
+    "id": "Habis cuci muka ketarik tapi malah gampang berminyak?"
    },
    "src": "",
    "shots": 7,
@@ -1636,12 +1636,12 @@
    "id": "V0076",
    "brand": "VEIRFOO",
    "product": {
-    "zh": "VEIRFOO 小紫管素颜霜",
-    "id": "VEIRFOO Tone-up Cream"
+    "zh": "小紫管素颜霜 VEIRFOO Purple Tube Tone-up Cream",
+    "id": "VEIRFOO Tube Ungu"
    },
    "hook": {
-    "zh": "素颜粗糙用它伪造韩系好皮肤",
-    "id": "Muka kusam, pori-pori besar? Pakai tube ungu VEIRFOO."
+    "zh": "告别厚重底妆，韩国素颜霜伪装天生好皮",
+    "id": "Muka kusam dan pori-pori besar? Pakai tone-up cream ini biar kelihatan kayak kulit bagus bawaan lahir."
    },
    "src": "",
    "shots": 6,
@@ -1793,8 +1793,8 @@
     "id": "VEIRFOO Sodium DNA Collagen Mask"
    },
    "hook": {
-    "zh": "在家也能做的韩国医美级护理",
-    "id": "Perawatan ala klinik Korea, tapi di rumah aja"
+    "zh": "自制韩国水光肌，撕开面膜那一刻惊艳了",
+    "id": "Mengelupas masker jadi glowing ala klinik Korea"
    },
    "src": "",
    "shots": 3,
@@ -1840,12 +1840,12 @@
    "id": "V0017",
    "brand": "VEIRFOO",
    "product": {
-    "zh": "素颜霜 (Sodium DNA Firming Tone-Up Primer)",
+    "zh": "VEIRFOO 素颜霜 (Sodium DNA Firming Tone-Up Primer)",
     "id": "VEIRFOO Tone-Up Primer"
    },
    "hook": {
-    "zh": "韩国人的底妆秘密",
-    "id": "Rahasia base makeup orang Korea"
+    "zh": "韩国底妆太绝了",
+    "id": "Orang Korea jago soal base makeup"
    },
    "src": "",
    "shots": 2,
@@ -1861,8 +1861,8 @@
     "id": "VEIRFOO Blingbling Cream"
    },
    "hook": {
-    "zh": "一抹打造韩式水光肌",
-    "id": "Cara gampang dapetin glass skin ala Korea"
+    "zh": "轻松打造韩系水光肌",
+    "id": "Dapetin glass skin ala Korea"
    },
    "src": "",
    "shots": 2,
@@ -1878,7 +1878,7 @@
     "id": "VEIRFOO Blingbling Cream"
    },
    "hook": {
-    "zh": "韩系水光肌秘密",
+    "zh": "韩系素颜水光肌秘诀",
     "id": "rahasia glass skin ala cewek Korea"
    },
    "src": "",
@@ -1891,12 +1891,12 @@
    "id": "V0013",
    "brand": "VEIRFOO",
    "product": {
-    "zh": "素颜霜 Sodium DNA Firming Tone-Up Primer",
+    "zh": "VEIRFOO 素颜霜 (Sodium DNA Firming Tone-Up Primer)",
     "id": "VEIRFOO Sodium DNA Primer"
    },
    "hook": {
-    "zh": "别再买贵价妆前乳了",
-    "id": "Stop beli primer mahal!"
+    "zh": "别再买贵的素颜霜了",
+    "id": "Stop dulu beli primer mahal!"
    },
    "src": "",
    "shots": 5,

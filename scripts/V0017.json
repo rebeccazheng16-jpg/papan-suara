@@ -2,31 +2,32 @@
  "id": "V0017",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "素颜霜 (Sodium DNA Firming Tone-Up Primer)",
+  "zh": "VEIRFOO 素颜霜 (Sodium DNA Firming Tone-Up Primer)",
   "id": "VEIRFOO Tone-Up Primer"
  },
  "hook": {
-  "zh": "韩国人的底妆秘密",
-  "id": "Rahasia base makeup orang Korea"
+  "zh": "韩国底妆太绝了",
+  "id": "Orang Korea jago soal base makeup"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO 素颜霜。素颜无妆。",
-  "id": "VEIRFOO Tone-Up Primer. Muka polos tanpa makeup."
+  "zh": "准备 VEIRFOO 素颜霜，保持素颜无妆状态。",
+  "id": "Sediakan VEIRFOO Tone-Up Primer, pastikan wajah polos tanpa makeup."
  },
  "shots": [
   {
    "n": 1,
    "sec": 11,
    "talk": true,
+   "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Muka polos"
+    "zh": "素颜，双颊自然略显暗沉",
+    "id": "Wajah polos, kedua pipi natural agak kusam"
    },
    "do": {
-    "zh": "一边脸涂了一边没涂，这样能看出区别。",
-    "id": "Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
+    "zh": "",
+    "id": ""
    },
    "lines": "Astaga… beneran sih, orang Korea emang jago banget soal base makeup! Baru makeup dikit udah cakey, nggak makeup malah kelihatan kusam… Makanya wajib cobain VEIRFOO Tone-Up Primer dari Korea. Aku suka banget hasilnya!"
   },
@@ -34,13 +35,14 @@
    "n": 2,
    "sec": 15,
    "talk": true,
+   "broll": false,
    "face": {
-    "zh": "已涂上素颜霜",
-    "id": "Muka sudah pakai primer"
+    "zh": "右半脸已涂抹素颜霜",
+    "id": "Sisi kanan wajah sudah dipakai primer"
    },
    "do": {
-    "zh": "向镜头展示产品。做半脸对比，一边用产品，另一边不用。",
-    "id": "Tunjukkan produknya ke kamera. Buat perbandingan setengah muka, satu sisi pakai produk, sisi lain tidak."
+    "zh": "展示产品时商标朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Satu tube ini punya tiga kandungan brightening dan multi-peptide, ibarat vitamin buat kulit. Lihat deh, creamy banget teksturnya! Lihat deh, kulitku berasa tetap flawless! Satu tube ini punya empat fungsi sekaligus: primer, tone-up, cover, dan glow. Original Korea, harganya cuma segini. Cek keranjang kuning di bawah, ya!"
   }
