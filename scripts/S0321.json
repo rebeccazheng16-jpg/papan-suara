@@ -2,18 +2,18 @@
  "id": "S0321",
  "brand": "SICENARI",
  "product": {
-  "zh": "SICENARI DNA胶原水光淡纹护唇精华",
-  "id": "SICENARI Lip Serum"
+  "zh": "SICENARI DNA钠胶原水光淡纹护唇精华",
+  "id": "Sicenari Lip Serum"
  },
  "hook": {
-  "zh": "寻找水光变色润唇精华",
-  "id": "Cari lip serum yang lembap dan ada warnanya"
+  "zh": "寻找带色彩的水光润唇精华",
+  "id": "Cari lip serum yang ada warnanya"
  },
  "src": "TikTok @fernlaksikaaa",
  "cam": "user",
  "prep": {
-  "zh": "SICENARI护唇精华（开盖斜口头，正面朝镜头），素颜无唇膏。",
-  "id": "Lip serum SICENARI, bibir polos tanpa makeup."
+  "zh": "SICENARI护唇精华（开盖露斜口头），素颜。如果可以，在采光柔和的室内自然光下拍摄。",
+  "id": "Sicenari lip serum, bare face. Kalau bisa, rekam di ruangan dengan cahaya natural yang lembut."
  },
  "shots": [
   {
@@ -21,10 +21,7 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，唇部饱满有光泽",
-    "id": "Bibir polos, lembap dan glossy"
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -38,8 +35,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Dioles juga nggak nyangkut di garis bibir sama sekali! Ini dia, lip serum terbaru dari SICENARI, asli Korea, aku juga baru pertama kali coba."
   },
@@ -50,8 +47,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Warnanya ngikutin warna bibirku sendiri, jadi tiap orang beda-beda. Cantik banget, pink alami dari bibirku sendiri, aku ngerasa wajahku langsung keliatan lebih fresh. Ini baru sekali oles loh."
   },

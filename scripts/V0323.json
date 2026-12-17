@@ -1,0 +1,127 @@
+{
+ "id": "V0323",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "水光胶原蛋白膜 (Hydraglow Collagen Mask)",
+  "id": "VEIRFOO Hydraglow Collagen Mask"
+ },
+ "hook": {
+  "zh": "睡姿竟然会让脸变老",
+  "id": "Posisi tidur bikin wajah cepet tua"
+ },
+ "src": "@beliicia",
+ "cam": "user",
+ "prep": {
+  "zh": "素颜，无需化妆；准备银管胶原膜、面膜刷。",
+  "id": "Bare face tanpa makeup, siapkan produk VEIRFOO Hydraglow Collagen Mask dan kuas."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 9,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜，夜间枕头上。",
+    "id": "Bare face di atas bantal."
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Aku kasih tahu ya, wajah kamu cepet tua karena posisi tidur kamu. Bayangin kulit kamu ketekuk kayak gini berjam-jam. Bangun-bangun auto nambah kerutan di sini, di sini, semuanya."
+  },
+  {
+   "n": 2,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜，黑窗帘前坐姿。",
+    "id": "Bare face duduk di depan tirai hitam."
+   },
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Tahu nggak, di wajah kita ada yang namanya muscle memory. Kalau tidur terus ketekuk kayak gini, lama-lama bisa jadi kerutan, apalagi di smile line sama dahi."
+  },
+  {
+   "n": 3,
+   "sec": 10,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜，额头和两颊已涂白霜。",
+    "id": "Wajah dengan krim putih di dahi dan pipi."
+   },
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Nah, cara yang aku temuin buat ngunci skincare selama tidur itu apa? Ini dia, VEIRFOO Hydraglow Collagen Mask. Isinya kolagen dari Korea, ada PDRN juga, bahan berharga dari ekstrak salmon."
+  },
+  {
+   "n": 4,
+   "sec": 6,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜，全脸已刷白膏。",
+    "id": "Wajah rata dengan krim putih."
+   },
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Pas di-peel off nggak sakit, kulit sensitif juga bisa pakai. Oles rata kayak gini, diemin dulu ya."
+  },
+  {
+   "n": 5,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "成膜收干状态。",
+    "id": "Film kolagen mengering bening di wajah."
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Nggak lama wajahku mulai kerasa kenceng, aku masih bisa ngomong. Dia butuh empat puluh menit buat jadi bening, jadi aku tiduran dulu ya. See you!"
+  },
+  {
+   "n": 6,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "脸上覆有干透的高反光亮膜。",
+    "id": "Wajah tertutup film kolagen kering berkilau."
+   },
+   "do": {
+    "zh": "撕开面膜。",
+    "id": "Kelupas maskernya."
+   },
+   "lines": "Aku udah bangun, guys! Udah kering dan bening, langsung aja kita peel off. Wuuuh, satisfying banget! Nggak sakit sama sekali loh guys."
+  },
+  {
+   "n": 7,
+   "sec": 11,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "撕膜后水光素颜。",
+    "id": "Wajah bersih glowing setelah dikelupas."
+   },
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Ya ampun, abis dilepas aku ngerasa kulitku glowing kayak glas skin. VEIRFOO Hydraglow Collagen Mask ini, aku udah nyetok saking sukanya. Cobain! Klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu!"
+  }
+ ],
+ "na": false,
+ "source": "h3"
+}

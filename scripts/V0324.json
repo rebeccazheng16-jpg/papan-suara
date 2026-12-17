@@ -1,0 +1,58 @@
+{
+ "id": "V0324",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "VEIRFOO 钻光粉底霜",
+  "id": "VEIRFOO Breathing Cream"
+ },
+ "hook": {
+  "zh": "小猫追车质问主人为何不用粉底霜",
+  "id": "Kucing kejar mobil tanya kenapa nggak pakai Breathing Cream"
+ },
+ "src": "",
+ "cam": "user",
+ "prep": {
+  "zh": "需要准备VEIRFOO粉底霜，保持盖子完好、正面朝向镜头，如果可以的话放在光线好的地方。",
+  "id": "Siapkan tube VEIRFOO Breathing Cream, tutup terpasang dan logo menghadap ke depan."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 5,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Tuan, Tuan! Bukannya kamu bilang paling suka VEIRFOO Breathing Cream? Kok malah pergi sih?"
+  },
+  {
+   "n": 2,
+   "sec": 12,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Kamu sendiri yang bilang, aku campur ke foundation-ku, seharian di ruangan AC, aku ngerasa touch up-nya nggak cakey. Di Korea harganya segini loh. Klik keranjang kuning di kiri bawah, cek ada harga diskon spesial buat kamu!"
+  },
+  {
+   "n": 3,
+   "sec": 5,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Tuan, jadi selama ini kamu bohongin aku ya? Lihat aku sekali lagi dong, Tuan!"
+  }
+ ],
+ "na": true,
+ "source": "h3"
+}

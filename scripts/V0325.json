@@ -1,0 +1,154 @@
+{
+ "id": "V0325",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "小紫管素颜霜 Purple Tube",
+  "id": "VEIRFOO Purple Tube"
+ },
+ "hook": {
+  "zh": "新加坡街头路人当场试用素颜霜",
+  "id": "Random strangers try our VEIRFOO Purple Tube in Singapore"
+ },
+ "src": "TikTok @elementsofcho",
+ "cam": "user",
+ "prep": {
+  "zh": "VEIRFOO小紫管素颜霜，保持素颜，尽量在光线明亮的地方拍摄。",
+  "id": "VEIRFOO Purple Tube, bare face, kalau bisa rekam di tempat yang terang."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜略显暗沉",
+    "id": "Bare face"
+   },
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Wah, langsung bagus banget!"
+  },
+  {
+   "n": 2,
+   "sec": 6,
+   "talk": false,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": ""
+  },
+  {
+   "n": 3,
+   "sec": 4,
+   "talk": false,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": ""
+  },
+  {
+   "n": 4,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Eh, orang Indo juga ya? Selamat datang di Singapura!"
+  },
+  {
+   "n": 5,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "素颜略显暗沉",
+    "id": "Bare face"
+   },
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Boleh deh! Eh, enak banget ya."
+  },
+  {
+   "n": 6,
+   "sec": 6,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "右侧脸已涂抹素颜霜，呈现水光感",
+    "id": "Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
+   },
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Aku suka deh, berasa seger banget, nggak lengket sama sekali, kulitku jadi kelihatan lebih glowing. Makasih ya!"
+  },
+  {
+   "n": 7,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": {
+    "zh": "面部已涂抹素颜霜",
+    "id": "Satu sisi wajah sudah dipakai, sisi satunya belum, biar bedanya kelihatan."
+   },
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Wah, aku ngerasa lembap banget, terus adem juga di kulit."
+  },
+  {
+   "n": 8,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Padahal lagi panas-panas gini lho?"
+  },
+  {
+   "n": 9,
+   "sec": 15,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Iya, panas gini kan bikin keringetan, tapi pas aku pakai ini, mukaku nggak berasa sumpek sama sekali, malah seger dan nyaman banget. Terus pas aku lagi di ruangan AC yang kering, aku ngerasa ini lembap banget, kulitku beneran berasa terhidrasi."
+  },
+  {
+   "n": 10,
+   "sec": 15,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "Nah, itu tadi reaksi jujur orang-orang Indo yang ketemu di Singapura, keren banget kan? Kalau kalian penasaran sebagus apa VEIRFOO Purple Tube ini, langsung klik keranjang kuning di kiri bawah ya, mumpung lagi ada promo spesial buat kalian!"
+  }
+ ],
+ "na": false,
+ "source": "h3"
+}

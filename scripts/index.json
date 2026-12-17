@@ -1,6 +1,57 @@
 {
  "scripts": [
   {
+   "id": "V0325",
+   "brand": "VEIRFOO",
+   "product": {
+    "zh": "小紫管素颜霜 Purple Tube",
+    "id": "VEIRFOO Purple Tube"
+   },
+   "hook": {
+    "zh": "新加坡街头路人当场试用素颜霜",
+    "id": "Random strangers try our VEIRFOO Purple Tube in Singapore"
+   },
+   "src": "TikTok @elementsofcho",
+   "shots": 10,
+   "sec": 66,
+   "na": false,
+   "source": "h3"
+  },
+  {
+   "id": "V0324",
+   "brand": "VEIRFOO",
+   "product": {
+    "zh": "VEIRFOO 钻光粉底霜",
+    "id": "VEIRFOO Breathing Cream"
+   },
+   "hook": {
+    "zh": "小猫追车质问主人为何不用粉底霜",
+    "id": "Kucing kejar mobil tanya kenapa nggak pakai Breathing Cream"
+   },
+   "src": "",
+   "shots": 3,
+   "sec": 22,
+   "na": true,
+   "source": "h3"
+  },
+  {
+   "id": "V0323",
+   "brand": "VEIRFOO",
+   "product": {
+    "zh": "水光胶原蛋白膜 (Hydraglow Collagen Mask)",
+    "id": "VEIRFOO Hydraglow Collagen Mask"
+   },
+   "hook": {
+    "zh": "睡姿竟然会让脸变老",
+    "id": "Posisi tidur bikin wajah cepet tua"
+   },
+   "src": "@beliicia",
+   "shots": 7,
+   "sec": 60,
+   "na": false,
+   "source": "h3"
+  },
+  {
    "id": "V0316",
    "brand": "VEIRFOO",
    "product": {
@@ -1942,12 +1993,12 @@
    "id": "S0321",
    "brand": "SICENARI",
    "product": {
-    "zh": "SICENARI DNA胶原水光淡纹护唇精华",
-    "id": "SICENARI Lip Serum"
+    "zh": "SICENARI DNA钠胶原水光淡纹护唇精华",
+    "id": "Sicenari Lip Serum"
    },
    "hook": {
-    "zh": "寻找水光变色润唇精华",
-    "id": "Cari lip serum yang lembap dan ada warnanya"
+    "zh": "寻找带色彩的水光润唇精华",
+    "id": "Cari lip serum yang ada warnanya"
    },
    "src": "TikTok @fernlaksikaaa",
    "shots": 5,
