@@ -2,18 +2,18 @@
  "id": "V0326",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "水光霜 (VEIRFOO Bling Bling Cream #15)",
+  "zh": "水光霜 VEIRFOO Bling Bling Cream",
   "id": "VEIRFOO Bling Bling Cream"
  },
  "hook": {
-  "zh": "服装店买衣服砍价砍到大老板",
-  "id": "Nego baju di butik sampai ketemu bos besar"
+  "zh": "高冷老板极限砍价反转亮出水光霜",
+  "id": "Nego harga mantel mewah sampai boss tunduk"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "带盖子的产品，正面朝向镜头。",
-  "id": "Produk VEIRFOO Bling Bling Cream dengan tutupnya, bagian depan menghadap kamera."
+  "zh": "把 VEIRFOO Bling Bling Cream 的瓶盖盖好，正面标签对着镜头。",
+  "id": "Produk VEIRFOO Bling Bling Cream dengan tutup terpasang dan logo menghadap ke depan."
  },
  "shots": [
   {
@@ -80,10 +80,10 @@
    "n": 6,
    "sec": 5,
    "talk": false,
-   "broll": true,
+   "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时，商标正面朝向镜头。",
+    "zh": "展示产品时，商标要正对着镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": ""

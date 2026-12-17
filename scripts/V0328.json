@@ -1,0 +1,190 @@
+{
+ "id": "V0328",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "VEIRFOO 水光霜",
+  "id": "VEIRFOO Bling Bling Cream"
+ },
+ "hook": {
+  "zh": "AI 时代，谁还自己动手",
+  "id": "Zaman AI, siapa yang masih..."
+ },
+ "src": "",
+ "cam": "user",
+ "prep": {
+  "zh": "素颜，无需准备其他道具。",
+  "id": "Bare face, tidak perlu properti."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 5,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Mama kamu kan sebentar lagi ulang tahun, mau kasih ucapan apa buat Mama?"
+  },
+  {
+   "n": 2,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Gemini, tuliskan ucapan ulang tahun buat mamaku, seratus kata, yang puitis ya. Udah kukirim. Zaman AI, siapa yang masih nulis kartu ucapan?"
+  },
+  {
+   "n": 3,
+   "sec": 5,
+   "talk": false,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": ""
+  },
+  {
+   "n": 4,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Gemini, gambar anjing ini jadi sketsa pensil."
+  },
+  {
+   "n": 5,
+   "sec": 4,
+   "talk": false,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": ""
+  },
+  {
+   "n": 6,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Zaman AI, siapa yang masih gambar pakai tangan?"
+  },
+  {
+   "n": 7,
+   "sec": 4,
+   "talk": false,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": ""
+  },
+  {
+   "n": 8,
+   "sec": 6,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Sayang, weekend ini ajak Lala foto keluarga di studio yuk, Lala udah tambah tinggi setengah kepala loh."
+  },
+  {
+   "n": 9,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Gemini, edit foto keluarga kami bertiga, bikin tiga gaya yang beda."
+  },
+  {
+   "n": 10,
+   "sec": 4,
+   "talk": false,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": ""
+  },
+  {
+   "n": 11,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Zaman AI, siapa yang masih buang duit ke studio foto?"
+  },
+  {
+   "n": 12,
+   "sec": 5,
+   "talk": false,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": ""
+  },
+  {
+   "n": 13,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Sayang, mukaku kusut banget habis begadang, besok harus ketemu klien!"
+  },
+  {
+   "n": 14,
+   "sec": 7,
+   "talk": false,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时标志要正对镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": ""
+  }
+ ],
+ "na": false,
+ "source": "h3"
+}
