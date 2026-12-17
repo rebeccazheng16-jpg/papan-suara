@@ -1,6 +1,40 @@
 {
  "scripts": [
   {
+   "id": "V0327",
+   "brand": "VEIRFOO",
+   "product": {
+    "zh": "粉水光油霜 Pink Bling Bling Cream",
+    "id": "VEIRFOO Pink Bling Bling Cream"
+   },
+   "hook": {
+    "zh": "绝美武侠风：深夜刺客突袭，却被素颜女生的水光肌隐形护盾直接反弹！",
+    "id": "Malam-malam diserang ninja tapi mental sendiri kena perisai kulit glowing!"
+   },
+   "src": "",
+   "shots": 8,
+   "sec": 44,
+   "na": false,
+   "source": "h3"
+  },
+  {
+   "id": "V0326",
+   "brand": "VEIRFOO",
+   "product": {
+    "zh": "水光霜 (VEIRFOO Bling Bling Cream #15)",
+    "id": "VEIRFOO Bling Bling Cream"
+   },
+   "hook": {
+    "zh": "服装店买衣服砍价砍到大老板",
+    "id": "Nego baju di butik sampai ketemu bos besar"
+   },
+   "src": "",
+   "shots": 6,
+   "sec": 43,
+   "na": false,
+   "source": "h3"
+  },
+  {
    "id": "V0325",
    "brand": "VEIRFOO",
    "product": {

@@ -1,0 +1,118 @@
+{
+ "id": "V0327",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "粉水光油霜 Pink Bling Bling Cream",
+  "id": "VEIRFOO Pink Bling Bling Cream"
+ },
+ "hook": {
+  "zh": "绝美武侠风：深夜刺客突袭，却被素颜女生的水光肌隐形护盾直接反弹！",
+  "id": "Malam-malam diserang ninja tapi mental sendiri kena perisai kulit glowing!"
+ },
+ "src": "",
+ "cam": "user",
+ "prep": {
+  "zh": "请准备 VEIRFOO 粉水光油霜产品，瓶盖拧紧、正面朝向镜头。",
+  "id": "Siapkan VEIRFOO Pink Bling Bling Cream dengan tutup terpasang dan logo menghadap depan."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Sasaran sudah tertidur. Bergerak!"
+  },
+  {
+   "n": 2,
+   "sec": 6,
+   "talk": false,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": ""
+  },
+  {
+   "n": 3,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Perisai tenaga dalam!"
+  },
+  {
+   "n": 4,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Orang ini bahkan sambil tidur masih bisa mengalirkan tenaga pelindung sekuat ini. Kakak seperguruan, ilmunya tak terukur. Lebih baik kita mundur saja."
+  },
+  {
+   "n": 5,
+   "sec": 5,
+   "talk": false,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": ""
+  },
+  {
+   "n": 6,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Gawat, ada jebakan!"
+  },
+  {
+   "n": 7,
+   "sec": 8,
+   "talk": false,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": ""
+  },
+  {
+   "n": 8,
+   "sec": 5,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": "VEIRFOO Pink Bling Bling Cream. Perisai tak terlihat, kulitku berasa glowing sepanjang malam."
+  }
+ ],
+ "na": false,
+ "source": "h3"
+}

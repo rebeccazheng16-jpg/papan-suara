@@ -1,0 +1,94 @@
+{
+ "id": "V0326",
+ "brand": "VEIRFOO",
+ "product": {
+  "zh": "水光霜 (VEIRFOO Bling Bling Cream #15)",
+  "id": "VEIRFOO Bling Bling Cream"
+ },
+ "hook": {
+  "zh": "服装店买衣服砍价砍到大老板",
+  "id": "Nego baju di butik sampai ketemu bos besar"
+ },
+ "src": "",
+ "cam": "user",
+ "prep": {
+  "zh": "带盖子的产品，正面朝向镜头。",
+  "id": "Produk VEIRFOO Bling Bling Cream dengan tutupnya, bagian depan menghadap kamera."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "sec": 10,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Nona, cantik banget pakai mantel ini. Kelihatan banget anak sultan. Yang ini nggak murah loh. Nona, ini brand besar loh. Nona harus tanya atasan, saya nggak bisa putuskan."
+  },
+  {
+   "n": 2,
+   "sec": 8,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Bungkus aja. Mahal ya? Banting harga, jual nggak? Jual nggak sih? Atasan yang mana? Makin besar makin bagus."
+  },
+  {
+   "n": 3,
+   "sec": 12,
+   "talk": false,
+   "broll": true,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": ""
+  },
+  {
+   "n": 4,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Halo. Banting harga, jual nggak? Banting harga, jual nggak?"
+  },
+  {
+   "n": 5,
+   "sec": 4,
+   "talk": true,
+   "broll": false,
+   "face": null,
+   "do": {
+    "zh": "",
+    "id": ""
+   },
+   "lines": "Jual, jual."
+  },
+  {
+   "n": 6,
+   "sec": 5,
+   "talk": false,
+   "broll": true,
+   "face": null,
+   "do": {
+    "zh": "展示产品时，商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+   },
+   "lines": ""
+  }
+ ],
+ "na": false,
+ "source": "h3"
+}
