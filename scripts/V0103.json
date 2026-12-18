@@ -6,14 +6,14 @@
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "不想变老的女生每天用这款发光面膜",
-  "id": "Cewek yang nggak mau cepat tua pakai mask glowing ini"
+  "zh": "不想老得快的女生每天敷这个发光面膜",
+  "id": "Cewek yang nggak mau cepat tua, tiap hari pakai mask glowing ini"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO 鎏金蛋白面膜（盖好盖子）、面膜刷。素颜洗完脸状态。尽量光线明亮均匀。",
-  "id": "VEIRFOO Golden Mask (tutup rapat), kuas masker. Kondisi wajah bersih tanpa makeup. Kalau bisa pencahayaan terang dan merata."
+  "zh": "VEIRFOO 鎏金蛋白面膜（盖好盖子、正面朝前）、面膜刷。尽量在光线明亮的地方拍。",
+  "id": "VEIRFOO Golden Mask tertutup rapat dan logo depan menghadap kamera, kuas masker. Kalau bisa di tempat dengan pencahayaan terang."
  },
  "shots": [
   {
@@ -34,11 +34,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜",
-    "id": "Wajah bersih"
+    "zh": "素颜无妆",
+    "id": "Wajah polos tanpa makeup"
    },
    "do": {
-    "zh": "涂抹面膜。",
+    "zh": "把面膜涂抹在脸上。",
     "id": "Oleskan maskernya ke wajah."
    },
    "lines": "Malam habis cuci muka, oles rata di wajah. Kulitku berasa rata, cerah, dan glowing pas aku pegang. Yang garis halusnya banyak dan kulitnya mulai kendur, makin kerasa."
@@ -49,8 +49,8 @@
    "talk": false,
    "broll": false,
    "face": {
-    "zh": "面膜已成膜",
-    "id": "Masker sudah kering di wajah"
+    "zh": "面膜已干透成膜",
+    "id": "Masker sudah kering membentuk lapisan"
    },
    "do": {
     "zh": "撕掉面膜。",
@@ -88,8 +88,8 @@
    "talk": false,
    "broll": false,
    "face": {
-    "zh": "面膜已成膜",
-    "id": "Masker sudah kering di wajah"
+    "zh": "面膜已干透成膜",
+    "id": "Masker sudah kering membentuk lapisan"
    },
    "do": {
     "zh": "撕掉面膜。",
