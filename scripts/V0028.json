@@ -3,17 +3,17 @@
  "brand": "VEIRFOO",
  "product": {
   "zh": "水光胶原蛋白面膜 Sodium DNA Water Light Collagen Mask",
-  "id": "VEIRFOO Sodium DNA Collagen Mask"
+  "id": "VEIRFOO Sodium DNA Water Light Collagen Mask"
  },
  "hook": {
-  "zh": "自制韩国水光肌，撕开面膜那一刻惊艳了",
-  "id": "Mengelupas masker jadi glowing ala klinik Korea"
+  "zh": "韩国诊所同款水光面膜在家撕拉测评",
+  "id": "Perawatan ala klinik Korea, sekarang bisa dilakukan di rumah."
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "带盖子的 VEIRFOO 银色软管面膜产品，正面标签朝向镜头。素颜，不需要夸张的妆容。天然柔和的光线，背景随意。",
-  "id": "Produk masker VEIRFOO tube silver dengan tutupnya, logo depan menghadap kamera. Wajah bare face tanpa makeup tebal. Kalau bisa, rekam di dekat jendela dengan cahaya alami."
+  "zh": "VEIRFOO面膜产品（瓶盖朝上，正面朝向镜头），涂抹刷，保持素颜干净皮肤。",
+  "id": "Produk masker VEIRFOO (tutup tertutup, logo depan menghadap kamera), kuas, wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -22,12 +22,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上已经敷好一层干透的几近透明的面膜成膜",
-    "id": "Sudah pakai lapisan masker kering transparan di wajah"
+    "zh": "脸上已经敷好一层干透发亮的透明面膜膜布",
+    "id": "Wajah sudah tertutup lapisan masker transparan yang kering dan mengkilap"
    },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Guys, kok pas mengelupas malah satisfying banget? Aku ngerasa kulitku lebih cerah loh. Ini Sodium DNA Collagen Mask dari VEIRFOO, brand Korea. Teksturnya creamy putih seperti yogurt, lembut banget."
   },
@@ -35,7 +35,7 @@
    "n": 2,
    "sec": 12,
    "talk": true,
-   "broll": true,
+   "broll": false,
    "face": null,
    "do": {
     "zh": "",
@@ -50,7 +50,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时，商标正面要朝向镜头。",
+    "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Oles tebal pakai kuasnya, tunggu sampai kering. Pas udah dilupas, kulitku berasa lebih cerah dan glowing! Perawatan ala klinik Korea, tapi bisa dilakukan sendiri di rumah. Cek keranjang kuning di bawah, ya!"

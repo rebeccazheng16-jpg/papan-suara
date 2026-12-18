@@ -2,18 +2,18 @@
  "id": "S0132",
  "brand": "SICENARI",
  "product": {
-  "zh": "SICENARI 胶原炮水光面膜袋装",
-  "id": "Sicenari Pouch"
+  "zh": "SICENARI 袋装面膜",
+  "id": "Sicenari Masker Pouch"
  },
  "hook": {
-  "zh": "沙漠干皮敷它直接灌满水",
-  "id": "Masker anti kering"
+  "zh": "平价大袋装水光修护面膜",
+  "id": "Masker Pouch Sicenari"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "素颜，备好 SICENARI 21片装面膜袋，封口朝上。",
-  "id": "Bare face, pouch Sicenari 21 lembar, posisi tertutup."
+  "zh": "请准备 SICENARI 袋装面膜，保持素颜。",
+  "id": "Siapkan masker pouch Sicenari, pastikan wajah polos tanpa makeup."
  },
  "shots": [
   {
@@ -45,7 +45,10 @@
    "sec": 14,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah polos"
+   },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -56,7 +59,7 @@
    "n": 4,
    "sec": 9,
    "talk": true,
-   "broll": false,
+   "broll": true,
    "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
@@ -69,7 +72,10 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah polos"
+   },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -81,7 +87,10 @@
    "sec": 13,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah polos"
+   },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."

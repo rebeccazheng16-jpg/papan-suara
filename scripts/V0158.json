@@ -2,18 +2,18 @@
  "id": "V0158",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 鎏金蛋白膜",
+  "zh": "VEIRFOO 鎏金蛋白膜 Golden Mask",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "用完直接变成透亮新皮肤",
+  "zh": "涂抹式PDRN面膜，不用去美容院也能轻松拥有灯泡肌",
   "id": "Langsung jadi kulit baruu glowing"
  },
  "src": "TikTok @shannondorothea",
  "cam": "user",
  "prep": {
-  "zh": "素颜，带有盖子且正面朝向镜头的 VEIRFOO 鎏金蛋白膜，刷子。",
-  "id": "Bare face, VEIRFOO Golden Mask dengan tutup tertutup dan logo menghadap ke depan, kuas."
+  "zh": "VEIRFOO鎏金蛋白膜产品，质地轻薄刷子一把，素颜状态。",
+  "id": "Produk VEIRFOO Golden Mask, kuas masker, wajah polos tanpa makeup."
  },
  "shots": [
   {
@@ -23,7 +23,7 @@
    "broll": false,
    "face": {
     "zh": "满脸点涂密集膏体",
-    "id": "Penuh titik-titik krim di seluruh wajah"
+    "id": "Wajah penuh totolan krim kecil"
    },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
@@ -37,8 +37,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "满脸涂抹均匀的乳白色膏体",
-    "id": "Wajah tertutup rata lapisan krim putih susu"
+    "zh": "膏体已均匀涂抹在脸上",
+    "id": "Wajah sudah rata tertutup masker"
    },
    "do": {
     "zh": "",
@@ -52,11 +52,11 @@
    "talk": false,
    "broll": false,
    "face": {
-    "zh": "满脸成膜状态",
-    "id": "Wajah tertutup masker yang sudah kering"
+    "zh": "成膜干燥后的紧致透亮状态",
+    "id": "Wajah tertutup lapisan bening yang kering"
    },
    "do": {
-    "zh": "从额头到下巴整片撕下乳白色蛋白膜。",
+    "zh": "撕下整个蛋白面膜",
     "id": "Kelupas maskernya."
    },
    "lines": ""
@@ -67,8 +67,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "撕膜后清透干净的素颜",
-    "id": "Wajah bersih dan glowing setelah lepas masker"
+    "zh": "撕膜后素颜清透发光皮肤",
+    "id": "Kulit bersih setelah lepas masker"
    },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
@@ -82,12 +82,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "撕膜后清透干净的素颜",
-    "id": "Wajah bersih dan glowing setelah lepas masker"
+    "zh": "撕膜后水润透亮皮肤",
+    "id": "Wajah bersih dan glowing"
    },
    "do": {
-    "zh": "按压面颊展示弹润感。",
-    "id": "Tekan pipi pas bilang kenyal."
+    "zh": "展示产品时 logo 正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Biasanya kadar PDRN di masker tuh nggak setinggi ini. Bayangin, padahal ini cuma masker loh. Aku pegang juga berasa kenyal-kenyal. Isinya juga lumayan banyak, makanya cobain deh, nggak bakal nyesel."
   }

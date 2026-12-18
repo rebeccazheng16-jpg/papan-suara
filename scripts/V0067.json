@@ -2,31 +2,32 @@
  "id": "V0067",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 水光胶原蛋白面膜 Sodium DNA Water Light Collagen Mask",
+  "zh": "VEIRFOO水光胶原蛋白面膜 Sodium DNA Water Light Collagen Mask",
   "id": "VEIRFOO Sodium DNA Collagen Mask"
  },
  "hook": {
-  "zh": "撕掉暗沉，敷出水光肌",
-  "id": "Masker peel-off buat kulit glowing kencang"
+  "zh": "韩国PDRN水光胶原面膜，告别暗沉下垂",
+  "id": "Kulit kusam, pipi mulai turun"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "准备 VEIRFOO 胶原蛋白面膜、面膜刮刀/刷子和发带。确保脸部干净无妆。",
-  "id": "Siapkan produk masker VEIRFOO, spatula/kuas masker, dan bando. Pastikan wajah bersih tanpa makeup."
+  "zh": "VEIRFOO胶原蛋白面膜软管，确保瓶盖闭合且正面朝向镜头。保持素颜干净状态。",
+  "id": "Tube masker VEIRFOO dengan tutup tertutup dan label menghadap ke depan. Pastikan wajah bersih tanpa makeup."
  },
  "shots": [
   {
    "n": 1,
    "sec": 8,
    "talk": true,
+   "broll": false,
    "face": {
-    "zh": "面膜已经成膜在脸上",
-    "id": "Masker sudah jadi lapisan film di wajah"
+    "zh": "全脸已经敷上成膜状态的透明胶原蛋白面膜",
+    "id": "Wajah sudah tertutup lapisan masker kolagen transparan yang kering."
    },
    "do": {
-    "zh": "撕下面膜。展示产品时 logo 正面朝向镜头。",
-    "id": "Kelupas maskernya. Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Kulit kusam, pipi mulai turun, tanda-tanda usia udah kelihatan? Jangan asal pakai masker lagi. Coba ini — VEIRFOO Sodium DNA Collagen Mask dari Korea."
   },
@@ -34,10 +35,14 @@
    "n": 2,
    "sec": 11,
    "talk": true,
-   "face": null,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah bersih alami."
+   },
    "do": {
-    "zh": "撕下面膜。说到‘看起来又饱满了’时按压脸颊。",
-    "id": "Kelupas maskernya. Tekan pipi pas bilang kelihatan berisi."
+    "zh": "展示产品时商标朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Masker biasa cuma nempel di permukaan, cepat kering, lembapnya sebentar. Yang ini aku ngerasa nutrisinya masuk ke dalam — pas dikelupas kulitku kerasa halus, glowing-nya bening, yang tadinya kempis buatku kelihatan berisi lagi."
   },
@@ -45,9 +50,13 @@
    "n": 3,
    "sec": 12,
    "talk": true,
-   "face": null,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah bersih alami."
+   },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "PDRN generasi kedua — ekstrak DNA salmon yang strukturnya mirip banget sama DNA manusia, bahan ala klinik Korea yang di kulitku berasa lebih kencang. Plus hyaluronic acid 8D, buatku lembapnya berasa berlapis. Wajahku tuh berasa penuh kolagen."
@@ -56,11 +65,14 @@
    "n": 4,
    "sec": 9,
    "talk": true,
-   "broll": true,
-   "face": null,
+   "broll": false,
+   "face": {
+    "zh": "素颜",
+    "id": "Wajah bersih alami."
+   },
    "do": {
-    "zh": "开头部分可以用你自己在外面走路的生活视频。展示产品时 logo 正面朝向镜头。说话时指向小黄车。",
-    "id": "Untuk bagian awal, bisa pakai klip video kamu lagi jalan-jalan di luar."
+    "zh": "展示产品时商标朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Dulu aku titip jastip dari Korea, satu tube harganya segini loh. Sekarang buka keranjang kuning di kiri bawah, lihat sendiri harganya setelah brand-nya masuk Indonesia! Buruan cobain!"
   }

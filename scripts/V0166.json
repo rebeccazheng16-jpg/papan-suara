@@ -2,18 +2,18 @@
  "id": "V0166",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "水光胶原蛋白膜 Sodium DNA Hydraglow Collagen Mask",
-  "id": "VEIRFOO Collagen Mask"
+  "zh": "VEIRFOO 水光胶原蛋白膜",
+  "id": "VEIRFOO Sodium DNA Hydraglow Collagen Mask"
  },
  "hook": {
-  "zh": "不需熬夜也有韩系水光肌",
+  "zh": "不要浪费时间去尝试",
   "id": "gak usah buang waktu nyoba deh"
  },
  "src": "TikTok @beliicia",
  "cam": "user",
  "prep": {
-  "zh": "产品带盖，logo正面朝向镜头；素颜，无妆。尽量在光线柔和的室内拍摄。",
-  "id": "Produk dengan tutup, logo bagian depan menghadap kamera. Wajah polos tanpa makeup. Kalau bisa rekam di ruangan dengan pencahayaan lembut."
+  "zh": "产品带盖，logo正面朝向镜头；硅胶刷，素颜无妆。",
+  "id": "Produk dengan tutup, logo menghadap ke kamera; kuas silikon, wajah polos tanpa makeup."
  },
  "shots": [
   {
@@ -22,8 +22,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "右脸和额头已涂抹面膜",
-    "id": "Sisi kanan wajah dan dahi sudah dioleskan masker"
+    "zh": "右脸和额头已涂抹乳白色面膜，左脸尚素颜",
+    "id": "Sisi kanan wajah dan dahi sudah diolesi masker, sisi kiri masih polos"
    },
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
@@ -38,11 +38,11 @@
    "broll": false,
    "face": {
     "zh": "全脸已均匀涂抹乳白色面膜",
-    "id": "Seluruh wajah sudah rata dengan masker"
+    "id": "Seluruh wajah sudah rata diolesi masker"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "BTW, lihat deh teksturnya ringan banget, kayak yogurt, dan goodness di dalamnya nggak kalah sama sheet mask premium. Soalnya di sini mereka pakai PDRN dari ekstrak salmon, yang harga satu mili-nya aja udah bikin kaget."
   },
@@ -53,11 +53,11 @@
    "broll": false,
    "face": {
     "zh": "全脸已均匀涂抹乳白色面膜",
-    "id": "Seluruh wajah sudah rata dengan masker"
+    "id": "Seluruh wajah sudah rata diolesi masker"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Mungkin kalian belum familiar sama brand-nya, tapi ini produk asli impor dari Korea, jadi seratus persen ori, dan aku beneran ngerasa manfaatnya di kulitku. Jangan kaget, di Korea harganya segini loh, tapi aku dapatnya pas lagi promo sih."
   },
@@ -67,8 +67,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "面膜干透形成透明胶膜",
-    "id": "Masker sudah kering jadi lapisan transparan"
+    "zh": "前段已涂乳白色面膜，后段已干燥成透明紧绷膜",
+    "id": "Bagian awal diolesi masker, bagian akhir sudah kering menjadi film transparan"
    },
    "do": {
     "zh": "撕下面膜。",
@@ -82,12 +82,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "撕完面膜后的干净素颜",
-    "id": "Wajah polos bersih setelah lepas masker"
+    "zh": "撕掉面膜后的干净素颜",
+    "id": "Wajah bersih tanpa makeup setelah masker dikelupas"
    },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "说Q弹时捏捏脸颊。",
+    "id": "Tekan pipi pas bilang kenyal."
    },
    "lines": "Langsung copot utuh satu lapisan dari kulit. Dan sekarang aku nggak pakai skincare apa-apa, cuma pakai collagen mask VEIRFOO ini doang. Lihat deh kulitku, buatku sekinclong glass skin, kulitku berasa plumpy banget. Aku nggak bercanda. Lihat, kulitku kelihatan kayak cewek-cewek Korea kan. Ini beneran."
   },
@@ -97,12 +97,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "撕完面膜后的干净素颜",
-    "id": "Wajah polos bersih setelah lepas masker"
+    "zh": "干净素颜",
+    "id": "Wajah bersih tanpa makeup"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Bahkan tulisan di kemasannya juga ada bahasa Korea-nya loh. Collagen mask VEIRFOO ini, menurutku wajib banget kalian punya. Ini beneran lifehack, kamu nggak perlu pakai skincare sepuluh langkah, cukup pakai ini aja, hasilnya di aku udah kayak gini."
   },
@@ -112,8 +112,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "撕完面膜后的干净素颜",
-    "id": "Wajah polos bersih setelah lepas masker"
+    "zh": "干净素颜",
+    "id": "Wajah bersih tanpa makeup"
    },
    "do": {
     "zh": "",

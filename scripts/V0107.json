@@ -6,14 +6,14 @@
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "敷完面膜就打回原形？韩国皮肤科医生教你平价替代",
-  "id": "Kenapa habis maskeran mukanya balik lagi? Dokter Korea kasih solusi"
+  "zh": "为什么敷完面膜皮肤还是老样子",
+  "id": "Kenapa tiap hari maskeran tapi muka tetap gitu-gitu aja?"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "保持素颜，产品盖上盖子正对镜头。",
-  "id": "Pastikan wajah polos tanpa makeup, tutup produk dengan logo menghadap kamera."
+  "zh": "产品盖上盖子，正面朝向镜头；素颜无妆。",
+  "id": "Produk dengan tutup terpasang, logo menghadap kamera; wajah bersih tanpa makeup."
  },
  "shots": [
   {
@@ -56,7 +56,7 @@
    "n": 4,
    "sec": 6,
    "talk": false,
-   "broll": false,
+   "broll": true,
    "face": null,
    "do": {
     "zh": "",
@@ -68,7 +68,7 @@
    "n": 5,
    "sec": 5,
    "talk": false,
-   "broll": false,
+   "broll": true,
    "face": null,
    "do": {
     "zh": "",
@@ -82,12 +82,12 @@
    "talk": false,
    "broll": true,
    "face": {
-    "zh": "素颜，带有已经干透的白色撕拉面膜",
-    "id": "Wajah polos dengan masker putih yang sudah kering"
+    "zh": "敷着普通白膜",
+    "id": "Wajah memakai sheet mask putih"
    },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "剥下面膜。",
+    "id": "Kelupas maskernya."
    },
    "lines": ""
   },
@@ -97,12 +97,12 @@
    "talk": false,
    "broll": true,
    "face": {
-    "zh": "敷有成膜的面膜",
-    "id": "Wajah tertutup lapisan masker"
+    "zh": "涂满蛋白膜并成膜",
+    "id": "Wajah tertutup film protein mengkilap"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "从侧边撕下成膜。",
+    "id": "Kelupas maskernya dari samping."
    },
    "lines": ""
   },

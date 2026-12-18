@@ -2,18 +2,18 @@
  "id": "V0258",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "鎏金蛋白膜 Golden Mask",
+  "zh": "VEIRFOO 鎏金蛋白膜 (Golden Mask)",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "不要买这个，除非你先看这个视频",
-  "id": "Jangan beli ini sebelum kamu tonton video ini!"
+  "zh": "买前必看劝退警告",
+  "id": "Jangan beli ini sebelum kamu tonton video ini"
  },
  "src": "TikTok @valhazlife",
  "cam": "user",
  "prep": {
-  "zh": "产品（盖子盖好，标签朝向镜头），面膜刷，冰块和冰水（可选，如果想营造冰凉感）。素颜，无妆。",
-  "id": "Produk (tutupnya terpasang, label menghadap kamera), kuas masker, es batu dan air es (opsional, kalau mau efek dingin). Wajah bersih, tanpa makeup."
+  "zh": "准备 VEIRFOO 金管蛋白膜（带盖，正面朝向镜头）、白柄面膜刷及一杯冰水；素颜。如果可以，把环形补光灯放在脸前方会更亮。",
+  "id": "Siapkan VEIRFOO Golden Mask dengan tutup tertutup menghadap kamera, kuas masker putih, dan gelas berisi air es; wajah bersih tanpa makeup. Kalau bisa lampu ring light di depan wajah agar lebih terang."
  },
  "shots": [
   {
@@ -23,7 +23,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时标志正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Aku tahu VEIRFOO Golden Mask ini lagi viral banget akhir-akhir ini, tapi hati-hati ya kalau kamu mau beli, karena ada satu hal yang aku pengen banget tahu sebelum aku beli."
@@ -33,13 +33,10 @@
    "sec": 15,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Bukan karena urutan pertama komposisinya itu Bifida Ferment, bahan mahal yang dikasih banyak banget, nggak pelit. Bukan juga karena di dalamnya ada pe-de-er-en, bahan berharga dari ekstrak salmon, terus ada niacinamide, kolagen larut, dan elastin juga. Habis pakai, aku ngerasa garis halus di wajahku nggak kelihatan sejelas dulu."
   },
@@ -48,13 +45,10 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "脸上敷着面膜，已成膜。",
-    "id": "Wajah sudah terlapisi masker yang sudah mengering."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。撕掉面膜。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Kelupas maskernya."
+    "zh": "",
+    "id": ""
    },
    "lines": "Dan pastinya bukan karena habis dilepas, wajahku kerasa kencang waktu aku pegang, dan aku ngerasa garis rahangku sedikit lebih tegas. Bukan juga karena kulitku kelihatan lembap, bening, dan glowing kayak gini."
   },
@@ -63,13 +57,10 @@
    "sec": 5,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Tapi karena waktu aku beli di Korea, harganya segini loh. Sekarang di sini udah bisa dibeli."
   },
@@ -78,12 +69,9 @@
    "sec": 14,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜，无妆。",
-    "id": "Wajah bersih, tanpa makeup."
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 标志 正面朝向镜头。",
+    "zh": "展示产品时标志正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Jadi kalau kamu dari dulu pengen coba VEIRFOO Golden Mask, rendam dulu tube-nya di air es sebentar baru dipakai, rasanya dingin-dingin seger, pas cuaca panas enak banget. Jangan sampai kelewatan promo spesial ini ya, say. Klik keranjang kuning di kiri bawah, cobain deh!"

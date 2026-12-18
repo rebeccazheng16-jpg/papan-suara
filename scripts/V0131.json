@@ -6,14 +6,14 @@
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "好物分享，去黄提亮",
-  "id": "Selalu percaya sama selera Zeynet soal pilih masker"
+  "zh": "大赞网红同款撕拉面膜好用",
+  "id": "Rekomendasi masker protein viral"
  },
  "src": "TikTok @zeynetvicentaenrika28",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO 鎏金蛋白膜产品，保持素颜干净。",
-  "id": "Produk VEIRFOO Golden Mask, pastikan wajah bersih tanpa makeup."
+  "zh": "准备 VEIRFOO 鎏金蛋白膜产品，盖子朝上正面朝向镜头，素颜出镜。",
+  "id": "Produk VEIRFOO Golden Mask, tutup rapat menghadap kamera, wajah bersih."
  },
  "shots": [
   {
@@ -23,7 +23,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时商标朝向镜头。",
+    "zh": "展示产品时商标正对着镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Selalu percaya sama selera Zeynet soal pilih masker, dan ternyata dia memang nggak bohong! Pas aku ganti ke masker yang sama kayak dia, wajahku yang kusam, pori-poriku, kulitku yang kering mengelupas..."
@@ -35,7 +35,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时商标朝向镜头。",
+    "zh": "展示产品时商标正对着镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini dia VEIRFOO Golden Mask yang lagi viral banget, masker protein yang tinggal dioles, terus pas kering bisa dikelupas satu lembar utuh. Isinya ada PDRN, bahan perawatan mewah dari ekstrak salmon."
@@ -46,11 +46,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "涂抹前素颜",
-    "id": "Wajah bersih sebelum pakai masker"
+    "zh": "素颜",
+    "id": "Wajah bersih"
    },
    "do": {
-    "zh": "",
+    "zh": "无",
     "id": ""
    },
    "lines": "Teksturnya kayak krim, cukup oles tipis selapis, tunggu sampai kering, terus kelupas dari pinggir wajah. Kulit wajahku kerasa lebih halus, kelihatan lebih cerah dan glowing, tapi tetap lembut."
@@ -62,7 +62,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时商标朝向镜头。",
+    "zh": "展示产品时商标正对着镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Di Korea harganya segini loh. Sis, kalau wajahmu kusam dan pori-porimu besar, langsung klik keranjang kuning di kiri bawah, cobain Golden Mask dari Korea ini!"

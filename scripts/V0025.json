@@ -2,18 +2,18 @@
  "id": "V0025",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "鎏金蛋白膜 Golden Mask",
+  "zh": "鎏金蛋白膜 VEIRFOO Golden Mask",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "在家享受韩式美容院蛋白面膜",
-  "id": "Masker protein ala klinik Korea di rumah"
+  "zh": "撕掉面膜好解压，皮肤通透有光泽",
+  "id": "Dikelupas satisfying banget dan bikin kulit cerah"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "产品（盖子盖好，标签朝前），面膜刷，素颜",
-  "id": "Produk (tutup terpasang, label menghadap kamera), kuas masker, wajah bersih tanpa makeup"
+  "zh": "VEIRFOO 鎏金蛋白膜（带盖，正面朝向镜头），化妆刷。请保持素颜。建议在采光好的房间拍摄。",
+  "id": "Tube VEIRFOO Golden Mask (tutup terpasang, logo di depan), kuas. Pastikan wajah polos tanpa makeup. Kalau bisa rekam di ruangan yang terang."
  },
  "shots": [
   {
@@ -22,11 +22,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上已涂好面膜，呈珍珠白色薄膜状",
-    "id": "Wajah sudah dilapisi masker tipis warna putih mutiara"
+    "zh": "脸上敷着干燥发光的透明蛋白膜",
+    "id": "Wajah tertutup masker protein kering yang mengkilap"
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。剥下面膜。",
+    "zh": "展示产品时 logo 正面朝向镜头。撕开面膜。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera. Kelupas maskernya."
    },
    "lines": "Guys, kok dikelupas malah satisfying banget? Aku ngerasa kulitku lebih cerah loh. Ini Golden Mask dari VEIRFOO, brand Korea. Teksturnya creamy kayak yogurt, lembut banget."
@@ -50,8 +50,8 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "用刷子涂抹面膜。按压脸颊。",
-    "id": "Oleskan masker pakai kuasnya. Tekan pipi pas bilang kenyal."
+    "zh": "按压脸颊当说水润时。",
+    "id": "Tekan pipi pas bilang kenyal."
    },
    "lines": "Oles tebal pakai kuasnya, tunggu sampai mengering. Pas dikelupas, aku ngerasa kulitku cerah dan glowing!"
   },

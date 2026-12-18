@@ -6,14 +6,14 @@
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "全脸撕拉嫩肤",
-  "id": "Masker protein peel-off"
+  "zh": "跟风大火撕拉面膜，去角质提亮毛孔",
+  "id": "Masker protein viral yang bisa dikelupas untuk cerahkan kulit kusam"
  },
- "src": "TikTok @arthaadaa",
+ "src": "TikTok @shannondorothea",
  "cam": "user",
  "prep": {
-  "zh": "产品盖子盖好，正面朝向镜头；素颜，无妆容。",
-  "id": "Produk tutupnya terpasang, bagian depan menghadap kamera. Wajah bersih tanpa makeup."
+  "zh": "素颜，带有盖子且正面朝向镜头的 VEIRFOO 鎏金蛋白膜软管。如果可以在亮堂的房间里。",
+  "id": "Wajah bare face, tube VEIRFOO Golden Mask dengan tutup tertutup dan logo menghadap ke depan. kalau bisa di ruangan terang."
  },
  "shots": [
   {
@@ -21,9 +21,12 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "干净素颜",
+    "id": "Wajah polos"
+   },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Selalu percaya sama selera Artha soal pilih masker, dan ternyata dia memang nggak bohong! Pas aku ganti ke masker yang sama kayak dia, wajahku yang kusam, pori-poriku, kulitku yang kering mengelupas..."
@@ -35,7 +38,7 @@
    "broll": false,
    "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Ini dia VEIRFOO Golden Mask yang lagi viral banget, masker protein yang tinggal dioles, terus pas kering bisa dikelupas satu lembar utuh. Isinya ada PDRN, bahan perawatan mewah dari ekstrak salmon."
@@ -45,9 +48,12 @@
    "sec": 10,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "半边脸已涂抹白色乳霜",
+    "id": "Satu sisi wajah sudah diolesi krim putih"
+   },
    "do": {
-    "zh": "把面膜撕掉。",
+    "zh": "撕掉面膜。",
     "id": "Kelupas maskernya."
    },
    "lines": "Teksturnya kayak krim, cukup oles tipis selapis, tunggu sampai kering, terus kelupas dari pinggir wajah. Kulit wajahku kerasa lebih halus, kelihatan lebih cerah dan glowing, tapi tetap lembut."
@@ -57,9 +63,12 @@
    "sec": 8,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "干净透亮素颜",
+    "id": "Wajah glowing bersih"
+   },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Di Korea harganya segini loh. Sis, kalau wajahmu kusam dan pori-porimu besar, langsung klik keranjang kuning di kiri bawah, cobain Golden Mask dari Korea ini!"

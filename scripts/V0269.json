@@ -2,18 +2,18 @@
  "id": "V0269",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "兰花蛋白膜 Pink Orchid Oil Collagen Hydraglow Mask",
-  "id": "VEIRFOO Pink Orchid Masker Protein"
+  "zh": "VEIRFOO 兰花蛋白膜 (Sodium DNA Brightness Pink Orchid Oil Collagen Hydraglow Mask)",
+  "id": "VEIRFOO Pink Orchid Masker"
  },
  "hook": {
-  "zh": "撕膜解压＋找了好久＋成分＋三条体感＋前后对比＋韩国价小黄车",
-  "id": "Masker peel off yang bikin nagih, udah lama kucari, ada PDRN, 3 manfaat, dan harga Korea!"
+  "zh": "撕膜解压，去黑头控油",
+  "id": "Masker peel off yang satisfying banget buat komedo dan minyak"
  },
  "src": "TikTok @angelaaudreyyy",
  "cam": "user",
  "prep": {
-  "zh": "产品（盖子盖好，logo 朝前）；刮勺；素颜，脸上无妆。",
-  "id": "Produk (tutup terpasang, logo menghadap kamera); spatula; wajah bersih tanpa makeup."
+  "zh": "产品盖子关好，正面朝向镜头；兰花蛋白膜，剥落的粉色成膜；面膜刷（白柄硅胶刮片）。",
+  "id": "Produk VEIRFOO tutup tertutup logo menghadap depan, masker dalam kondisi terkelupas, dan spatula."
  },
  "shots": [
   {
@@ -22,12 +22,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上敷好粉色面膜，眼睛、眉毛、鼻孔和嘴唇周围留空。",
-    "id": "Wajah sudah terlapisi masker pink, area mata, alis, lubang hidung, dan bibir kosong."
+    "zh": "全脸敷有透亮粉色果冻感干膜",
+    "id": "Seluruh wajah tertutup film kering warna pink mengkilap"
    },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Lihat deh, satisfying banget nggak sih? Ini dia masker protein peel off yang aku cari-cari selama ini."
   },
@@ -37,8 +37,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸上无妆。",
-    "id": "Wajah bersih tanpa makeup."
+    "zh": "素颜干净皮肤",
+    "id": "Wajah bersih tanpa masker"
    },
    "do": {
     "zh": "",
@@ -52,11 +52,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "两颊敷好粉色面膜，额头、鼻子和下巴仍是素颜。",
-    "id": "Kedua pipi sudah terlapisi masker pink, dahi, hidung, dan dagu masih bersih."
+    "zh": "脸颊敷有粉色膏体",
+    "id": "Pipi sudah diolesi krim pink"
    },
    "do": {
-    "zh": "展示产品，logo正面朝向镜头。",
+    "zh": "展示产品时商标正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Aku spill ya, ini masker protein Pink Orchid dari VEIRFOO. Ada dua varian yang bisa kalian coba, yang pink sama yang susu, tapi yang lagi aku pakai ini yang pink, fokusnya buat kontrol minyak."
@@ -67,8 +67,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸上无妆。",
-    "id": "Wajah bersih tanpa makeup."
+    "zh": "半脸敷有粉色膏体",
+    "id": "Setengah wajah diolesi krim pink"
    },
    "do": {
     "zh": "",
@@ -82,8 +82,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，脸上无妆。",
-    "id": "Wajah bersih tanpa makeup."
+    "zh": "素颜干净皮肤",
+    "id": "Wajah bersih"
    },
    "do": {
     "zh": "",
@@ -97,12 +97,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上敷好粉色面膜，眼睛、眉毛、鼻孔和嘴唇周围留空。",
-    "id": "Wajah sudah terlapisi masker pink, area mata, alis, lubang hidung, dan bibir kosong."
+    "zh": "全脸敷有粉色膏体",
+    "id": "Wajah penuh masker pink"
    },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Klik keranjang kuning di kiri bawah, cek sendiri sekarang harganya berapa! Sekali cobain masker Pink Orchid ini, pasti susah move on."
   }

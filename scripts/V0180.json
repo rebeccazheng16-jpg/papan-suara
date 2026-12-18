@@ -2,18 +2,18 @@
  "id": "V0180",
  "brand": "VEIRFOO",
  "product": {
-  "zh": "VEIRFOO 鎏金蛋白膜 Golden Mask",
+  "zh": "VEIRFOO 鎏金蛋白膜",
   "id": "VEIRFOO Golden Mask"
  },
  "hook": {
-  "zh": "熬夜脸实测卡富士同款撕拉面膜",
-  "id": "Buktikan sendiri masker viral Kak Fuji"
+  "zh": "富士姐姐真实验证过",
+  "id": "Kak Fuji sudah buktikan sendiri"
  },
  "src": "TikTok @beliicia",
  "cam": "user",
  "prep": {
-  "zh": "产品带盖正对镜头，发带。尽量在光线明亮的房间拍摄。",
-  "id": "Produk dengan tutup, bando. Kalau bisa di ruangan yang terang."
+  "zh": "产品带盖，标志朝向镜头；素颜，不用化妆。尽量在亮堂的室内拍。",
+  "id": "Produk dengan tutup terpasang, logo menghadap ke kamera. Wajah polos tanpa makeup. Kalau bisa, rekam di ruangan yang terang."
  },
  "shots": [
   {
@@ -34,11 +34,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "素颜，无乳液",
-    "id": "Bare face"
+    "zh": "素颜干净",
+    "id": "Wajah polos bersih"
    },
    "do": {
-    "zh": "展示产品时商标正面朝向镜头。",
+    "zh": "展示产品时，标志要朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Aku pakai VEIRFOO Golden Mask ini, jujur, ini emang pilihannya Kak Fuji. Aku oles tebal ke seluruh wajah, let's go!"
@@ -49,8 +49,8 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "全脸涂抹乳白色面膜",
-    "id": "Masker putih menutupi wajah"
+    "zh": "全脸涂满面膜膏体",
+    "id": "Seluruh wajah tertutup masker"
    },
    "do": {
     "zh": "",
@@ -64,11 +64,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "全脸成膜",
-    "id": "Film kering di wajah"
+    "zh": "全脸成膜状态",
+    "id": "Wajah tertutup lapisan masker kering"
    },
    "do": {
-    "zh": "撕开面膜。",
+    "zh": "撕起面膜边缘。",
     "id": "Kelupas maskernya."
    },
    "lines": "Oke, aku kelupas dari pinggir wajah, satu lembar utuh. Oke, aku kelupas dari pinggir wajah, satu lembar utuh. Kata aku ini beneran, wah, Kak Fuji nggak bohong! Aku ngerasa kulitku jadi lebih lembap dan kenyal banget!"
@@ -79,11 +79,11 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "撕掉面膜后干净水润的素颜",
-    "id": "Wajah bersih setelah dikelupas"
+    "zh": "撕掉面膜后的素颜",
+    "id": "Wajah bersih setelah masker dikelupas"
    },
    "do": {
-    "zh": "展示产品时商标正面朝向镜头。",
+    "zh": "展示产品时，标志要朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Catat ya, ini VEIRFOO Golden Mask. Udah aku taruh di keranjang kuning, cus buktiin sendiri!"
