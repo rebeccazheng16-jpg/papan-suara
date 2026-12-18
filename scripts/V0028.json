@@ -3,17 +3,17 @@
  "brand": "VEIRFOO",
  "product": {
   "zh": "水光胶原蛋白面膜 Sodium DNA Water Light Collagen Mask",
-  "id": "VEIRFOO Sodium DNA Water Light Collagen Mask"
+  "id": "VEIRFOO Sodium DNA Collagen Mask"
  },
  "hook": {
-  "zh": "韩国诊所同款水光面膜在家撕拉测评",
-  "id": "Perawatan ala klinik Korea, sekarang bisa dilakukan di rumah."
+  "zh": "撕拉面膜太治愈了",
+  "id": "Mengelupas masker wajah yang sangat satisfying"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "VEIRFOO面膜产品（瓶盖朝上，正面朝向镜头），涂抹刷，保持素颜干净皮肤。",
-  "id": "Produk masker VEIRFOO (tutup tertutup, logo depan menghadap kamera), kuas, wajah bersih tanpa makeup."
+  "zh": "带有刷子的 VEIRFOO 胶原蛋白面膜。尽量在光线充足的房间拍摄。",
+  "id": "Masker kolagen VEIRFOO lengkap dengan kuasnya. Kalau bisa, rekam di ruangan yang terang."
  },
  "shots": [
   {
@@ -22,12 +22,12 @@
    "talk": true,
    "broll": false,
    "face": {
-    "zh": "脸上已经敷好一层干透发亮的透明面膜膜布",
-    "id": "Wajah sudah tertutup lapisan masker transparan yang kering dan mengkilap"
+    "zh": "脸上已经贴好了干透发光的面膜",
+    "id": "Wajah sudah tertutup masker film kering yang mengkilap."
    },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Guys, kok pas mengelupas malah satisfying banget? Aku ngerasa kulitku lebih cerah loh. Ini Sodium DNA Collagen Mask dari VEIRFOO, brand Korea. Teksturnya creamy putih seperti yogurt, lembut banget."
   },
@@ -36,10 +36,13 @@
    "sec": 12,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜干净的脸",
+    "id": "Wajah polos tanpa makeup."
+   },
    "do": {
-    "zh": "",
-    "id": ""
+    "zh": "展示产品时商标正面朝向镜头。",
+    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
    },
    "lines": "Bahannya itu satu keluarga sama Rejuran yang di klinik Korea — PDRN, kolagen, peptida. Liat deh, dari putih dia pelan-pelan menjadi bening, langsung keserap. Perawatan mahal ala klinik Korea, sekarang bisa dilakukan di rumah."
   },
@@ -48,10 +51,13 @@
    "sec": 11,
    "talk": true,
    "broll": false,
-   "face": null,
+   "face": {
+    "zh": "素颜干净的脸",
+    "id": "Wajah polos tanpa makeup."
+   },
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Oles tebal pakai kuasnya, tunggu sampai kering. Pas udah dilupas, kulitku berasa lebih cerah dan glowing! Perawatan ala klinik Korea, tapi bisa dilakukan sendiri di rumah. Cek keranjang kuning di bawah, ya!"
   }
