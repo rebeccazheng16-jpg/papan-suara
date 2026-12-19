@@ -2,18 +2,18 @@
  "id": "S0132",
  "brand": "SICENARI",
  "product": {
-  "zh": "SICENARI 袋装面膜",
-  "id": "Sicenari Masker Pouch"
+  "zh": "SICENARI 胶原炮面膜",
+  "id": "Sicenari PDRN"
  },
  "hook": {
-  "zh": "平价大袋装水光修护面膜",
-  "id": "Masker Pouch Sicenari"
+  "zh": "黑头干纹躲在毛孔里进不去？",
+  "id": "Masker Korea Sicenari"
  },
  "src": "",
  "cam": "user",
  "prep": {
-  "zh": "请准备 SICENARI 袋装面膜，保持素颜。",
-  "id": "Siapkan masker pouch Sicenari, pastikan wajah polos tanpa makeup."
+  "zh": "素颜，SICENARI 袋装面膜（正面朝向镜头）。",
+  "id": "Bare face, kantong masker Sicenari dengan logo di depan."
  },
  "shots": [
   {
@@ -45,13 +45,10 @@
    "sec": 14,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah polos"
-   },
+   "face": null,
    "do": {
-    "zh": "展示产品时 logo 正面朝向镜头。",
-    "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
+    "zh": "",
+    "id": ""
    },
    "lines": "Ini nggak usah dihemat, sehari satu lembar cukup, soalnya essence-nya banyak banget. Tapi jangan dipakai kalau kulitmu nggak kering, soalnya kulitku aja berasa lembut banget, dicubit aja keluar air. Aku rutin pakai tiap malam sebelum tidur, bangun besoknya kerasa ada kejutan."
   },
@@ -59,7 +56,7 @@
    "n": 4,
    "sec": 9,
    "talk": true,
-   "broll": true,
+   "broll": false,
    "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
@@ -72,10 +69,7 @@
    "sec": 9,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah polos"
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
@@ -87,10 +81,7 @@
    "sec": 13,
    "talk": true,
    "broll": false,
-   "face": {
-    "zh": "素颜",
-    "id": "Wajah polos"
-   },
+   "face": null,
    "do": {
     "zh": "展示产品时 logo 正面朝向镜头。",
     "id": "Tunjukkan produknya, logo bagian depan menghadap kamera."
